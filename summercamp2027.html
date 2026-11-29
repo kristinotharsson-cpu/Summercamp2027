@@ -307,27 +307,28 @@ table.cmp .rm:hover{color:var(--red);}
   .ps-foot{margin-top:9px;font-size:7pt;color:#666;border-top:1px solid #DDD;padding-top:5px;}
 }
 
-/* ── phones: show the decision line, fold the rest away ── */
-.mini-dates{display:none;}
-.card-more{display:none;}
+/* ── fold the detail grid away at every size ──
+   Desktop keeps name, badges, status, registration and the blurb, then folds
+   the meta grid. Phones fold more, since a card there ran nearly two screens.
+   Either way the 2027 dates stay out — they live inside the meta grid, so a
+   short dates line stands in for it while the card is closed. */
+.mini-dates{display:flex;flex-direction:column;gap:1px;border-top:1px solid var(--border);padding-top:9px;margin-bottom:10px;}
+.mini-dates .ml{font-size:0.62rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:var(--gray);}
+.mini-dates .mv{font-size:0.8rem;font-weight:600;line-height:1.35;color:var(--text);}
+.card.open .mini-dates{display:none;}
+.card:not(.open) .meta{display:none!important;}
+.card-more{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:auto;padding:9px 0;background:var(--gray-lt);border:1.5px solid var(--border);border-radius:8px;font-family:'Nunito Sans',Avenir,sans-serif;font-size:0.78rem;font-weight:700;color:#555;cursor:pointer;}
+.card-more:hover{border-color:var(--orange);color:var(--orange);}
+.card-more .chev{transition:transform .18s;display:inline-block;}
+.card.open .card-more .chev{transform:rotate(180deg);}
+
 @media(max-width:640px){
-  .mini-dates{display:flex;flex-direction:column;gap:1px;border-top:1px solid var(--border);padding-top:9px;margin-bottom:10px;}
-  .mini-dates .ml{font-size:0.62rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:var(--gray);}
-  .mini-dates .mv{font-size:0.8rem;font-weight:600;line-height:1.35;color:var(--text);}
   .card:not(.open) .badges-row,
   .card:not(.open) .status-strip,
   .card:not(.open) .fav-note,
-  .card:not(.open) .card-desc,
-  .card:not(.open) .meta{display:none!important;}
-  .card.open .mini-dates{display:none;}
-  .card-more{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:2px;padding:9px 0;background:var(--gray-lt);border:1.5px solid var(--border);border-radius:8px;font-family:'Nunito Sans',Avenir,sans-serif;font-size:0.78rem;font-weight:700;color:#555;cursor:pointer;}
-  .card-more:hover{border-color:var(--orange);color:var(--orange);}
-  .card.open .card-more .chev{transform:rotate(180deg);}
-  .card-more .chev{transition:transform .18s;display:inline-block;}
+  .card:not(.open) .card-desc{display:none!important;}
   .card-body{padding:16px 16px 14px;}
   .card-desc{max-height:none;}
-}
-@media(max-width:640px){
   .card-top{flex-direction:column;align-items:stretch;gap:9px;}
   .card-top > div:last-child{flex-direction:row!important;flex-wrap:wrap;align-items:center!important;justify-content:flex-start!important;gap:6px!important;}
   .card-name{font-size:1.05rem;}
