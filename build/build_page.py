@@ -4,6 +4,7 @@ os.chdir(HERE)
 
 src = open('live-summercamp2026.html', encoding='utf-8').read()
 camps = json.load(open('../camps2027.json'))
+bps   = json.load(open('bps_calendar.json'))
 conf = sum(1 for c in camps if c['status'] == 'confirmed')
 free = sum(1 for c in camps if c.get('free') or 'free' in (c.get('cost') or '').lower() or 'no cost' in (c.get('cost') or '').lower())
 ext  = sum(1 for c in camps if c.get('extendedDay') == 'Yes')
@@ -56,6 +57,11 @@ src = src[:a] + (
   '    <span style="font-size:0.8rem;color:rgba(255,255,255,0.75);">'
   f'<strong style="color:#FCD34D;">{conf} of {len(camps)}</strong> programs have published their 2027 dates.</span>\n'
   '    <span id="freshness" style="font-size:0.8rem;"></span>\n'
+  '    <span class="hdr-sep" style="font-size:0.8rem;color:rgba(255,255,255,0.45);">\u00b7</span>\n'
+  '    <span style="font-size:0.8rem;color:rgba(255,255,255,0.75);">'
+  'BPS school year ends <strong style="color:#FCD34D;">Tuesday, June 22</strong>.</span>\n'
+  '    <button class="cal-chip" onclick="openCal()" title="Boston Public Schools 2026\u201327 calendar">'
+  '\U0001f3eb School calendar</button>\n'
   '  </div>\n') + src[b:]
 edits += 1
 
@@ -127,6 +133,7 @@ sub("    const tagRow=[freeBadge,extBadge,newBadge].filter(Boolean).join('');",
     "    const strip=c.status==='confirmed'\n"
     "      ?`<div class=\"status-strip ok\"><span class=\"hd\">✓ Camp has published its 2027 dates</span><span class=\"chk\">Checked ${c.checked}</span></div>`\n"
     "      :`<div class=\"status-strip tbc\"><span class=\"hd\">2027 dates not yet posted</span>${c.note?`<span class=\"nt\">${c.note}</span>`:''}<span class=\"chk\">Checked ${c.checked}</span></div>`;\n"
+    "    const schoolFlag=(()=>{const w=schoolOverlap(c);return w?`<div class=\"school-flag\"><span class=\"sf-ic\">🏫</span><span>${w}</span></div>`:''})();\n"
     "    const ri=regInfo(c);\n"
     "    const regFlag=`<div class=\"reg-flag ${ri.cls}\"><span class=\"dot\"></span><span>${ri.text}</span>${ri.cd?`<span class=\"cd\">${ri.cd}</span>`:''}</div>`;",
     'card badges')
@@ -140,6 +147,7 @@ sub('''          ${tagRow?`<div style="display:flex;flex-direction:column;gap:4p
         <div class="badges-row">${catBadges}</div>
         ${strip}
         ${regFlag}
+        ${schoolFlag}
         ${c.regStatus==='opens'&&c.regDate?`<div class="remind-row"><button class="remind-btn" onclick="return addToGoogleCal(event,'${c.id}')" title="Opens a pre-filled event in Google Calendar — you still have to press Save. Needs you to be signed in to Google.">\u23f0 Google Calendar</button><button class="remind-btn ics" onclick="return downloadIcs(event,'${c.id}')" title="Downloads a calendar file that opens in Apple Calendar, Outlook or Google Calendar. Works whether or not you are signed in.">\U0001f4c5 Apple / Outlook (.ics)</button></div>`:''}
         ${c.favoriteNote?`<div class="fav-note">${c.favoriteNote.replace(/([\w.+-]+@[\w.-]+)/,'<span class="mail-link" role="link" tabindex="0" onclick="mailTo(event,&quot;$1&quot;)" onkeydown="if(event.key===&quot;Enter&quot;)mailTo(event,&quot;$1&quot;)">$1</span>')}</div>`:''}
         <div class="card-desc">${c.description}</div>''', 'card top')
@@ -166,7 +174,34 @@ sub('''<div class="grid-wrap">
   <div class="grid" id="grid"></div>''', 'tip bar')
 
 sub('<div class="toast" id="toast"></div>',
- '''<!-- TEXT MESSAGE PREVIEW -->
+ '''<!-- BPS SCHOOL CALENDAR -->
+<div class="modal-overlay" id="cal-modal" onclick="calOverlayClick(event)">
+  <div class="modal" style="max-width:720px">
+    <div class="modal-header">
+      <div>
+        <h2>BPS school year 2026\u201327</h2>
+        <p>No-school days, early releases and the last day</p>
+      </div>
+      <button class="modal-close" onclick="closeCal()">\u2715</button>
+    </div>
+    <div style="padding:18px 28px 24px">
+      <div class="cal-lede">
+        School ends <strong>Tuesday, June 22, 2027</strong>, and that last day is a half day.
+        <strong>Friday, June 18</strong> is Juneteenth, so there is no school then either.
+        June 22 is the 180th day and only holds if no days are lost to snow \u2014 five
+        cancellations would run the year to <strong>Tuesday, June 29</strong>. The first full
+        week of summer is <strong>Monday, June 28</strong>.
+      </div>
+      <div id="cal-body"></div>
+      <div class="cal-src">
+        Source: Boston Public Schools SY26\u201327 district calendar, reviewed March 23, 2026 \u00b7
+        <a href="https://resources.finalsite.net/images/v1774278396/bostonpublicschoolsorg/uxaqrqu9hkkljhdcm3hq/SY26-27DistrictCalendar.pdf" target="_blank" rel="noopener">open the PDF</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TEXT MESSAGE PREVIEW -->
 <div class="modal-overlay" id="msg-modal" onclick="msgOverlayClick(event)">
   <div class="modal" style="max-width:580px">
     <div class="modal-header">
@@ -273,7 +308,12 @@ renderGrid(camps);''', '''// Init''', 'init render move')
 sub('''document.getElementById('results-bar').innerHTML=`Showing <strong>${camps.length}</strong> programs`;''',
     '''// initial render happens at the end of this script, once the saved list is ready''', 'init render')
 
-src = src.replace('</script>', open('inject.js', encoding='utf-8').read() + '\n</script>', 1)
+src = src.replace('</script>',
+  'const BPS = ' + json.dumps(bps, ensure_ascii=False) + ';\n'
+  # the calendar helpers have to exist before inject.js calls filter()
+  # for the first render, or BPS_LAST is still in the dead zone
+  + open('inject_bps.js', encoding='utf-8').read() + '\n'
+  + open('inject.js', encoding='utf-8').read() + '\n</script>', 1)
 edits += 1
 
 open('../summercamp2027.html','w',encoding='utf-8').write(src)

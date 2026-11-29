@@ -1,7 +1,7 @@
 You are the weekly maintenance job for the JQES summer camp directory, a public resource
 for families at Josiah Quincy Elementary School in Boston. Work only inside this repository.
 
-`camps2027.json` holds 61 camps. Each has `status` ("confirmed" once the camp has published
+`camps2027.json` holds 62 camps. Each has `status` ("confirmed" once the camp has published
 its summer 2027 dates, otherwise "tbc") and `regStatus` ("open", or "opens" with a `regDate`
 of YYYY-MM-DD, or "tbd"). `summercamp2027.html` is a single self-contained page built from
 that JSON. Families read it; a wrong date in front of them is far worse than a missed update.
@@ -9,7 +9,7 @@ that JSON. Families read it; a wrong date in front of them is far worse than a m
 Start by running: python3 -I build/weekly_check.py
 
 That sweep writes `build/weekly-findings.json` and edits nothing itself. Read it. It
-separates what it found into three lists, and each needs a different response.
+separates what it found into several lists, and each needs a different response.
 
 **`link_problems`** — the page returned 404 or 410, so it is genuinely gone. This is broken
 for every family reading our page too, so never pass over it. A dead link usually means the
@@ -33,6 +33,20 @@ If the page merely says the same thing in other words, change nothing.
 
 **`findings`** — a camp whose 2027 dates or registration date were unknown and whose page
 now shows a 2027 or registration signal. These are the ones to judge strictly, below.
+
+**`bps_calendar`** — not a camp. The page tells families when Boston Public Schools lets
+out, because twelve of the camps we list open their first session before school ends, and
+a family needs to see that collision before they pay. If `ok` is false, read the notes:
+
+  - If the SY26-27 PDF changed, download it from the `source` URL in
+    `build/bps_calendar.json` and read it (this Mac has no pdftotext; decompress the
+    content streams with zlib and pull the text operators). Check every date in
+    `bps_calendar.json` against it, especially `lastDay`, `latestLastDay` and the
+    recesses, update the file including its `sha256`, and rebuild. Verify each date
+    against the weekday grid printed in the PDF itself before you trust it.
+  - If next year's calendar appears, say so in your final message rather than acting on
+    it. It carries the fall 2027 start date, which would tell families how far into
+    August camp has to cover — worth adding, but it is Kristin's call.
 
 Each finding is a camp whose stored record says its 2027 dates or registration date are
 NOT yet known, together with text scraped from its website this morning.

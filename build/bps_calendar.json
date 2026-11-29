@@ -1,0 +1,121 @@
+{
+  "year": "2026-27",
+  "source": "https://resources.finalsite.net/images/v1774278396/bostonpublicschoolsorg/uxaqrqu9hkkljhdcm3hq/SY26-27DistrictCalendar.pdf",
+  "reviewed": "March 23, 2026",
+  "sha256": "781dfe9b7cb6e311ea939edfe333c6f5f1f314783be018c50cc339209a46da28",
+  "lastDay": "2027-06-22",
+  "lastDayNote": "Early release. This is the 180th day and holds only if no days are lost to cancellations.",
+  "latestLastDay": "2027-06-29",
+  "firstFullCampWeek": "2027-06-28",
+  "days": [
+    {
+      "d": "2026-09-08",
+      "t": "First day of school, grades 1-12",
+      "k": "start"
+    },
+    {
+      "d": "2026-09-10",
+      "t": "First day for Pre-K and Kindergarten",
+      "k": "start"
+    },
+    {
+      "d": "2026-10-06",
+      "t": "Early release for students",
+      "k": "early"
+    },
+    {
+      "d": "2026-10-12",
+      "t": "Indigenous Peoples' Day",
+      "k": "off"
+    },
+    {
+      "d": "2026-11-11",
+      "t": "Veterans Day",
+      "k": "off"
+    },
+    {
+      "d": "2026-11-25",
+      "t": "Early release for students and staff",
+      "k": "early"
+    },
+    {
+      "d": "2026-11-26",
+      "t": "Thanksgiving recess",
+      "k": "off",
+      "to": "2026-11-27"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Winter recess · students return January 5",
+      "k": "off",
+      "to": "2027-01-01"
+    },
+    {
+      "d": "2027-01-18",
+      "t": "Dr. Martin Luther King Jr. Day",
+      "k": "off"
+    },
+    {
+      "d": "2027-02-02",
+      "t": "Early release for students",
+      "k": "early"
+    },
+    {
+      "d": "2027-02-15",
+      "t": "Presidents Day",
+      "k": "off"
+    },
+    {
+      "d": "2027-02-16",
+      "t": "February recess · students return February 22",
+      "k": "off",
+      "to": "2027-02-19"
+    },
+    {
+      "d": "2027-03-26",
+      "t": "Good Friday",
+      "k": "off"
+    },
+    {
+      "d": "2027-04-19",
+      "t": "Patriots' Day",
+      "k": "off"
+    },
+    {
+      "d": "2027-04-20",
+      "t": "Spring recess · students return April 26",
+      "k": "off",
+      "to": "2027-04-23"
+    },
+    {
+      "d": "2027-05-31",
+      "t": "Memorial Day",
+      "k": "off"
+    },
+    {
+      "d": "2027-06-07",
+      "t": "Last day for seniors",
+      "k": "note"
+    },
+    {
+      "d": "2027-06-18",
+      "t": "Juneteenth observed",
+      "k": "off"
+    },
+    {
+      "d": "2027-06-21",
+      "t": "Early release for students",
+      "k": "early"
+    },
+    {
+      "d": "2027-06-22",
+      "t": "Last day of school · early release",
+      "k": "end"
+    },
+    {
+      "d": "2027-06-29",
+      "t": "Latest the year can run if five days are lost to cancellations",
+      "k": "note"
+    }
+  ]
+}

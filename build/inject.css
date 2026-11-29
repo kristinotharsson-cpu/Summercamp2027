@@ -157,3 +157,37 @@ table.cmp .rm:hover{color:var(--red);}
 .exp-btn.exp-text{background:#0D9488;font-size:0.9rem;padding:12px 20px;border-radius:9px;box-shadow:0 2px 8px rgba(13,148,136,0.35);}
 .exp-btn.exp-text:hover{background:#0B8077;}
 .export-row{align-items:center;}
+
+/* ── BPS school calendar ──
+   Plum: the one strip color not already spoken for. Green means registration
+   is open, slate means dates are set, amber means favorite, cyan means free. */
+.cal-chip{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.3);color:#fff;border-radius:99px;padding:3px 12px;font-family:'Nunito Sans',Avenir,sans-serif;font-size:0.78rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:all .15s;}
+.cal-chip:hover{background:rgba(255,255,255,0.22);border-color:rgba(255,255,255,0.55);}
+.school-flag{display:flex;align-items:flex-start;gap:7px;background:#FAF5FF;border:1px solid #E9D5FF;border-left:4px solid #9333EA;border-radius:7px;padding:7px 10px;margin-bottom:10px;font-size:0.73rem;font-weight:600;line-height:1.45;color:#6B21A8;}
+.school-flag .sf-ic{flex-shrink:0;font-size:0.88rem;line-height:1.2;}
+.cal-lede{background:#FAF5FF;border:1px solid #E9D5FF;border-radius:9px;padding:13px 15px;margin-bottom:16px;font-size:0.85rem;line-height:1.6;color:#581C87;}
+.cal-lede strong{color:#3B0764;}
+.cal-row{display:grid;grid-template-columns:140px 1fr auto;gap:12px;align-items:baseline;padding:9px 12px;border-bottom:1px solid var(--border);font-size:0.82rem;}
+.cal-row:last-child{border-bottom:none;}
+.cal-when{font-weight:800;color:var(--text);white-space:nowrap;}
+.cal-what{color:#444;line-height:1.45;}
+.cal-kind{font-size:0.64rem;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;padding:2px 8px;border-radius:5px;white-space:nowrap;}
+.cal-off   .cal-kind{background:#FEE2E2;color:#991B1B;}
+.cal-early .cal-kind{background:#FEF3C7;color:#92400E;}
+.cal-start .cal-kind{background:#DBEAFE;color:#1E40AF;}
+.cal-end   .cal-kind{background:#EDE9FE;color:#5B21B6;}
+.cal-note  .cal-kind{background:#F1F5F9;color:#475569;}
+.cal-end   .cal-when,.cal-end .cal-what{color:#5B21B6;font-weight:700;}
+.cal-src{padding:14px 2px 2px;font-size:0.72rem;color:var(--gray);line-height:1.5;}
+.cal-src a{color:var(--blue);font-weight:700;}
+@media(max-width:620px){
+  .cal-row{grid-template-columns:1fr auto;gap:4px 10px;}
+  .cal-when{grid-column:1;}
+  .cal-kind{grid-column:2;grid-row:1;}
+  .cal-what{grid-column:1/-1;}
+}
+/* the dot only separates things while the strip is one line */
+@media(max-width:760px){
+  .hdr-sep{display:none;}
+  .cal-chip{margin-top:2px;}
+}

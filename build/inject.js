@@ -248,7 +248,9 @@ function buildPlannerWorkbook(){
 
     // ── dropdowns so nobody has to remember the words ──
     for (let r = firstDataRow; r <= lastRow; r++){
-      ws.getCell(r,1).dataValidation = {type:'list', allowBlank:true, formulae:['"☐,☑"']};
+      // blank + a TRUE/FALSE list is exactly what Google Sheets emits for its own
+      // checkboxes, so the import comes back as a real tickable box, not a dropdown
+      ws.getCell(r,1).dataValidation = {type:'list', allowBlank:true, formulae:['"TRUE,FALSE"']};
       ws.getCell(r,2).dataValidation = {type:'list', allowBlank:true,
         formulae:['"Not yet,Interested,Applied,Registered,Waitlisted,Passed"']};
       ws.getCell(r,3).dataValidation = {type:'list', allowBlank:true, formulae:['"1,2,3,4,5"']};
@@ -267,7 +269,7 @@ function buildPlannerWorkbook(){
        style:{fill:fill(GRAY), font:{color:{argb:GRAY_T}}}}
     ]});
     ws.addConditionalFormatting({ref:`A${firstDataRow}:A${lastRow}`, rules:[
-      {type:'containsText', operator:'containsText', text:'☑', priority:1,
+      {type:'expression', formulae:[`A${firstDataRow}=TRUE`], priority:1,
        style:{fill:fill(GREEN), font:{bold:true, color:{argb:GREEN_T}}}}
     ]});
     ws.addConditionalFormatting({ref:`C${firstDataRow}:C${lastRow}`, rules:[
@@ -297,7 +299,7 @@ function buildPlannerWorkbook(){
 
       ws2.mergeCells(2, 1, 2, last);
       const s2 = ws2.getCell(2,1);
-      s2.value = 'A tick box means that camp runs that week. Tick the one you want and the week is covered; a dash means it does not run.';
+      s2.value = 'Every empty cell is a week that camp runs — tick the ones you want. A dash means the camp does not run that week. Weeks that overlap the school year say so.';
       s2.fill = fill(CREAM); s2.font = {italic:true, size:10, color:{argb:'FF7B3F00'}};
       s2.alignment = {vertical:'middle', indent:1};
       ws2.getRow(2).height = 18;
@@ -315,17 +317,25 @@ function buildPlannerWorkbook(){
       weeks.forEach((wk, wi) => {
         const row = ws2.getRow(4 + wi);
         const lbl = row.getCell(1);
-        lbl.value = 'week of ' + wk.toLocaleDateString('en-US', {month:'short', day:'numeric'});
-        lbl.fill = fill(CREAM); lbl.font = {bold:true, size:10}; lbl.border = box;
-        lbl.alignment = {vertical:'middle'};
+        const wkNote = schoolWeekNote(wk);
+        const wkLabel = 'week of ' + wk.toLocaleDateString('en-US', {month:'short', day:'numeric'});
+        if (wkNote){
+          lbl.value = {richText:[
+            {text: wkLabel, font:{bold:true, size:10, color:{argb:'FF1F2937'}}},
+            {text: '\n' + wkNote, font:{size:8, italic:true, color:{argb:'FF9A3412'}}}
+          ]};
+        } else {
+          lbl.value = wkLabel;
+          lbl.font = {bold:true, size:10};
+        }
+        lbl.fill = fill(CREAM); lbl.border = box;
+        lbl.alignment = {vertical:'middle', wrapText:true};
         list.forEach((c, ci) => {
           const cell = row.getCell(ci + 2);
           cell.border = box;
           cell.alignment = {vertical:'middle', horizontal:'center'};
           if (campCoversWeek(c, wk)){
-            cell.value = '☐';
-            cell.font = {size:12};
-            cell.dataValidation = {type:'list', allowBlank:true, formulae:['"☐,☑"']};
+            cell.dataValidation = {type:'list', allowBlank:true, formulae:['"TRUE,FALSE"']};
           } else {
             cell.value = '—';
             cell.fill = fill('FFF4F4F4');
@@ -334,13 +344,13 @@ function buildPlannerWorkbook(){
         });
         const n = row.getCell(list.length + 2);
         n.fill = fill(CREAM); n.border = box;
-        row.height = 22;
+        row.height = schoolWeekNote(wk) ? 32 : 22;
       });
 
       // a ticked box goes green, so a planned summer reads at a glance
       ws2.addConditionalFormatting({
         ref: `B4:${String.fromCharCode(65 + list.length)}${3 + weeks.length}`,
-        rules: [{type:'containsText', operator:'containsText', text:'☑', priority:1,
+        rules: [{type:'expression', formulae:['B4=TRUE'], priority:1,
                  style:{fill:fill(GREEN), font:{bold:true, color:{argb:GREEN_T}}}}]
       });
     }

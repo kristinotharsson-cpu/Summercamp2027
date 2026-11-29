@@ -360,6 +360,40 @@ table.cmp .rm:hover{color:var(--red);}
 .exp-btn.exp-text{background:#0D9488;font-size:0.9rem;padding:12px 20px;border-radius:9px;box-shadow:0 2px 8px rgba(13,148,136,0.35);}
 .exp-btn.exp-text:hover{background:#0B8077;}
 .export-row{align-items:center;}
+
+/* ── BPS school calendar ──
+   Plum: the one strip color not already spoken for. Green means registration
+   is open, slate means dates are set, amber means favorite, cyan means free. */
+.cal-chip{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.3);color:#fff;border-radius:99px;padding:3px 12px;font-family:'Nunito Sans',Avenir,sans-serif;font-size:0.78rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:all .15s;}
+.cal-chip:hover{background:rgba(255,255,255,0.22);border-color:rgba(255,255,255,0.55);}
+.school-flag{display:flex;align-items:flex-start;gap:7px;background:#FAF5FF;border:1px solid #E9D5FF;border-left:4px solid #9333EA;border-radius:7px;padding:7px 10px;margin-bottom:10px;font-size:0.73rem;font-weight:600;line-height:1.45;color:#6B21A8;}
+.school-flag .sf-ic{flex-shrink:0;font-size:0.88rem;line-height:1.2;}
+.cal-lede{background:#FAF5FF;border:1px solid #E9D5FF;border-radius:9px;padding:13px 15px;margin-bottom:16px;font-size:0.85rem;line-height:1.6;color:#581C87;}
+.cal-lede strong{color:#3B0764;}
+.cal-row{display:grid;grid-template-columns:140px 1fr auto;gap:12px;align-items:baseline;padding:9px 12px;border-bottom:1px solid var(--border);font-size:0.82rem;}
+.cal-row:last-child{border-bottom:none;}
+.cal-when{font-weight:800;color:var(--text);white-space:nowrap;}
+.cal-what{color:#444;line-height:1.45;}
+.cal-kind{font-size:0.64rem;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;padding:2px 8px;border-radius:5px;white-space:nowrap;}
+.cal-off   .cal-kind{background:#FEE2E2;color:#991B1B;}
+.cal-early .cal-kind{background:#FEF3C7;color:#92400E;}
+.cal-start .cal-kind{background:#DBEAFE;color:#1E40AF;}
+.cal-end   .cal-kind{background:#EDE9FE;color:#5B21B6;}
+.cal-note  .cal-kind{background:#F1F5F9;color:#475569;}
+.cal-end   .cal-when,.cal-end .cal-what{color:#5B21B6;font-weight:700;}
+.cal-src{padding:14px 2px 2px;font-size:0.72rem;color:var(--gray);line-height:1.5;}
+.cal-src a{color:var(--blue);font-weight:700;}
+@media(max-width:620px){
+  .cal-row{grid-template-columns:1fr auto;gap:4px 10px;}
+  .cal-when{grid-column:1;}
+  .cal-kind{grid-column:2;grid-row:1;}
+  .cal-what{grid-column:1/-1;}
+}
+/* the dot only separates things while the strip is one line */
+@media(max-width:760px){
+  .hdr-sep{display:none;}
+  .cal-chip{margin-top:2px;}
+}
 </style>
 </head>
 <body>
@@ -390,6 +424,9 @@ table.cmp .rm:hover{color:var(--red);}
   <div style="background:rgba(255,255,255,0.08);border-top:1px solid rgba(255,255,255,0.12);padding:10px 40px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
     <span style="font-size:0.8rem;color:rgba(255,255,255,0.75);"><strong style="color:#FCD34D;">15 of 62</strong> programs have published their 2027 dates.</span>
     <span id="freshness" style="font-size:0.8rem;"></span>
+    <span class="hdr-sep" style="font-size:0.8rem;color:rgba(255,255,255,0.45);">·</span>
+    <span style="font-size:0.8rem;color:rgba(255,255,255,0.75);">BPS school year ends <strong style="color:#FCD34D;">Tuesday, June 22</strong>.</span>
+    <button class="cal-chip" onclick="openCal()" title="Boston Public Schools 2026–27 calendar">🏫 School calendar</button>
   </div>
 </header>
 
@@ -600,6 +637,33 @@ table.cmp .rm:hover{color:var(--red);}
 
 
 
+    </div>
+  </div>
+</div>
+
+<!-- BPS SCHOOL CALENDAR -->
+<div class="modal-overlay" id="cal-modal" onclick="calOverlayClick(event)">
+  <div class="modal" style="max-width:720px">
+    <div class="modal-header">
+      <div>
+        <h2>BPS school year 2026–27</h2>
+        <p>No-school days, early releases and the last day</p>
+      </div>
+      <button class="modal-close" onclick="closeCal()">✕</button>
+    </div>
+    <div style="padding:18px 28px 24px">
+      <div class="cal-lede">
+        School ends <strong>Tuesday, June 22, 2027</strong>, and that last day is a half day.
+        <strong>Friday, June 18</strong> is Juneteenth, so there is no school then either.
+        June 22 is the 180th day and only holds if no days are lost to snow — five
+        cancellations would run the year to <strong>Tuesday, June 29</strong>. The first full
+        week of summer is <strong>Monday, June 28</strong>.
+      </div>
+      <div id="cal-body"></div>
+      <div class="cal-src">
+        Source: Boston Public Schools SY26–27 district calendar, reviewed March 23, 2026 ·
+        <a href="https://resources.finalsite.net/images/v1774278396/bostonpublicschoolsorg/uxaqrqu9hkkljhdcm3hq/SY26-27DistrictCalendar.pdf" target="_blank" rel="noopener">open the PDF</a>
+      </div>
     </div>
   </div>
 </div>
@@ -864,6 +928,7 @@ function renderGrid(list){
     const strip=c.status==='confirmed'
       ?`<div class="status-strip ok"><span class="hd">✓ Camp has published its 2027 dates</span><span class="chk">Checked ${c.checked}</span></div>`
       :`<div class="status-strip tbc"><span class="hd">2027 dates not yet posted</span>${c.note?`<span class="nt">${c.note}</span>`:''}<span class="chk">Checked ${c.checked}</span></div>`;
+    const schoolFlag=(()=>{const w=schoolOverlap(c);return w?`<div class="school-flag"><span class="sf-ic">🏫</span><span>${w}</span></div>`:''})();
     const ri=regInfo(c);
     const regFlag=`<div class="reg-flag ${ri.cls}"><span class="dot"></span><span>${ri.text}</span>${ri.cd?`<span class="cd">${ri.cd}</span>`:''}</div>`;
     const href=c.url||'#';
@@ -879,6 +944,7 @@ function renderGrid(list){
         <div class="badges-row">${catBadges}</div>
         ${strip}
         ${regFlag}
+        ${schoolFlag}
         ${c.regStatus==='opens'&&c.regDate?`<div class="remind-row"><button class="remind-btn" onclick="return addToGoogleCal(event,'${c.id}')" title="Opens a pre-filled event in Google Calendar — you still have to press Save. Needs you to be signed in to Google.">⏰ Google Calendar</button><button class="remind-btn ics" onclick="return downloadIcs(event,'${c.id}')" title="Downloads a calendar file that opens in Apple Calendar, Outlook or Google Calendar. Works whether or not you are signed in.">📅 Apple / Outlook (.ics)</button></div>`:''}
         ${c.favoriteNote?`<div class="fav-note">${c.favoriteNote.replace(/([\w.+-]+@[\w.-]+)/,'<span class="mail-link" role="link" tabindex="0" onclick="mailTo(event,&quot;$1&quot;)" onkeydown="if(event.key===&quot;Enter&quot;)mailTo(event,&quot;$1&quot;)">$1</span>')}</div>`:''}
         <div class="mini-dates"><span class="ml">2027 dates</span><span class="mv">${clipFor(c.dates, 95)}</span></div>
@@ -1044,6 +1110,83 @@ document.getElementById('reg-stat').textContent=camps.filter(c=>c.regStatus==='o
 
 
 // initial render happens at the end of this script, once the saved list is ready
+const BPS = {"year": "2026-27", "source": "https://resources.finalsite.net/images/v1774278396/bostonpublicschoolsorg/uxaqrqu9hkkljhdcm3hq/SY26-27DistrictCalendar.pdf", "reviewed": "March 23, 2026", "sha256": "781dfe9b7cb6e311ea939edfe333c6f5f1f314783be018c50cc339209a46da28", "lastDay": "2027-06-22", "lastDayNote": "Early release. This is the 180th day and holds only if no days are lost to cancellations.", "latestLastDay": "2027-06-29", "firstFullCampWeek": "2027-06-28", "days": [{"d": "2026-09-08", "t": "First day of school, grades 1-12", "k": "start"}, {"d": "2026-09-10", "t": "First day for Pre-K and Kindergarten", "k": "start"}, {"d": "2026-10-06", "t": "Early release for students", "k": "early"}, {"d": "2026-10-12", "t": "Indigenous Peoples' Day", "k": "off"}, {"d": "2026-11-11", "t": "Veterans Day", "k": "off"}, {"d": "2026-11-25", "t": "Early release for students and staff", "k": "early"}, {"d": "2026-11-26", "t": "Thanksgiving recess", "k": "off", "to": "2026-11-27"}, {"d": "2026-12-24", "t": "Winter recess · students return January 5", "k": "off", "to": "2027-01-01"}, {"d": "2027-01-18", "t": "Dr. Martin Luther King Jr. Day", "k": "off"}, {"d": "2027-02-02", "t": "Early release for students", "k": "early"}, {"d": "2027-02-15", "t": "Presidents Day", "k": "off"}, {"d": "2027-02-16", "t": "February recess · students return February 22", "k": "off", "to": "2027-02-19"}, {"d": "2027-03-26", "t": "Good Friday", "k": "off"}, {"d": "2027-04-19", "t": "Patriots' Day", "k": "off"}, {"d": "2027-04-20", "t": "Spring recess · students return April 26", "k": "off", "to": "2027-04-23"}, {"d": "2027-05-31", "t": "Memorial Day", "k": "off"}, {"d": "2027-06-07", "t": "Last day for seniors", "k": "note"}, {"d": "2027-06-18", "t": "Juneteenth observed", "k": "off"}, {"d": "2027-06-21", "t": "Early release for students", "k": "early"}, {"d": "2027-06-22", "t": "Last day of school · early release", "k": "end"}, {"d": "2027-06-29", "t": "Latest the year can run if five days are lost to cancellations", "k": "note"}]};
+/* ════════ BPS SCHOOL CALENDAR ════════
+   BPS publishes one district calendar a year. What a camp-shopping family needs
+   out of it is narrow: when does school actually stop, and which camp weeks
+   collide with it. Everything else lives behind the "School calendar" button. */
+
+function bpsDay(iso){ return new Date(iso + 'T12:00:00'); }
+const BPS_LAST   = bpsDay(BPS.lastDay);          // Tue, June 22, 2027
+const BPS_LATEST = bpsDay(BPS.latestLastDay);    // Tue, June 29 — five snow days
+
+/* a Monday in the planner → what school is doing that week */
+function schoolWeekNote(wk){
+  const end = new Date(wk); end.setDate(end.getDate() + 6);
+  if (end < BPS_LAST)   return 'BPS still in session';
+  if (wk  <= BPS_LAST)  return 'School until Tue, June 22';
+  if (wk  <= BPS_LATEST) return 'Snow days could run school to June 29';
+  return '';
+}
+
+/* the earliest real session a camp runs (lone dates in prose are not sessions) */
+function campFirstStart(c){
+  const rs = parseCampDateRanges(c.dates).filter(r => (r.end - r.start) / 86400000 >= 1);
+  if (!rs.length) return null;
+  let m = rs[0].start;
+  rs.forEach(r => { if (r.start < m) m = r.start; });
+  return m;
+}
+
+/* the warning that goes on a card: this camp opens before BPS lets out */
+function schoolOverlap(c){
+  if (c.status !== 'confirmed') return '';
+  const s = campFirstStart(c);
+  if (!s || s > BPS_LAST) return '';
+  const when = s.toLocaleDateString('en-US', {month:'long', day:'numeric'});
+  return 'First session starts ' + when + ' — BPS is in school through Tuesday, June 22';
+}
+
+/* ── the full calendar, on demand ── */
+function fmtCalDate(iso, to){
+  const d = bpsDay(iso);
+  if (!to) return d.toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'});
+  const e = bpsDay(to);
+  const tail = d.getMonth() === e.getMonth()
+    ? e.toLocaleDateString('en-US', {day:'numeric'})
+    : e.toLocaleDateString('en-US', {month:'short', day:'numeric'});
+  return d.toLocaleDateString('en-US', {month:'short', day:'numeric'}) + '–' + tail;
+}
+const CAL_KIND = {
+  off:   ['No school',    'cal-off'],
+  early: ['Early release','cal-early'],
+  start: ['School starts','cal-start'],
+  end:   ['Last day',     'cal-end'],
+  note:  ['Good to know', 'cal-note']
+};
+function renderCal(){
+  const body = document.getElementById('cal-body');
+  if (!body) return;
+  body.innerHTML = BPS.days.map(d => {
+    const k = CAL_KIND[d.k] || CAL_KIND.note;
+    return '<div class="cal-row ' + k[1] + '">'
+         + '<span class="cal-when">' + esc(fmtCalDate(d.d, d.to)) + '</span>'
+         + '<span class="cal-what">' + esc(d.t) + '</span>'
+         + '<span class="cal-kind">' + k[0] + '</span>'
+         + '</div>';
+  }).join('');
+}
+function openCal(){
+  renderCal();
+  document.getElementById('cal-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeCal(){
+  document.getElementById('cal-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function calOverlayClick(e){ if (e.target.id === 'cal-modal') closeCal(); }
+
 
 /* ════════ MY LIST · COMPARE · EXPORT ════════ */
 const LS_KEY = 'jqes-summer-2027-list';
@@ -1294,7 +1437,9 @@ function buildPlannerWorkbook(){
 
     // ── dropdowns so nobody has to remember the words ──
     for (let r = firstDataRow; r <= lastRow; r++){
-      ws.getCell(r,1).dataValidation = {type:'list', allowBlank:true, formulae:['"☐,☑"']};
+      // blank + a TRUE/FALSE list is exactly what Google Sheets emits for its own
+      // checkboxes, so the import comes back as a real tickable box, not a dropdown
+      ws.getCell(r,1).dataValidation = {type:'list', allowBlank:true, formulae:['"TRUE,FALSE"']};
       ws.getCell(r,2).dataValidation = {type:'list', allowBlank:true,
         formulae:['"Not yet,Interested,Applied,Registered,Waitlisted,Passed"']};
       ws.getCell(r,3).dataValidation = {type:'list', allowBlank:true, formulae:['"1,2,3,4,5"']};
@@ -1313,7 +1458,7 @@ function buildPlannerWorkbook(){
        style:{fill:fill(GRAY), font:{color:{argb:GRAY_T}}}}
     ]});
     ws.addConditionalFormatting({ref:`A${firstDataRow}:A${lastRow}`, rules:[
-      {type:'containsText', operator:'containsText', text:'☑', priority:1,
+      {type:'expression', formulae:[`A${firstDataRow}=TRUE`], priority:1,
        style:{fill:fill(GREEN), font:{bold:true, color:{argb:GREEN_T}}}}
     ]});
     ws.addConditionalFormatting({ref:`C${firstDataRow}:C${lastRow}`, rules:[
@@ -1343,7 +1488,7 @@ function buildPlannerWorkbook(){
 
       ws2.mergeCells(2, 1, 2, last);
       const s2 = ws2.getCell(2,1);
-      s2.value = 'A tick box means that camp runs that week. Tick the one you want and the week is covered; a dash means it does not run.';
+      s2.value = 'Every empty cell is a week that camp runs — tick the ones you want. A dash means the camp does not run that week. Weeks that overlap the school year say so.';
       s2.fill = fill(CREAM); s2.font = {italic:true, size:10, color:{argb:'FF7B3F00'}};
       s2.alignment = {vertical:'middle', indent:1};
       ws2.getRow(2).height = 18;
@@ -1361,17 +1506,25 @@ function buildPlannerWorkbook(){
       weeks.forEach((wk, wi) => {
         const row = ws2.getRow(4 + wi);
         const lbl = row.getCell(1);
-        lbl.value = 'week of ' + wk.toLocaleDateString('en-US', {month:'short', day:'numeric'});
-        lbl.fill = fill(CREAM); lbl.font = {bold:true, size:10}; lbl.border = box;
-        lbl.alignment = {vertical:'middle'};
+        const wkNote = schoolWeekNote(wk);
+        const wkLabel = 'week of ' + wk.toLocaleDateString('en-US', {month:'short', day:'numeric'});
+        if (wkNote){
+          lbl.value = {richText:[
+            {text: wkLabel, font:{bold:true, size:10, color:{argb:'FF1F2937'}}},
+            {text: '\n' + wkNote, font:{size:8, italic:true, color:{argb:'FF9A3412'}}}
+          ]};
+        } else {
+          lbl.value = wkLabel;
+          lbl.font = {bold:true, size:10};
+        }
+        lbl.fill = fill(CREAM); lbl.border = box;
+        lbl.alignment = {vertical:'middle', wrapText:true};
         list.forEach((c, ci) => {
           const cell = row.getCell(ci + 2);
           cell.border = box;
           cell.alignment = {vertical:'middle', horizontal:'center'};
           if (campCoversWeek(c, wk)){
-            cell.value = '☐';
-            cell.font = {size:12};
-            cell.dataValidation = {type:'list', allowBlank:true, formulae:['"☐,☑"']};
+            cell.dataValidation = {type:'list', allowBlank:true, formulae:['"TRUE,FALSE"']};
           } else {
             cell.value = '—';
             cell.fill = fill('FFF4F4F4');
@@ -1380,13 +1533,13 @@ function buildPlannerWorkbook(){
         });
         const n = row.getCell(list.length + 2);
         n.fill = fill(CREAM); n.border = box;
-        row.height = 22;
+        row.height = schoolWeekNote(wk) ? 32 : 22;
       });
 
       // a ticked box goes green, so a planned summer reads at a glance
       ws2.addConditionalFormatting({
         ref: `B4:${String.fromCharCode(65 + list.length)}${3 + weeks.length}`,
-        rules: [{type:'containsText', operator:'containsText', text:'☑', priority:1,
+        rules: [{type:'expression', formulae:['B4=TRUE'], priority:1,
                  style:{fill:fill(GREEN), font:{bold:true, color:{argb:GREEN_T}}}}]
       });
     }

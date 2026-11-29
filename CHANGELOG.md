@@ -1,5 +1,46 @@
 # Changelog
 
+## 2026-11-29 — BPS school calendar + real checkboxes in the planner
+
+### The school year is now on the page
+Added the Boston Public Schools SY26-27 district calendar (`build/bps_calendar.json`,
+read from the district PDF and checked date by date against the weekday grid printed
+in that PDF).
+
+What it changes for families:
+- The header now says **BPS school year ends Tuesday, June 22**, with a
+  **School calendar** button that opens every no-school day, early release and recess.
+- **Twelve of the fifteen confirmed camps open before school lets out**, and each of
+  those cards now carries a plum "first session starts <date> — BPS is in school
+  through Tuesday, June 22" line. Five of them (Hill House ×2, Minni × Urbanity,
+  Nike Tennis at MIT, Urbanity) start the week of **June 14**, when school runs
+  Monday to Thursday.
+- The Excel "Pick your weeks" tab labels the weeks that collide: *BPS still in
+  session* (week of June 14), *School until Tue, June 22* (week of June 21) and
+  *Snow days could run school to June 29* (week of June 28).
+
+Two facts from the PDF worth keeping straight: **Friday, June 18 is Juneteenth**
+(observed, since the 19th falls on a Saturday), so that week is Monday to Thursday
+too; and June 22 is the 180th day *only if no days are lost to snow* — five
+cancellations would run the year to **Tuesday, June 29**.
+
+### Checkboxes instead of dropdowns
+The planner's tick columns were a data-validation list of `☐,☑`, which Google Sheets
+renders as a dropdown chip rather than a checkbox. They are now blank cells with a
+`TRUE,FALSE` list validation — the format Google Sheets itself writes when it exports
+its own checkboxes — and the green highlight is an expression rule on `=TRUE` instead
+of a text match. Applies to both the shortlist column on the main tab and every
+tickable cell on "Pick your weeks".
+
+### The weekly job watches the calendar too
+`build/weekly_check.py` now hashes the district PDF each run and flags it if BPS
+revises it, and watches the BPS calendar page for next year's file — that one would
+carry the fall 2027 start date, which says how far into August camp has to cover.
+`build/weekly_prompt.md` tells the review step what to do with either.
+
+### Changed
+No camp records changed. This was the page, the planner and the weekly job.
+
 ## 2026-11-17 — weekly check
 The weekly check ran but could not reach any camp website: all 51 camps came back unreachable (the environment's egress proxy refused every outbound connection with 403). No camps were changed. No camps were judged ambiguous. Nothing conclusive was found, and camps2027.json and summercamp2027.html are unchanged. The check needs to be re-run from an environment with outbound web access.
 

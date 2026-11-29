@@ -6,7 +6,7 @@ successfully fetched. That is a fact the script knows — the page was looked at
 today — not a judgment about what the page said. Everything else is left for the
 review step, because a wrong date in front of a family is worse than a missed
 update. Without this, camps that are re-checked every week but never change keep
-an ageing date and eventually trip the page's own staleness warning.
+an aging date and eventually trip the page's own staleness warning.
 
 Three things get surfaced, and none of them are decided here:
 
@@ -18,7 +18,7 @@ Three things get surfaced, and none of them are decided here:
                  schedule after we had recorded a one-line summary.
   findings       a camp with unknown dates now shows a 2027 or registration signal.
 """
-import json, re, html, os, sys, subprocess, datetime, tempfile
+import json, re, html, os, sys, subprocess, datetime, tempfile, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -63,6 +63,52 @@ def fetch(url, dest):
     r = subprocess.run(['curl','-sS','-L','--max-time','30','--compressed','-A',UA,
                         '-o',dest,'-w','%{http_code}', url], capture_output=True, text=True)
     return (r.stdout or '').strip() or '000'
+
+def check_bps_calendar():
+    """The school year is half the reason a family picks one camp week over
+    another, so a revised district calendar matters as much as a camp's own
+    page. BPS re-posts the same PDF URL when it revises, so hash it; and watch
+    the calendar landing page for next year's file appearing, because that one
+    carries the fall 2027 start date."""
+    import hashlib
+    cal_path = os.path.join(HERE, 'bps_calendar.json')
+    cal = json.load(open(cal_path, encoding='utf-8'))
+    out = {'ok': True, 'notes': []}
+    tmp = tempfile.mkdtemp(prefix='bpscal-')
+
+    pdf = os.path.join(tmp, 'cal.pdf')
+    code = fetch(cal['source'], pdf)
+    if code != '200' or not os.path.exists(pdf) or os.path.getsize(pdf) < 1000:
+        out['ok'] = False
+        out['notes'].append('Could not read the %s calendar PDF (HTTP %s).'
+                            % (cal['year'], code))
+    else:
+        h = hashlib.sha256(open(pdf, 'rb').read()).hexdigest()
+        if h != cal.get('sha256'):
+            out['ok'] = False
+            out['notes'].append(
+                'The %s calendar PDF CHANGED (sha256 %s -> %s). Re-read it and '
+                'update build/bps_calendar.json - last day, early releases, recesses - '
+                'then rebuild.' % (cal['year'], str(cal.get('sha256'))[:12], h[:12]))
+
+    land = os.path.join(tmp, 'landing.html')
+    if fetch('https://www.bostonpublicschools.org/calendar', land) == '200':
+        try:
+            txt = open(land, 'rb').read().decode('utf-8', 'replace')
+        except Exception:
+            txt = ''
+        for tag in ('SY27-28', 'SY2728', '2027-28', '2027-2028'):
+            if tag in txt:
+                out['ok'] = False
+                out['notes'].append(
+                    'The BPS calendar page mentions "%s" - next year\'s calendar may be '
+                    'out. It would give the fall 2027 start date, which tells families '
+                    'how far into August camp has to cover.' % tag)
+                break
+
+    shutil.rmtree(tmp, ignore_errors=True)
+    return out
+
 
 def main():
     camps = json.load(open('camps2027.json'))
@@ -126,18 +172,24 @@ def main():
     if stamped:
         json.dump(camps, open('camps2027.json', 'w'), ensure_ascii=False, indent=1)
 
+    bps_cal = check_bps_calendar()
+
     out = {'checked_at': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
+           'bps_calendar': bps_cal,
            'checked_stamped': stamped,
            'camps_checked': len(targets),
            'link_problems': link_problems, 'unreadable': unreadable,
            'changed': changed, 'findings': findings,
-           'with_signals': len(findings) + len(changed) + len(link_problems)}
+           'with_signals': (len(findings) + len(changed) + len(link_problems)
+                            + (0 if bps_cal['ok'] else 1))}
     json.dump(out, open(os.path.join(HERE, 'weekly-findings.json'), 'w'),
               ensure_ascii=False, indent=1)
 
     print(f"checked {len(targets)} camps · stamped {stamped} as checked today · "
           f"{len(link_problems)} dead links · {len(unreadable)} unreadable · "
           f"{len(changed)} confirmed camps showing new dates · {len(findings)} with a signal")
+    for n in bps_cal['notes']:
+        print(f"\n>> BPS CALENDAR  {n}")
     for p in link_problems:
         print(f"\n!! DEAD {p['http']}  {p['name']}\n   {p['url']}")
     for p in unreadable:
