@@ -3,7 +3,7 @@
 Every program checked against its own website on **November 17, 2026**.
 
 - **62 programs** total — 15 have published 2027 dates, 47 have not yet
-- **10 open for registration now**, 5 with a dated opening
+- **10 open for registration now**, 6 with a dated opening
 - **8 marked as JQES Family Favorites**
 
 
@@ -13,6 +13,8 @@ Every program checked against its own website on **November 17, 2026**.
   Tickets on sale Tue, Dec 8, 2026 at 10am · Registration for each class closes at 12pm the Friday before it starts · MFA members get a discount
 - **2026-12-09** — Summer at BB&N (Buckingham Browne & Nichols)  
   Opens Wed, Dec 9, 2026 at noon
+- **2026-12-15** — Charles River School Summer Programs (Dover)  
+  Registration for Summer 2027 opens Tue, Dec 15, 2026
 - **2027-01-11** — Girl Scouts Day Camp – Camp Cedar Hill (Waltham)  
   Returning campers and active Girl Scouts of Eastern Massachusetts members open Mon, Jan 11, 2027 at 12pm · Date for everyone else not yet announced
 - **2027-01-19** — Hill House Day Camp  
@@ -213,7 +215,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Camp Harborview | 2027 dates not yet listed. | https://campharborview.org/summer-camp/ |
 | Camp Shriver at UMass Boston | 2026 program listed; applications usually due end of March. | https://www.umb.edu/csde/camp-shriver-community/camp-shriver/ |
 | Castle Square – Square Roots Summer Program | No 2027 dates posted. | https://www.cstoboston.org/square-roots |
-| Charles River School Summer Programs (Dover) | Site blocked automated checking — confirm dates directly. | https://www.charlesriverschool.org/summer |
+| Charles River School Summer Programs (Dover) | Their site blocks automated checking, so the weekly job cannot read it — the 2027 session dates need a person to look. | https://www.charlesriverschool.org/crs-summer/learn-more/session-dates-and-rates/ |
 | CitySprouts Summer Green Team | 2026 program still listed. | https://www.citysprouts.org/summergreenteam |
 | Community Boat Building Summer Program | 2026 sessions still listed. | https://www.communityboatbuilding.org/summer-program |
 | Community Music Center of Boston – SummerARTS & Music | 2026 sessions still listed. | https://cmcb.org/programs/summerarts-music/ |
@@ -224,10 +226,10 @@ Every program checked against its own website on **November 17, 2026**.
 | Ivy Seed | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.ivy-seed.com/summercamps |
 | Kwong Kow Chinese School Summer Program | 2026 program (June 29 – Aug 28) still listed. | https://www.kwongkowschool.org/summer |
 | LINX Summer Camps (Wellesley) | Site says registration is open for 2027, but session dates are not listed yet. | https://linxcamps.com/ |
-| Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://www.littlepandachildcare.com/ |
+| Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://littlepandachildcare.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | Blue Hills camp page has moved; 2027 sessions not yet listed. | https://www.massaudubon.org/programs/blue-hills |
 | MIT All Sports Summer Day Camp | 2026 sessions still listed. | https://www.mitrecsports.com/mit-day-camp22/ |
-| New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | No 2027 dates posted yet. | https://www.scoutspirit.org/ |
+| New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | Their old scoutspirit.org address no longer resolves. The new site is in maintenance mode as of Nov 28, 2026 — worth trying again, or contacting Pack 617. | https://newenglandbasecamp.org/ |
 | Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
 | Nory | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.nory.co/boston/ |
 | PBHA / Chinatown Adventure | 2026 program still listed. | https://pbha.org/sup |
@@ -237,7 +239,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Rock Spot Climbing Camp | 2027 sessions are not in the booking calendar yet. | https://climber.hellocapitan.com/rockspot/schedule/events/95/?event_types=2469 |
 | Steve & Kate's Camp | 2026 season still listed. | https://steveandkatescamp.com/ |
 | Sunset Point Camp (Catholic Charities Boston) | 2026 season still listed. | https://www.ccab.org/family-youth-services-after-school-summer-programs-sunset-point-camp/ |
-| Tenacity – Summer Tennis & Reading Program | No 2027 dates posted yet. | https://tenacity.org/summer-tennis-reading-program-boston/ |
+| Tenacity – Summer Tennis & Reading Program | Their server refuses automated requests, so the weekly job cannot read it. The link works fine in a browser. | https://tenacity.org/summer-tennis-reading-program-boston/ |
 | Wang YMCA Day Camp | Registration is closed — the Y says to check back mid-November for 2027 information. Day Camp Open House Sat Jan 23, 2027, 10am–12pm. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
 | Wheelock Family Theatre Camp | Summer class page has moved and 2027 listings are not up yet. | https://www.wheelockfamilytheatre.org/education/ |
 | YMCA Summer Camps @ Wang YMCA | Registration is closed — the Y says to check back mid-November for 2027 information. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
@@ -249,7 +251,6 @@ Every program checked against its own website on **November 17, 2026**.
 - **Agassiz Village (Overnight, Poland ME)** — Session dates page is unavailable; 2027 sessions not yet posted. (https://www.agassizvillage.org/)
 - **Boston Children's Chorus Summer Camp** — Summer camp dates are not listed on the site. (https://www.bostonchildrenschorus.org/)
 - **Bowdoin Street Health Center – Healthy Champions & Wellness** — No summer schedule posted — call 617-754-0180. (https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center)
-- **Charles River School Summer Programs (Dover)** — Site blocked automated checking — confirm dates directly. (https://www.charlesriverschool.org/summer)
 - **IDIIL Learning Center** — No dates posted — call 617-426-4126. (https://www.idiil.com/)
 
 Nory and Ivy Seed were emailed on November 17, 2026 and have not replied yet.

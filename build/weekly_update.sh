@@ -1,14 +1,25 @@
 #!/bin/zsh
-# Weekly: re-check every camp whose 2027 dates or registration date are still unknown.
+# Weekly maintenance for the JQES summer camp directory.
 #
-# If the `claude` CLI is logged in, it also reviews the findings and applies clear-cut
-# updates. If it is not, the sweep still runs and you get the findings to review by hand.
-# Log in once with `claude login` in Terminal.app and this upgrades itself.
+#   1. sweep every camp's website (also stamps each camp's "checked" date)
+#   2. rebuild the page and notes so those stamps reach the page
+#   3. if anything looks new, hand it to Claude to judge and apply
+#   4. commit, push, and publish to Netlify
+#   5. tell Kristin what happened
+#
+# Steps 3 and 4 degrade gracefully: if the claude CLI is not logged in, the
+# sweep and the rebuild still run and the findings are left for a person.
+# To stop it publishing automatically, set PUBLISH=0 below.
 set -u
+PUBLISH=1
 DIR="/Users/cseries/projects/summer-camps-2027"
 LOG="$DIR/build/weekly-run.log"
 PY="/opt/homebrew/bin/python3"
 CLAUDE="/opt/homebrew/bin/claude"
+NETLIFY="/opt/homebrew/bin/netlify"
+SITE="56719471-7cfa-4b45-946b-8ea8ed1278d2"
+GITNAME="kristinotharsson-cpu"
+GITMAIL="kristin.otharsson@gmail.com"
 cd "$DIR" || exit 1
 
 {
@@ -17,24 +28,58 @@ cd "$DIR" || exit 1
   "$PY" -I build/weekly_check.py
 } >> "$LOG" 2>&1
 
-SIGNALS=$("$PY" -c "import json;print(json.load(open('build/weekly-findings.json'))['with_signals'])" 2>/dev/null || echo 0)
+SIGNALS=$("$PY" -c "import json;d=json.load(open('build/weekly-findings.json'));print(d['with_signals'])" 2>/dev/null || echo 0)
 
-if [ "$SIGNALS" -eq 0 ]; then
-  echo "no camp showed a 2027 or registration signal" >> "$LOG"
-  /usr/bin/osascript -e 'display notification "No camp posted new 2027 dates this week" with title "JQES summer camps"' 2>/dev/null
-  exit 0
+# the sweep stamps checked dates, so rebuild regardless of what it found
+{ cd build && "$PY" -I build_page.py && cd "$DIR" && "$PY" -I build/gen_notes.py; } >> "$LOG" 2>&1
+
+REVIEWED=0
+if [ "$SIGNALS" -gt 0 ]; then
+  OUT=$("$CLAUDE" -p "$(cat build/weekly_prompt.md)" \
+          --allowedTools "Bash,Read,Edit,Write,Glob,Grep" \
+          --permission-mode acceptEdits \
+          --permission-prompts none 2>&1)
+  echo "$OUT" >> "$LOG"
+  if echo "$OUT" | grep -qi "Failed to authenticate\|OAuth session expired"; then
+    echo "[claude CLI not logged in - findings left for a person]" >> "$LOG"
+  else
+    REVIEWED=1
+  fi
 fi
 
-OUT=$("$CLAUDE" -p "$(cat build/weekly_prompt.md)" \
-        --allowedTools "Bash,Read,Edit,Write,Glob,Grep" \
-        --permission-mode acceptEdits \
-        --permission-prompts none 2>&1)
-echo "$OUT" >> "$LOG"
+cp summercamp2027.html deploy-folder/summercamp2027.html 2>/dev/null
 
-if echo "$OUT" | grep -qi "Failed to authenticate\|OAuth session expired"; then
-  MSG="$SIGNALS camps to review by hand - the claude CLI is not logged in"
-  echo "[claude CLI not authenticated - findings left for manual review]" >> "$LOG"
+if [ -n "$(git status --porcelain)" ]; then
+  git add -A >> "$LOG" 2>&1
+  git -c user.name="$GITNAME" -c user.email="$GITMAIL" \
+      commit -q -m "Weekly check $(date '+%b %-d, %Y')" >> "$LOG" 2>&1
+  git push -q origin main >> "$LOG" 2>&1
+  CHANGED=1
 else
-  MSG="$SIGNALS camps had new signals - check CHANGELOG.md, then re-upload the page"
+  CHANGED=0
 fi
+
+PUBLISHED=0
+if [ "$PUBLISH" -eq 1 ] && [ "$CHANGED" -eq 1 ]; then
+  UP=$(mktemp -d)
+  cp summercamp2027.html "$UP/index.html"
+  cp summercamp2027.html "$UP/summercamp2027.html"
+  if "$NETLIFY" deploy --prod --dir "$UP" --site "$SITE" \
+       --message "Weekly check $(date '+%b %-d, %Y')" >> "$LOG" 2>&1; then
+    PUBLISHED=1
+  fi
+  rm -rf "$UP"
+fi
+
+DEAD=$("$PY" -c "import json;print(len(json.load(open('build/weekly-findings.json'))['link_problems']))" 2>/dev/null || echo 0)
+if [ "$CHANGED" -eq 1 ]; then
+  MSG="Page updated"
+  [ "$PUBLISHED" -eq 1 ] && MSG="$MSG and published" || MSG="$MSG (publish failed - see the log)"
+  [ "$REVIEWED" -eq 0 ] && [ "$SIGNALS" -gt 0 ] && MSG="$MSG - $SIGNALS findings need a person"
+else
+  MSG="No changes this week"
+fi
+[ "$DEAD" -gt 0 ] && MSG="$MSG - $DEAD dead link(s)"
+
+echo "RESULT: $MSG" >> "$LOG"
 /usr/bin/osascript -e "display notification \"$MSG\" with title \"JQES summer camps\"" 2>/dev/null

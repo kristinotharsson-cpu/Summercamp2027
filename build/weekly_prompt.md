@@ -11,12 +11,19 @@ Start by running: python3 -I build/weekly_check.py
 That sweep writes `build/weekly-findings.json` and edits nothing itself. Read it. It
 separates what it found into three lists, and each needs a different response.
 
-**`link_problems`** — a camp whose URL no longer resolves. Treat this as a real finding,
-not a skipped row. A dead link usually means the camp renamed or moved its page, and the
-new page often carries the dates we are waiting for. Open the site's root, look for the
-current summer page, and if you find a clear replacement, update that camp's `url` and say
-so. If you cannot find one, leave the url alone and list the camp as needing a person.
-These links are also broken for every family reading the page, so never pass over them.
+**`link_problems`** — the page returned 404 or 410, so it is genuinely gone. This is broken
+for every family reading our page too, so never pass over it. A dead link usually means the
+camp renamed or moved its page, and the new page often carries the dates we are waiting
+for. Open the site's root, find the current summer page, and if there is a clear
+replacement update that camp's `url` and say so. If there is not, leave the url and list
+the camp as needing a person.
+
+**`unreadable`** — the fetcher got a 403, a 503 or no reply at all. This usually means the
+site blocks automated requests, is briefly down, or speaks a protocol the fetcher cannot
+handle. **Do not change the url and do not call it broken**: Tenacity and Charles River
+School both load perfectly in a browser while refusing our fetcher. Report them as camps
+nobody could verify this week. Only if one is unreadable week after week is it worth a
+person opening it in a browser to see what is really there.
 
 **`changed`** — a camp we already mark `confirmed` whose page now shows session dates we
 have not stored. Confirmed does not mean finished. A camp can add a location, publish a

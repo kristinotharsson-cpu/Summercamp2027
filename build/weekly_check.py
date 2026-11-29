@@ -68,15 +68,23 @@ def main():
     camps = json.load(open('camps2027.json'))
     targets = [c for c in camps if c.get('url')]
     tmp = tempfile.mkdtemp(prefix='campcheck-')
-    link_problems, changed, findings = [], [], []
+    link_problems, unreadable, changed, findings = [], [], [], []
 
     for i, c in enumerate(targets):
         dest = os.path.join(tmp, f'{i}.html')
         code = fetch(c['url'], dest)
         ok = code == '200' and os.path.exists(dest) and os.path.getsize(dest) > 500
         if not ok:
-            link_problems.append({'name': c['name'], 'id': c['id'], 'url': c['url'],
-                                  'http': code, 'status': c.get('status')})
+            row = {'name': c['name'], 'id': c['id'], 'url': c['url'],
+                   'http': code, 'status': c.get('status')}
+            if code in ('404', '410'):
+                row['verdict'] = 'page is gone — needs a new link'
+                link_problems.append(row)
+            else:
+                row['verdict'] = ('could not be read this week (bot protection, downtime or a '
+                                  'protocol the fetcher cannot handle) — the link may be fine '
+                                  'for families; check in a browser before changing it')
+                unreadable.append(row)
             continue
         t = text_of(open(dest, encoding='utf-8', errors='replace').read())
 
@@ -111,7 +119,7 @@ def main():
     # record that these pages were looked at, whether or not anything changed
     today = datetime.date.today().strftime('%b %-d, %Y')
     stamped = 0
-    broken = {p['id'] for p in link_problems}
+    broken = {p['id'] for p in link_problems} | {p['id'] for p in unreadable}
     for c in camps:
         if c.get('url') and c['id'] not in broken and c.get('checked') != today:
             c['checked'] = today; stamped += 1
@@ -121,16 +129,19 @@ def main():
     out = {'checked_at': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
            'checked_stamped': stamped,
            'camps_checked': len(targets),
-           'link_problems': link_problems, 'changed': changed, 'findings': findings,
+           'link_problems': link_problems, 'unreadable': unreadable,
+           'changed': changed, 'findings': findings,
            'with_signals': len(findings) + len(changed) + len(link_problems)}
     json.dump(out, open(os.path.join(HERE, 'weekly-findings.json'), 'w'),
               ensure_ascii=False, indent=1)
 
     print(f"checked {len(targets)} camps · stamped {stamped} as checked today · "
-          f"{len(link_problems)} link problems · "
+          f"{len(link_problems)} dead links · {len(unreadable)} unreadable · "
           f"{len(changed)} confirmed camps showing new dates · {len(findings)} with a signal")
     for p in link_problems:
-        print(f"\n!! LINK {p['http']}  {p['name']}\n   {p['url']}")
+        print(f"\n!! DEAD {p['http']}  {p['name']}\n   {p['url']}")
+    for p in unreadable:
+        print(f"\n?? UNREADABLE {p['http']}  {p['name']}")
     for ch in changed:
         print(f"\n~~ CHANGED {ch['name']}\n   stored: {str(ch['stored_dates'])[:90]}"
               f"\n   on page, not stored: {', '.join(ch['dates_on_page_we_do_not_have'])}")
