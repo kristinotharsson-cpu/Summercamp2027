@@ -193,8 +193,9 @@ function buildPlannerWorkbook(){
     const s2 = ws.getCell(2,1);
     s2.value = body.length + ' saved camp' + (body.length===1?'':'s') + ' · exported '
              + new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})
-             + '  —  tick Pick, set Status and Rating, and note who else is going. '
-             + 'Green means the camp has published its 2027 dates.';
+             + '  —  mark Pick with an x, set Status and Rating, and note who else is going. '
+             + 'Green means the camp has published its 2027 dates. In Google Sheets, select '
+             + 'column A and choose Insert › Checkbox to turn Pick into real tick boxes.';
     s2.fill = fill(CREAM); s2.font = {italic:true, size:10, color:{argb:'FF7B3F00'}};
     s2.alignment = {vertical:'middle', horizontal:'left', indent:1, wrapText:false};
     ws.getRow(2).height = 20;
@@ -248,9 +249,11 @@ function buildPlannerWorkbook(){
 
     // ── dropdowns so nobody has to remember the words ──
     for (let r = firstDataRow; r <= lastRow; r++){
-      // blank + a TRUE/FALSE list is exactly what Google Sheets emits for its own
-      // checkboxes, so the import comes back as a real tickable box, not a dropdown
-      ws.getCell(r,1).dataValidation = {type:'list', allowBlank:true, formulae:['"TRUE,FALSE"']};
+      // No validation on Pick. An .xlsx cannot carry a Google Sheets checkbox -
+      // OOXML has no boolean validation type, and a TRUE/FALSE list imports as a
+      // dropdown (tested). A plain cell is cleaner, and with nothing in the way a
+      // family can select the column in Sheets and hit Insert > Checkbox to get
+      // real tick boxes in one step.
       ws.getCell(r,2).dataValidation = {type:'list', allowBlank:true,
         formulae:['"Not yet,Interested,Applied,Registered,Waitlisted,Passed"']};
       ws.getCell(r,3).dataValidation = {type:'list', allowBlank:true, formulae:['"1,2,3,4,5"']};
@@ -269,7 +272,7 @@ function buildPlannerWorkbook(){
        style:{fill:fill(GRAY), font:{color:{argb:GRAY_T}}}}
     ]});
     ws.addConditionalFormatting({ref:`A${firstDataRow}:A${lastRow}`, rules:[
-      {type:'expression', formulae:[`A${firstDataRow}=TRUE`], priority:1,
+      {type:'expression', formulae:[`AND(LEN(A${firstDataRow})>0,A${firstDataRow}<>FALSE)`], priority:1,
        style:{fill:fill(GREEN), font:{bold:true, color:{argb:GREEN_T}}}}
     ]});
     ws.addConditionalFormatting({ref:`C${firstDataRow}:C${lastRow}`, rules:[
@@ -299,7 +302,7 @@ function buildPlannerWorkbook(){
 
       ws2.mergeCells(2, 1, 2, last);
       const s2 = ws2.getCell(2,1);
-      s2.value = 'Every empty cell is a week that camp runs — tick the ones you want. A dash means the camp does not run that week. Weeks that overlap the school year say so.';
+      s2.value = 'Put an x in a white cell to claim that week and it turns green. A gray cell with a dash means the camp does not run then. Weeks that overlap the BPS school year say so under the date.';
       s2.fill = fill(CREAM); s2.font = {italic:true, size:10, color:{argb:'FF7B3F00'}};
       s2.alignment = {vertical:'middle', indent:1};
       ws2.getRow(2).height = 18;
@@ -335,7 +338,7 @@ function buildPlannerWorkbook(){
           cell.border = box;
           cell.alignment = {vertical:'middle', horizontal:'center'};
           if (campCoversWeek(c, wk)){
-            cell.dataValidation = {type:'list', allowBlank:true, formulae:['"TRUE,FALSE"']};
+            cell.fill = fill('FFFFFFFF');   // tickable: left empty, see the note above
           } else {
             cell.value = '—';
             cell.fill = fill('FFF4F4F4');
@@ -350,7 +353,7 @@ function buildPlannerWorkbook(){
       // a ticked box goes green, so a planned summer reads at a glance
       ws2.addConditionalFormatting({
         ref: `B4:${String.fromCharCode(65 + list.length)}${3 + weeks.length}`,
-        rules: [{type:'expression', formulae:['B4=TRUE'], priority:1,
+        rules: [{type:'expression', formulae:['AND(LEN(B4)>0,B4<>"—",B4<>FALSE)'], priority:1,
                  style:{fill:fill(GREEN), font:{bold:true, color:{argb:GREEN_T}}}}]
       });
     }
