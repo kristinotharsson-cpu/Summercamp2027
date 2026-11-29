@@ -1,5 +1,36 @@
 [
  {
+  "name": "BMP Summer Strings (Boston Music Project)",
+  "cost": "$1,400 for 2-week program ($140/day) · $45 non-refundable registration fee · Instrument rental $75 (strings, brass, winds) · Payment plans available · Financial aid available",
+  "ages": "5–14 · Ensembles by age and experience: K2–1st grade, and 2nd–6th grade (2+ years' experience preferred)",
+  "ageRange": [
+   5,
+   14
+  ],
+  "description": "A two-week intensive chamber strings program run by Boston Music Project at the Little Building at Emerson College (80 Boylston St). Students are placed in ensembles by age and experience level — K2–1st grade (1+ year experience) and 2nd–6th grade (2+ years preferred). Daily schedule includes group rehearsal, chamber rehearsal, electives, and private lessons. Snack provided; lunch not provided. Instrument rentals available for strings, brass, and winds. Limited seats — registration is open.",
+  "dates": "July 19 – July 30, 2027 · Mon–Fri",
+  "registration": "Open now (opened Nov 23) · Limited seats · registrar@bostonmusicproject.org",
+  "hours": "9:00am – 4:00pm",
+  "extendedDay": "—",
+  "categories": [
+   "Performing Arts",
+   "Arts & Creative"
+  ],
+  "free": false,
+  "contact": "registrar@bostonmusicproject.org",
+  "url": "https://www.bostonmusicproject.org/summerstrings",
+  "status": "confirmed",
+  "checked": "Nov 28, 2026",
+  "id": "bmp-summer-strings-boston-music-project",
+  "regStatus": "open",
+  "regDate": null,
+  "transport": "No camp-run transport — 80 Boylston St, by Boston Common.",
+  "favorite": true,
+  "favoriteNote": null,
+  "location": "80 Boylston St, Boston, MA 02116 (the Little Building at Emerson College)",
+  "area": "Chinatown & Downtown"
+ },
+ {
   "name": "Hale Day Camp (Westwood)",
   "id": "hale-day-camp-westwood",
   "status": "confirmed",
@@ -159,37 +190,6 @@
   "checked": "Nov 23, 2026"
  },
  {
-  "name": "BMP Summer Strings (Boston Music Project)",
-  "cost": "$1,400 for 2-week program ($140/day) · $45 non-refundable registration fee · Instrument rental $75 (strings, brass, winds) · Payment plans available · Financial aid available",
-  "ages": "5–14 · Ensembles by age and experience: K2–1st grade, and 2nd–6th grade (2+ years' experience preferred)",
-  "ageRange": [
-   5,
-   14
-  ],
-  "description": "A two-week intensive chamber strings program run by Boston Music Project at the Little Building at Emerson College (80 Boylston St). Students are placed in ensembles by age and experience level — K2–1st grade (1+ year experience) and 2nd–6th grade (2+ years preferred). Daily schedule includes group rehearsal, chamber rehearsal, electives, and private lessons. Snack provided; lunch not provided. Instrument rentals available for strings, brass, and winds. Limited seats — registration is open.",
-  "dates": "July 19 – July 30, 2027 · Mon–Fri",
-  "registration": "Open now (opened Nov 23) · Limited seats · registrar@bostonmusicproject.org",
-  "hours": "9:00am – 4:00pm",
-  "extendedDay": "—",
-  "categories": [
-   "Performing Arts",
-   "Arts & Creative"
-  ],
-  "free": false,
-  "contact": "registrar@bostonmusicproject.org",
-  "url": "https://www.bostonmusicproject.org/summerstrings",
-  "status": "confirmed",
-  "checked": "Nov 28, 2026",
-  "id": "bmp-summer-strings-boston-music-project",
-  "regStatus": "open",
-  "regDate": null,
-  "transport": "No camp-run transport — 80 Boylston St, by Boston Common.",
-  "favorite": true,
-  "favoriteNote": null,
-  "location": "80 Boylston St, Boston, MA 02116 (the Little Building at Emerson College)",
-  "area": "Chinatown & Downtown"
- },
- {
   "name": "Everwood Day Camp",
   "cost": "Early Bird 2027 rates through Sept 30, 2026: $1,890 for one 2-week session up to $7,350 for the full summer",
   "ages": "4–15",
@@ -279,6 +279,38 @@
   "favoriteNote": null,
   "location": "90 Guest Street, Brighton, MA 02135",
   "area": "Allston & Brighton"
+ },
+ {
+  "name": "MFA Summer Studio Art Classes",
+  "cost": "$653/week",
+  "ages": "6-11 · Each week runs in four age groups: 6-7, 7-8, 8-10 and 9-11",
+  "ageRange": [
+   6,
+   11
+  ],
+  "description": "Nine themed weeks of full-day studio art classes at the Museum of Fine Arts, each one offered in four age groups. The 2027 themes run Tiny Treasures, Art in Motion, Handle with Care, Gone Fishing, Bon Voyage, Life's a Picnic, Best in Show, World's a Stage and Part of a Whole. Children draw, paint, sculpt, collage and print, taking inspiration from the places and cultures in the MFA's collection, and spend time in the galleries. Note the week of July 6 is four days, Tuesday to Friday, around the holiday. Worth knowing before you book: the MFA is clear that a museum setting comes with more rules and expectations than most youth programs, and that the day is classroom-based art making with no active play or outdoor time. It suits children who can stay engaged in that setting.",
+  "dates": "Jun 21-25 · Jun 28-Jul 2 · Jul 6-9 · Jul 12-16 · Jul 19-23 · Jul 26-30 · Aug 2-6 · Aug 9-13 · Aug 16-20, 2027",
+  "registration": "Tickets on sale Tue, Dec 8, 2026 at 10am · Registration for each class closes at 12pm the Friday before it starts · MFA members get a discount",
+  "hours": "Full day 9:00am - 4:00pm",
+  "extendedDay": "—",
+  "categories": [
+   "Arts & Creative"
+  ],
+  "free": false,
+  "location": "465 Huntington Ave, Boston",
+  "url": "https://www.mfa.org/programs/studio-art-classes/kids",
+  "isNew": true,
+  "status": "confirmed",
+  "note": null,
+  "contact": null,
+  "checked": "Nov 28, 2026",
+  "id": "mfa-summer-art-camp",
+  "regStatus": "opens",
+  "regDate": "2026-12-08",
+  "transport": null,
+  "favorite": false,
+  "favoriteNote": null,
+  "area": "Fenway & Longwood"
  },
  {
   "name": "Summer at BB&N (Buckingham Browne & Nichols)",
@@ -525,38 +557,6 @@
   "favoriteNote": null,
   "location": "Wellesley",
   "area": "Greater Boston suburbs"
- },
- {
-  "name": "MFA Summer Studio Art Classes",
-  "cost": "$653/week",
-  "ages": "5–11 · Classes grouped by age: 5–7, 6–8, 8–10 and 9–11",
-  "ageRange": [
-   5,
-   11
-  ],
-  "description": "Full-day, in-person studio art classes at the Museum of Fine Arts, grouped by age into 5–7, 6–8, 8–10 and 9–11. Students draw, paint, sculpt, collage and print, taking inspiration from the places and cultures in the MFA's collection. Each week has its own theme — past ones include The Art of Play, Making Waves and P(art)y Animals. Worth knowing before you book: the MFA is clear that a museum setting comes with more rules and expectations than most youth programs, and that the day is classroom-based art making with no active play or outdoor time. It suits children who can stay engaged in that setting.",
-  "dates": "2027 dates not yet posted",
-  "registration": "Summer 2027 goes on sale Tue, Dec 8, 2026 · Registration for each class closes at 12pm the Friday before it starts",
-  "hours": "Full day · 9:00am – 4:00pm, Mon–Fri",
-  "extendedDay": "—",
-  "categories": [
-   "Arts & Creative"
-  ],
-  "free": false,
-  "location": "465 Huntington Ave, Boston",
-  "url": "https://www.mfa.org/programs/studio-art-classes/kids",
-  "isNew": true,
-  "status": "tbc",
-  "note": "The MFA lists Summer 2027 as going on sale December 8, 2026 — week themes and dates should follow then.",
-  "contact": null,
-  "checked": "Nov 17, 2026",
-  "id": "mfa-summer-art-camp",
-  "regStatus": "opens",
-  "regDate": "2026-12-08",
-  "transport": null,
-  "favorite": false,
-  "favoriteNote": null,
-  "area": "Fenway & Longwood"
  },
  {
   "name": "ACCESS Chinatown – Summer Enrichment Program",

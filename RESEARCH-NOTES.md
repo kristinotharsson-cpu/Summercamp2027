@@ -2,7 +2,7 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **62 programs** total — 14 have published 2027 dates, 48 have not yet
+- **62 programs** total — 15 have published 2027 dates, 47 have not yet
 - **10 open for registration now**, 5 with a dated opening
 - **8 marked as JQES Family Favorites**
 
@@ -10,7 +10,7 @@ Every program checked against its own website on **November 17, 2026**.
 ## Registration diary
 
 - **2026-12-08** — MFA Summer Studio Art Classes  
-  Summer 2027 goes on sale Tue, Dec 8, 2026 · Registration for each class closes at 12pm the Friday before it starts
+  Tickets on sale Tue, Dec 8, 2026 at 10am · Registration for each class closes at 12pm the Friday before it starts · MFA members get a discount
 - **2026-12-09** — Summer at BB&N (Buckingham Browne & Nichols)  
   Opens Wed, Dec 9, 2026 at noon
 - **2027-01-11** — Girl Scouts Day Camp – Camp Cedar Hill (Waltham)  
@@ -20,23 +20,34 @@ Every program checked against its own website on **November 17, 2026**.
 - **2027-01-19** — Hill House Kiddie Kamp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
 
-**Open right now:** Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), BMP Summer Strings (Boston Music Project), Everwood Day Camp, Red Sox Summer Camp, Warrior Ice Arena (Boston Bruins Practice Facility), LINX Summer Camps (Wellesley)
+**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Red Sox Summer Camp, Warrior Ice Arena (Boston Bruins Practice Facility), LINX Summer Camps (Wellesley)
 
 
 ## JQES Family Favorites
 
+- **BMP Summer Strings (Boston Music Project)** — 2027 dates published
 - **Hale Day Camp (Westwood)** — 2027 dates published
   - Hale's free buses don't stop in Chinatown or downtown. The closest stops are Dorchester, Roslindale, West Roxbury and Jamaica Plain. We need at least 10 JQES kids to get a bus to pick up at school — email josiahquincyparentcouncil@gmail.com to let us know you're interested.
 - **Minni Summer Program – Beacon Hill** — 2027 dates published
 - **Minni × Urbanity Dance – South End** — 2027 dates published
 - **Nike Tennis Camp at MIT** — 2027 dates published
 - **Urbanity Dance Summer Programs (South End)** — 2027 dates published
-- **BMP Summer Strings (Boston Music Project)** — 2027 dates published
 - **Boston Ballet School Summer Camps** — dates not yet posted
 - **New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus)** — dates not yet posted
 
 
 ## Published their 2027 dates
+
+### BMP Summer Strings (Boston Music Project)
+- **Dates:** July 19 – July 30, 2027 · Mon–Fri
+- **Hours:** 9:00am – 4:00pm
+- **Cost:** $1,400 for 2-week program ($140/day) · $45 non-refundable registration fee · Instrument rental $75 (strings, brass, winds) · Payment plans available · Financial aid available
+- **Ages:** 5–14 · Ensembles by age and experience: K2–1st grade, and 2nd–6th grade (2+ years' experience preferred)
+- **Registration:** Open now (opened Nov 23) · Limited seats · registrar@bostonmusicproject.org
+- **Location:** 80 Boylston St, Boston, MA 02116 (the Little Building at Emerson College)
+- **Getting there:** No camp-run transport — 80 Boylston St, by Boston Common.
+- **Contact:** registrar@bostonmusicproject.org
+- https://www.bostonmusicproject.org/summerstrings
 
 ### Hale Day Camp (Westwood)
 - **Dates:** June 21 – August 20, 2027 · Counselor-in-Training runs June 21 – August 13, 2027
@@ -89,17 +100,6 @@ Every program checked against its own website on **November 17, 2026**.
 - **Getting there:** No camp-run transport. On full days staff walk children between Urbanity and Minni.
 - https://www.urbanitydance.org/childhood-summer-2027
 
-### BMP Summer Strings (Boston Music Project)
-- **Dates:** July 19 – July 30, 2027 · Mon–Fri
-- **Hours:** 9:00am – 4:00pm
-- **Cost:** $1,400 for 2-week program ($140/day) · $45 non-refundable registration fee · Instrument rental $75 (strings, brass, winds) · Payment plans available · Financial aid available
-- **Ages:** 5–14 · Ensembles by age and experience: K2–1st grade, and 2nd–6th grade (2+ years' experience preferred)
-- **Registration:** Open now (opened Nov 23) · Limited seats · registrar@bostonmusicproject.org
-- **Location:** 80 Boylston St, Boston, MA 02116 (the Little Building at Emerson College)
-- **Getting there:** No camp-run transport — 80 Boylston St, by Boston Common.
-- **Contact:** registrar@bostonmusicproject.org
-- https://www.bostonmusicproject.org/summerstrings
-
 ### Everwood Day Camp
 - **Dates:** Session 1: June 21 – July 2, 2027 · Session 2: July 6–16 (closed July 5) · Session 3: July 19–30 · Session 4: Aug 2–13 · Post Week (add-on): Aug 16–20
 - **Hours:** Check website
@@ -131,6 +131,15 @@ Every program checked against its own website on **November 17, 2026**.
 - **Getting there:** No camp-run transport — 90 Guest St, Brighton.
 - **Contact:** camps@warrioricearena.com · (617) 927-7467
 - https://www.warrioricearena.com/skating-hockey-programs/youth-hockey-camps/
+
+### MFA Summer Studio Art Classes
+- **Dates:** Jun 21-25 · Jun 28-Jul 2 · Jul 6-9 · Jul 12-16 · Jul 19-23 · Jul 26-30 · Aug 2-6 · Aug 9-13 · Aug 16-20, 2027
+- **Hours:** Full day 9:00am - 4:00pm
+- **Cost:** $653/week
+- **Ages:** 6-11 · Each week runs in four age groups: 6-7, 7-8, 8-10 and 9-11
+- **Registration:** Tickets on sale Tue, Dec 8, 2026 at 10am · Registration for each class closes at 12pm the Friday before it starts · MFA members get a discount
+- **Location:** 465 Huntington Ave, Boston
+- https://www.mfa.org/programs/studio-art-classes/kids
 
 ### Summer at BB&N (Buckingham Browne & Nichols)
 - **Dates:** Eight weekly sessions, June 21 – August 13, 2027 · Weeks begin June 21, June 28, July 6, July 12, July 19, July 26, Aug 2 and Aug 8
@@ -217,7 +226,6 @@ Every program checked against its own website on **November 17, 2026**.
 | LINX Summer Camps (Wellesley) | Site says registration is open for 2027, but session dates are not listed yet. | https://linxcamps.com/ |
 | Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://www.littlepandachildcare.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | Blue Hills camp page has moved; 2027 sessions not yet listed. | https://www.massaudubon.org/programs/blue-hills |
-| MFA Summer Studio Art Classes | The MFA lists Summer 2027 as going on sale December 8, 2026 — week themes and dates should follow then. | https://www.mfa.org/programs/studio-art-classes/kids |
 | MIT All Sports Summer Day Camp | 2026 sessions still listed. | https://www.mitrecsports.com/mit-day-camp22/ |
 | New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | No 2027 dates posted yet. | https://www.scoutspirit.org/ |
 | Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
