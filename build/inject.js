@@ -530,20 +530,34 @@ function icsForSavedList(){
   showToast(dated.length + ' reminder' + (dated.length>1?'s':'') + ' downloaded');
 }
 
-/* ── how old is this page? recomputed on every visit ── */
+/* ── how fresh is this page? read from the data, not a build date ──
+   Each camp carries its own `checked` date. The newest tells families when the
+   page last moved; the oldest is the real freshness floor and drives the warning,
+   because one camp updated today says nothing about the other sixty. */
 (function freshness(){
   const el = document.getElementById('freshness');
   if (!el) return;
-  const checked = new Date('2026-11-17T00:00:00');
-  const days = Math.floor((new Date() - checked) / 86400000);
-  if (days < 1){ el.innerHTML = '<span style="color:rgba(255,255,255,0.55)">Checked today.</span>'; return; }
-  const ago = days === 1 ? 'yesterday' : days + ' days ago';
-  if (days <= 45){
-    el.innerHTML = '<span style="color:rgba(255,255,255,0.55)">Camp details last checked ' + ago + '.</span>';
-  } else {
-    el.innerHTML = '<span style="background:#FCD34D;color:#5C2E00;font-weight:700;padding:2px 9px;border-radius:5px;">'
-      + 'Last checked ' + ago + ' — confirm dates with the camp before you rely on them.</span>';
+  let newest = null, oldest = null;
+  camps.forEach(c => {
+    if (!c.checked) return;
+    const d = new Date(c.checked);
+    if (isNaN(d)) return;
+    if (!newest || d > newest) newest = d;
+    if (!oldest || d < oldest) oldest = d;
+  });
+  if (!newest) return;
+  const today = new Date(); today.setHours(0,0,0,0);
+  const days = d => Math.floor((today - d) / 86400000);
+  const fmt  = d => d.toLocaleDateString('en-US', {month:'short', day:'numeric'});
+  const n = days(newest);
+  const when = n <= 0 ? 'today' : n === 1 ? 'yesterday' : fmt(newest);
+  const stale = days(oldest);
+  let html = '<span style="color:rgba(255,255,255,0.55)">Camp details updated ' + when + '.</span>';
+  if (stale > 45){
+    html += ' <span style="background:#FCD34D;color:#5C2E00;font-weight:700;padding:2px 9px;border-radius:5px;">'
+          + 'Some not re-checked since ' + fmt(oldest) + ' — confirm with the camp.</span>';
   }
+  el.innerHTML = html;
 })();
 
 

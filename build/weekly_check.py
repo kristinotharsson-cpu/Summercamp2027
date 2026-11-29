@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Weekly sweep over every camp in the directory.
 
-Three things get surfaced, and none of them are decided here — the script only
-gathers evidence, because a wrong date in front of a family is worse than a
-missed update:
+It writes exactly one thing back: each camp's `checked` date, when its page was
+successfully fetched. That is a fact the script knows — the page was looked at
+today — not a judgment about what the page said. Everything else is left for the
+review step, because a wrong date in front of a family is worse than a missed
+update. Without this, camps that are re-checked every week but never change keep
+an ageing date and eventually trip the page's own staleness warning.
+
+Three things get surfaced, and none of them are decided here:
 
   link_problems  a tracked camp's URL no longer resolves. A dead link is a
                  signal that the camp moved or renamed its page, not a non-event.
@@ -103,14 +108,26 @@ def main():
                              'mentions_2027': len(Y27.findall(t)),
                              'registration_phrases': regs, 'date_ranges': date_bits})
 
+    # record that these pages were looked at, whether or not anything changed
+    today = datetime.date.today().strftime('%b %-d, %Y')
+    stamped = 0
+    broken = {p['id'] for p in link_problems}
+    for c in camps:
+        if c.get('url') and c['id'] not in broken and c.get('checked') != today:
+            c['checked'] = today; stamped += 1
+    if stamped:
+        json.dump(camps, open('camps2027.json', 'w'), ensure_ascii=False, indent=1)
+
     out = {'checked_at': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
+           'checked_stamped': stamped,
            'camps_checked': len(targets),
            'link_problems': link_problems, 'changed': changed, 'findings': findings,
            'with_signals': len(findings) + len(changed) + len(link_problems)}
     json.dump(out, open(os.path.join(HERE, 'weekly-findings.json'), 'w'),
               ensure_ascii=False, indent=1)
 
-    print(f"checked {len(targets)} camps · {len(link_problems)} link problems · "
+    print(f"checked {len(targets)} camps · stamped {stamped} as checked today · "
+          f"{len(link_problems)} link problems · "
           f"{len(changed)} confirmed camps showing new dates · {len(findings)} with a signal")
     for p in link_problems:
         print(f"\n!! LINK {p['http']}  {p['name']}\n   {p['url']}")
