@@ -47,3 +47,27 @@ None.
 
 ### Unreachable
 Minni × Urbanity Dance – South End (404: the 2026 program page is gone and needs a new URL), New England Base Camp – Cub Scout Day Camp (no response), Charles River School Summer Programs (403), Little Panda Mandarin Immersion Camp (no response), Tenacity – Summer Tennis & Reading Program (no response).
+
+## 2026-11-28 — weekly check
+The sweep checked 62 camp records. It found 0 dead links, 3 sites it could not read, 1 confirmed camp whose page lists dates we don't store, and 17 camps with a possible 2027 or registration signal. I read the full text of each page that mattered, not only the cut-off snippets. **2 camp records changed**, both for the same YMCA announcement. The page and RESEARCH-NOTES.md were rebuilt.
+
+### Changed
+- **Wang YMCA Day Camp** and **YMCA Summer Camps @ Wang YMCA**: regStatus tbd → opens, regDate 2027-01-23. ymcaboston.org/youth-and-family/camps/day-camps/ now says: "General Camp Registration Opens January 23, 2027", next to "Explore our 2027 Camp Guides". The old "Camp Registration is Currently Closed … check back in mid-November" notice is gone. Session dates are still tbc. The "From July 7 to August 8 (Sessions 3-7)" text has no year, so `dates` stayed as it was.
+
+### Confirmed camp with dates we don't store
+- **Experience Camps:** no change. The dates we don't store ("Georgia | August 1-6, 2027", "Texas | August 9-14, 2027", California, Maryland, Colorado, Pennsylvania, Michigan, Connecticut) belong to the camp's other locations. The Maine dates on the page ("Maine (Girls) | August 23-28, 2027", "Maine (Boys) | August 23-28, 2027") match what we store. A data note is still open for a person: the page puts the boys' session "At Camp Manitou in Oakland, ME", but our record names only Camp Somerset, Smithfield, ME.
+
+### Looked promising but too ambiguous to act on
+- **Acera:** "Sessions: June 22 – July 17 | Monday – Friday". No year is given. June 22 is a Monday in 2026 and a Tuesday in 2027, so these are 2026 dates.
+- **Community Boat Building:** "Session #1 (July 6-10)". No year is given, and Mon–Fri fits 2026. The page still says "Registration will open on Sunday2/1/2025".
+- **Boston Explorers:** "2027 sessions will be posted soon". The dates shown are labeled 2026.
+- **Northeastern Math Masters:** "Math Masters will be coming soon in 2027." No dates are given.
+- **LINX:** "Registration is open for 2027!" This is already recorded. No session dates have been posted.
+- **Boston Children's Museum:** "Registration closed for summer 2026". Not a 2027 signal.
+- **MIT All Sports:** "opens on August 13" comes from site navigation. Not a camp signal.
+- **BPS 5th Quarter:** the only date found is "Dec 24 - Jan 1 Winter Recess" in the district events calendar.
+- **Kwong Kow, Steve & Kate's, PKL Boston:** generic "Register Now", or "On sale now … Black Friday Deals". No year and nothing about camp.
+- **Boston Ballet School, Boston Children's Chorus, Rock Spot Climbing, Piers Park Sailing:** "2027" appears only in season navigation ("2026–2027 Season", "MLK 2027 Promo Video"), in empty booking-calendar month headers ("January 2027 … July 2027"), or in an adult "Kayak Pass … for the 2027 season".
+
+### Unreadable (not broken, nobody could verify them this week)
+New England Base Camp – Cub Scout Day Camp (503), Charles River School Summer Programs (403), Tenacity – Summer Tennis & Reading Program (no response). Charles River School and Tenacity have now been unreadable for several weeks in a row. A person should open them in a browser.

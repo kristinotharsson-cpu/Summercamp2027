@@ -3,7 +3,7 @@
 Every program checked against its own website on **November 17, 2026**.
 
 - **62 programs** total — 15 have published 2027 dates, 47 have not yet
-- **10 open for registration now**, 6 with a dated opening
+- **10 open for registration now**, 8 with a dated opening
 - **8 marked as JQES Family Favorites**
 
 
@@ -21,6 +21,10 @@ Every program checked against its own website on **November 17, 2026**.
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
 - **2027-01-19** — Hill House Kiddie Kamp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
+- **2027-01-23** — Wang YMCA Day Camp  
+  General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
+- **2027-01-23** — YMCA Summer Camps @ Wang YMCA  
+  General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
 
 **Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Red Sox Summer Camp, Warrior Ice Arena (Boston Bruins Practice Facility), LINX Summer Camps (Wellesley)
 
@@ -240,9 +244,9 @@ Every program checked against its own website on **November 17, 2026**.
 | Steve & Kate's Camp | 2026 season still listed. | https://steveandkatescamp.com/ |
 | Sunset Point Camp (Catholic Charities Boston) | 2026 season still listed. | https://www.ccab.org/family-youth-services-after-school-summer-programs-sunset-point-camp/ |
 | Tenacity – Summer Tennis & Reading Program | Their server refuses automated requests, so the weekly job cannot read it. The link works fine in a browser. | https://tenacity.org/summer-tennis-reading-program-boston/ |
-| Wang YMCA Day Camp | Registration is closed — the Y says to check back mid-November for 2027 information. Day Camp Open House Sat Jan 23, 2027, 10am–12pm. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
+| Wang YMCA Day Camp | Registration date is posted, but 2027 session dates are not yet listed. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
 | Wheelock Family Theatre Camp | Summer class page has moved and 2027 listings are not up yet. | https://www.wheelockfamilytheatre.org/education/ |
-| YMCA Summer Camps @ Wang YMCA | Registration is closed — the Y says to check back mid-November for 2027 information. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
+| YMCA Summer Camps @ Wang YMCA | Registration date is posted, but 2027 session dates are not yet listed. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
 | You Got It Girl (YGIG) | Sign-up form still shows the 2026 season. Email Sjeter@bostonpublicschools.org for 2027. | https://docs.google.com/forms/d/e/1FAIpQLSfU6ppSiWlQ8qLTtq3Xt2uFI72rQN-wx1YFRvdeUBQPQTQwCg/viewform |
 
 ## Worth a phone call or email
