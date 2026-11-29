@@ -168,7 +168,7 @@
   ],
   "description": "A two-week intensive chamber strings program run by Boston Music Project at the Little Building at Emerson College (80 Boylston St). Students are placed in ensembles by age and experience level — K2–1st grade (1+ year experience) and 2nd–6th grade (2+ years preferred). Daily schedule includes group rehearsal, chamber rehearsal, electives, and private lessons. Snack provided; lunch not provided. Instrument rentals available for strings, brass, and winds. Limited seats — registration is open.",
   "dates": "July 19 – July 30, 2027 · Mon–Fri",
-  "registration": "Registration opens Mon, Nov 23, 2026 · Limited seats · registrar@bostonmusicproject.org",
+  "registration": "Open now (opened Nov 23) · Limited seats · registrar@bostonmusicproject.org",
   "hours": "9:00am – 4:00pm",
   "extendedDay": "—",
   "categories": [
@@ -179,10 +179,10 @@
   "contact": "registrar@bostonmusicproject.org",
   "url": "https://www.bostonmusicproject.org/summerstrings",
   "status": "confirmed",
-  "checked": "Nov 17, 2026",
+  "checked": "Nov 28, 2026",
   "id": "bmp-summer-strings-boston-music-project",
-  "regStatus": "opens",
-  "regDate": "2026-11-23",
+  "regStatus": "open",
+  "regDate": null,
   "transport": "No camp-run transport — 80 Boylston St, by Boston Common.",
   "favorite": true,
   "favoriteNote": null,
@@ -311,6 +311,37 @@
   "favoriteNote": null,
   "location": "80 Gerry's Landing Road, Cambridge, MA 02138",
   "area": "Cambridge & Somerville"
+ },
+ {
+  "name": "Girl Scouts Day Camp – Camp Cedar Hill (Waltham)",
+  "cost": "$560–$620/week depending on grade & session · Extended care: 7:30–9am $10/day · 4–6pm $15/day · Financial aid available",
+  "ages": "Entering grades K-10 for day camp · Leadership programs entering grades 7-11",
+  "ageRange": [
+   5,
+   17
+  ],
+  "description": "Seven one-week sessions at Camp Cedar Hill in Waltham, grouped by the grade a camper is entering in the fall. Each session has its own themed programs — Space Explorers and Teddy Bear Camp for the youngest, Adventure Academy, Mythical Mayhem and Culinary Camp further up, Lights, Camera, CAMP! and Cedar Hill's Got Talent for older campers. Leadership tracks run alongside: Program Aide Training for entering grades 7-10, Day Camp Assistant for entering 9-11 and Junior Counselor for entering 10-11. Campers hike the wooded trails, swim, canoe on the pond, cook over a campfire and make things.",
+  "dates": "Session 1: Jul 5-9 · 2: Jul 12-16 · 3: Jul 19-23 · 4: Jul 26-30 · 5: Aug 2-6 · 6: Aug 9-13 · 7: Aug 16-20, 2027",
+  "registration": "Returning campers and active Girl Scouts of Eastern Massachusetts members open Mon, Jan 11, 2027 at 12pm · Date for everyone else not yet announced",
+  "hours": "9:00am – 4:00pm · Extended care 7:30–9am ($10/day) and 4–6pm ($15/day)",
+  "extendedDay": "Yes",
+  "categories": [
+   "Nature & Outdoor"
+  ],
+  "free": false,
+  "url": "https://www.gsema.org/en/activities-and-camp/summer-camp/day.html",
+  "status": "confirmed",
+  "ref2026": "Session 1: July 6–10 · Session 2: July 13–17 · Session 3: July 20–24 · Session 4: July 27–31 · Session 5: Aug 3–7 · Session 6: Aug 10–14 · Session 7: Aug 17–21",
+  "note": null,
+  "checked": "Nov 28, 2026",
+  "id": "girl-scouts-day-camp-camp-cedar-hill-wal",
+  "regStatus": "opens",
+  "regDate": "2027-01-11",
+  "transport": null,
+  "favorite": false,
+  "favoriteNote": null,
+  "location": "241 Forest St, Waltham",
+  "area": "Greater Boston suburbs"
  },
  {
   "name": "Hill House Day Camp",
@@ -1299,37 +1330,6 @@
   "favoriteNote": null,
   "location": "53 Marlborough St, Boston",
   "area": "Beacon Hill & Back Bay"
- },
- {
-  "name": "Girl Scouts Day Camp – Camp Cedar Hill (Waltham)",
-  "cost": "$560–$620/week depending on grade & session · Extended care: 7:30–9am $10/day · 4–6pm $15/day · Financial aid available",
-  "ages": "Entering Grades K–1 through Grade 10 · Leadership programs for grades 7–11",
-  "ageRange": [
-   5,
-   17
-  ],
-  "description": "A 103-year summer tradition at historic Camp Cedar Hill in Waltham (241 Forest St). Seven weekly themed sessions July 6 – August 21. Campers explore wooded hiking trails, swim in the pool, canoe on the pond, and enjoy campfire cooking, crafts, and sing-alongs. Themed weeks by grade group: K–1 (Down the Rabbit Hole, Music Makers, Animal Planet, Community Helpers, Magical Camp, Under the Big Top, Wiggle & Giggle), Grades 2–3 (Bedazzling Brownies, Outdoor Basics, Games Galore, Storytellers, Brownie Explorers, and more), Grades 4–5 (Adventure Sports, Spa Central, Creation Studio, Showstoppers, and more), Grades 6–8, and Grades 7–10. Leadership programs (Junior Counselor, Program Aide, Day Camp Assistant) also available for older girls.",
-  "dates": "2027 dates not yet posted",
-  "registration": "Not yet open for 2027 — the 2026 camp guide is still what's posted · gsema.org",
-  "hours": "9:00am – 4:00pm · Extended care 7:30–9am ($10/day) and 4–6pm ($15/day)",
-  "extendedDay": "Yes",
-  "categories": [
-   "Nature & Outdoor"
-  ],
-  "free": false,
-  "url": "https://www.gsema.org/en/activities-and-camp/summer-camp/day.html",
-  "status": "tbc",
-  "ref2026": "Session 1: July 6–10 · Session 2: July 13–17 · Session 3: July 20–24 · Session 4: July 27–31 · Session 5: Aug 3–7 · Session 6: Aug 10–14 · Session 7: Aug 17–21",
-  "note": "2026 camp guide still posted; the 2027 guide usually appears in winter.",
-  "checked": "Nov 17, 2026",
-  "id": "girl-scouts-day-camp-camp-cedar-hill-wal",
-  "regStatus": "tbd",
-  "regDate": null,
-  "transport": null,
-  "favorite": false,
-  "favoriteNote": null,
-  "location": "241 Forest St, Waltham",
-  "area": "Greater Boston suburbs"
  },
  {
   "name": "IDIIL Learning Center",

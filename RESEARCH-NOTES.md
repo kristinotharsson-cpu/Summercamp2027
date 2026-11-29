@@ -2,25 +2,25 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **62 programs** total — 13 have published 2027 dates, 49 have not yet
-- **9 open for registration now**, 5 with a dated opening
+- **62 programs** total — 14 have published 2027 dates, 48 have not yet
+- **10 open for registration now**, 5 with a dated opening
 - **8 marked as JQES Family Favorites**
 
 
 ## Registration diary
 
-- **2026-11-23** — BMP Summer Strings (Boston Music Project)  
-  Registration opens Mon, Nov 23, 2026 · Limited seats · registrar@bostonmusicproject.org
 - **2026-12-08** — MFA Summer Studio Art Classes  
   Summer 2027 goes on sale Tue, Dec 8, 2026 · Registration for each class closes at 12pm the Friday before it starts
 - **2026-12-09** — Summer at BB&N (Buckingham Browne & Nichols)  
   Opens Wed, Dec 9, 2026 at noon
+- **2027-01-11** — Girl Scouts Day Camp – Camp Cedar Hill (Waltham)  
+  Returning campers and active Girl Scouts of Eastern Massachusetts members open Mon, Jan 11, 2027 at 12pm · Date for everyone else not yet announced
 - **2027-01-19** — Hill House Day Camp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
 - **2027-01-19** — Hill House Kiddie Kamp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
 
-**Open right now:** Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Red Sox Summer Camp, Warrior Ice Arena (Boston Bruins Practice Facility), LINX Summer Camps (Wellesley)
+**Open right now:** Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), BMP Summer Strings (Boston Music Project), Everwood Day Camp, Red Sox Summer Camp, Warrior Ice Arena (Boston Bruins Practice Facility), LINX Summer Camps (Wellesley)
 
 
 ## JQES Family Favorites
@@ -94,7 +94,7 @@ Every program checked against its own website on **November 17, 2026**.
 - **Hours:** 9:00am – 4:00pm
 - **Cost:** $1,400 for 2-week program ($140/day) · $45 non-refundable registration fee · Instrument rental $75 (strings, brass, winds) · Payment plans available · Financial aid available
 - **Ages:** 5–14 · Ensembles by age and experience: K2–1st grade, and 2nd–6th grade (2+ years' experience preferred)
-- **Registration:** Registration opens Mon, Nov 23, 2026 · Limited seats · registrar@bostonmusicproject.org
+- **Registration:** Open now (opened Nov 23) · Limited seats · registrar@bostonmusicproject.org
 - **Location:** 80 Boylston St, Boston, MA 02116 (the Little Building at Emerson College)
 - **Getting there:** No camp-run transport — 80 Boylston St, by Boston Common.
 - **Contact:** registrar@bostonmusicproject.org
@@ -141,6 +141,15 @@ Every program checked against its own website on **November 17, 2026**.
 - **Location:** 80 Gerry's Landing Road, Cambridge, MA 02138
 - **Getting there:** Two bus routes run every camp week on BB&N's own buses with their own drivers. First pick-up around 8:00am, all campers on campus by 8:30am; buses leave at about 3:15pm with the last drop-off by 4:00pm.
 - https://bbnsummer.com/
+
+### Girl Scouts Day Camp – Camp Cedar Hill (Waltham)
+- **Dates:** Session 1: Jul 5-9 · 2: Jul 12-16 · 3: Jul 19-23 · 4: Jul 26-30 · 5: Aug 2-6 · 6: Aug 9-13 · 7: Aug 16-20, 2027
+- **Hours:** 9:00am – 4:00pm · Extended care 7:30–9am ($10/day) and 4–6pm ($15/day)
+- **Cost:** $560–$620/week depending on grade & session · Extended care: 7:30–9am $10/day · 4–6pm $15/day · Financial aid available
+- **Ages:** Entering grades K-10 for day camp · Leadership programs entering grades 7-11
+- **Registration:** Returning campers and active Girl Scouts of Eastern Massachusetts members open Mon, Jan 11, 2027 at 12pm · Date for everyone else not yet announced
+- **Location:** 241 Forest St, Waltham
+- https://www.gsema.org/en/activities-and-camp/summer-camp/day.html
 
 ### Hill House Day Camp
 - **Dates:** Session 1: June 14–17, 2027 · 2: June 21–25 · 3: June 28–July 2 · 4: July 6–9 · 5: July 12–16 · 6: July 19–23 · 7: July 26–30 · 8: Aug 2–6 · 9: Aug 9–13 · 10: Aug 16–20 · 11: Aug 23–26
@@ -202,7 +211,6 @@ Every program checked against its own website on **November 17, 2026**.
 | Crossroads – Camp Wing (Overnight, Duxbury MA) | 2026 sessions still listed. | https://www.crossroadsma.org/camp-wing |
 | East Boston Social Centers – Bright Minds Program | No 2027 dates posted. | https://ebsoc.org/ |
 | French Library Summer in French | Summer in French 2026 still listed. | https://frenchlibrary.org/summer-in-french/ |
-| Girl Scouts Day Camp – Camp Cedar Hill (Waltham) | 2026 camp guide still posted; the 2027 guide usually appears in winter. | https://www.gsema.org/en/activities-and-camp/summer-camp/day.html |
 | IDIIL Learning Center | No dates posted — call 617-426-4126. | https://www.idiil.com/ |
 | Ivy Seed | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.ivy-seed.com/summercamps |
 | Kwong Kow Chinese School Summer Program | 2026 program (June 29 – Aug 28) still listed. | https://www.kwongkowschool.org/summer |
