@@ -21,6 +21,7 @@ SITE="56719471-7cfa-4b45-946b-8ea8ed1278d2"
 GITNAME="kristinotharsson-cpu"
 GITMAIL="kristin.otharsson@gmail.com"
 cd "$DIR" || exit 1
+HEAD_BEFORE=$(git rev-parse HEAD)
 
 {
   echo ""
@@ -53,11 +54,10 @@ if [ -n "$(git status --porcelain)" ]; then
   git add -A >> "$LOG" 2>&1
   git -c user.name="$GITNAME" -c user.email="$GITMAIL" \
       commit -q -m "Weekly check $(date '+%b %-d, %Y')" >> "$LOG" 2>&1
-  git push -q origin main >> "$LOG" 2>&1
-  CHANGED=1
-else
-  CHANGED=0
 fi
+git push -q origin main >> "$LOG" 2>&1
+HEAD_AFTER=$(git rev-parse HEAD)
+if [ "$HEAD_BEFORE" != "$HEAD_AFTER" ]; then CHANGED=1; else CHANGED=0; fi
 
 PUBLISHED=0
 if [ "$PUBLISH" -eq 1 ] && [ "$CHANGED" -eq 1 ]; then
