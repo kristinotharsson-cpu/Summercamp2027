@@ -1,27 +1,79 @@
 # Rebuilding the 2027 camp page
 
-The page is one self-contained HTML file. Two ways to change it:
+The page is one self-contained HTML file, put together from the parts in `src/`.
 
-**Small edit (one camp):** open `../summercamp2027.html`, find the `let camps = [` array,
-edit that camp's line. Nothing to rebuild.
+    python3 -I build/build_page.py
 
-**Bigger update (new dates land in the new year):**
-1. Edit `../camps2027.json` — set `status` to `"confirmed"`, fill in `dates`,
-   and set `regStatus` (`open` / `opens` / `tbd`) plus `regDate` (`YYYY-MM-DD`).
-2. From this folder: `python3 build_page.py`
-3. It rewrites `summercamp2027.html` in the scratch folder — copy it up one level.
+That writes `summercamp2027.html` and copies it into `deploy-folder/` twice, as
+`summercamp2027.html` and as `index.html`. Both matter: see `../DEPLOY.md`.
 
-`build_page.py` works by patching `live-summercamp2026.html` (last year's page, kept here
-as the base) and injecting `inject.css` + `inject.js`. Every patch is checked: if the base
-file changes and a patch no longer matches, the build stops and names the step rather than
-producing a half-edited page.
+## Changing a camp
+Edit `../camps2027.json`, then run the build. Never edit the built HTML; the next
+build overwrites it.
+
+Fields on a camp:
+`status` confirmed|tbc · `dates` · `regStatus` open|opens|tbd · `regDate` (YYYY-MM-DD,
+needed when regStatus is opens) · `note` (why it is flagged) · `ref2026` (last
+summer's dates, shown on cards without 2027 dates) · `checked` · `location` · `area` ·
+`categories` · `ageRange` [youngest, oldest] · `id` (used by saved lists, so never change it)
+
+Two rules the build enforces, because breaking them hides a camp from families:
+- **Every camp needs at least one category**, from the list at the top of
+  `build_page.py`. A camp with none never shows under any camp-type button.
+- **`ageRange` must be two numbers.** The "Child's age" filter reads it.
+
+Keep `description` free of dates and "registration is open" lines. Those belong in
+`dates` and `registration`, which the weekly job keeps current. A blurb with last
+year's dates in it goes stale and contradicts the card.
+
+## Changing the page
+| File | What it holds |
+|---|---|
+| `src/page.html` | the markup: header, filters, pop-ups, footer |
+| `src/styles.css` | all styles. Text colors are checked against WCAG AA (4.5:1) |
+| `src/js/10-core.js` | data placeholders, category colors, small helpers |
+| `src/js/20-dates.js` | reads date ranges out of a camp's `dates` line |
+| `src/js/30-bps.js` | the school calendar pop-up, and the week labels in the Excel planner |
+| `src/js/40-list.js` | My list and the compare view |
+| `src/js/50-export.js` | CSV and the Excel planner |
+| `src/js/60-print.js` | the print sheet |
+| `src/js/70-reminders.js` | Google Calendar and .ics reminders |
+| `src/js/80-message.js` | the "text these camps" message |
+| `src/js/85-filters.js` | search, filters, the phone filter sheet |
+| `src/js/90-render.js` | the camp cards |
+| `src/js/95-dialogs.js` | pop-ups and the "Is a camp missing?" form |
+| `src/js/99-init.js` | start-up |
+
+The scripts are joined in file-name order into one `<script>`. The build runs
+`node --check` on the result and stops if it does not parse.
+
+`make_share_images.py` makes the link-preview image and icons (needs Pillow, so
+run it with `/usr/bin/python3`). Re-run it when the year changes.
+
+## Wording has to survive Google Translate
+Many families read this through the 中文 button, which is Google Translate. Short
+labels are where it goes wrong, and the wrong ones are not obvious from the English.
+Found the hard way on this page:
+
+| English | Came out as | Use instead |
+|---|---|---|
+| Free | 自由的 (at liberty) | "Free camp", "Free ($0)" |
+| Suggest a camp | 建议去露营 (suggest going camping) | "Is a camp missing? Tell us" |
+| Before or after care | 护理前或护理后 (nursing care) | "Early drop-off or late pick-up" |
+| Contact | 接触 (touch) | "Contact person" |
+| have 2027 dates | 有 2027 个日期 (has 2,027 dates) | "have dates for 2027" |
+| Filters | 过滤器 (a filter device) | "Filter", "Filter the list" |
+| First session starts | 第一学期 (first semester) | "Camp starts" |
+| 4 camps saved | 4个营地获救 (4 camps rescued) | "4 camps on your list" |
+| Send these camps | 把这些营地送走 (send them away) | "Share these camps" |
+
+To test new wording, open the live page through the 中文 button and read it. Camp
+names stay in English on purpose (`translate="no"`), and `KEEP_ENGLISH` in
+`src/js/90-render.js` does the same for names inside sentences.
 
 ## Re-checking camp websites
-- `fetch.sh <index> <url>` downloads one camp page into `dl/`
-- `digest.py <indices…>` prints the date-shaped lines from those pages
-- `grab.py dl/<n>.html "<regex>" [width] [count]` digs into one page
+- `weekly_check.py` sweeps every camp's site and writes `weekly-findings.json`
+- `weekly_update.sh` is the Monday job: sweep, rebuild, review, commit, publish
+- `fetch.sh <index> <url>`, `digest.py <indices…>` and `grab.py` dig into one page by hand
 
-## Fields on a camp
-`status` confirmed|tbc · `dates` · `regStatus` open|opens|tbd · `regDate` · `note`
-(why it's flagged) · `ref2026` (last year's dates, shown small on flagged cards) ·
-`checked` (date stamp shown on every card) · `location` · `id` (used by the saved list)
+`retired/` holds the old build, which patched last year's page. Nothing uses it.

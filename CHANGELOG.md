@@ -1,5 +1,50 @@
 # Changelog
 
+## 2026-11-30 — Weekly check
+
+Swept 62 camps: 0 dead links, 3 unreadable, 1 confirmed camp with new dates on its page,
+17 with a signal. The BPS calendar is unchanged.
+
+### Changed
+- **Wang YMCA Day Camp** and **YMCA Summer Camps @ Wang YMCA**: now confirmed, with nine
+  weekly sessions June 28 – Aug 27, 2027. The Wang camp guide says: "2027 Camp Session
+  Dates Session 1 June 28-July 2 Session 2 July 5-July 9 (closed on July 5th) … Session 9
+  August 23-August 27". All nine weeks fall Monday to Friday in 2027. The link now goes
+  to that guide
+  (ymcaboston.org/youth-and-family/camps/day-camps/wang-camp-guide/) instead of the
+  general Day Camps page. Registration is still "General Camp Registration Opens January
+  23, 2027".
+- **Experience Camps (Maine)**: the boys' camp is at a different site. The page says
+  "Maine (Boys) August 23-28, 2027 … At Camp Manitou in Oakland, ME" and "Maine (Girls)
+  August 23-28, 2027 … At Camp Somerset in Smithfield, ME". We had listed both at Camp
+  Somerset. The dates and address now give each site. The other new dates on that page
+  are for camps in other states (Georgia, Texas, California, Maryland and others), so
+  they are not added.
+- **MIT All Sports Summer Day Camp**: wording only. The page now says "2027 Summer Camp
+  registration coming soon!" and no longer lists the 2026 sessions. The registration
+  line and note now say this. There are still no dates, so it stays to be confirmed.
+
+### Promising, but too unclear to act on
+- **Acera**: "Sessions: June 22 – July 17 … July 27 – August 21" has no year. June 22
+  is a Monday in 2026 and a Tuesday in 2027, so these are the 2026 sessions we already
+  list under 2026.
+- **Community Boat Building**: shows the 2026 sessions, and "Registration will open on
+  Sunday 2/1/2025", which is an old date.
+- **Boston Explorers**: "Our 2027 sessions will be posted soon."
+- **LINX**: "Registration is open for 2027!" (we already list this). No 2027 session
+  dates on the site yet.
+- **Northeastern Math Masters**: "Math Masters will be coming soon in 2027."
+- **Boston Ballet, Boston Children's Chorus, Piers Park, BPS 5th Quarter**: 2027 only
+  shows up in the menus, a performance season, a kayak pass or the district events
+  calendar. Nothing about camp.
+- **Rock Spot**: the booking calendar now goes through 2027, but every day says "No
+  events available".
+- **Boston Children's Museum, Kwong Kow, Steve & Kate's, PKL**: a generic "Register Now",
+  a note that 2026 is closed, or a Black Friday sale. No 2027 signal.
+
+### Could not be read this week (links left as they are)
+Charles River School (403), New England Base Camp (503), Tenacity (no reply).
+
 ## 2026-11-29 — BPS school calendar + real checkboxes in the planner
 
 ### The school year is now on the page
@@ -112,3 +157,75 @@ The sweep checked 62 camp records. It found 0 dead links, 3 sites it could not r
 
 ### Unreadable (not broken, nobody could verify them this week)
 New England Base Camp – Cub Scout Day Camp (503), Charles River School Summer Programs (403), Tenacity – Summer Tennis & Reading Program (no response). Charles River School and Tenacity have now been unreadable for several weeks in a row. A person should open them in a browser.
+
+## 2026-11-30 — usability pass
+
+An audit of the live page on Nov 29 found the problems below. All are fixed and published.
+
+### The front door
+The SCC Google Site's "Summer Camps 2027" link opens the bare site address. A publish on
+the morning of Nov 29 had put the old council home page there, so the official link showed
+a page with no camps on it. The site root is the camp list again, and the Monday job now
+publishes the same `deploy-folder` a manual publish does.
+
+### On a phone (measured at 375 x 812)
+| | Before | After |
+|---|---|---|
+| Header height | 549px | 294px |
+| Filters pinned over the list | 418px (51% of the screen) | 116px (14%) |
+| Where the first camp starts | 1,211px down | 569px down |
+| Text under 12px | most of each card | none |
+| Text failing contrast (4.5:1) | 11 kinds | none |
+
+The filters open as a full-screen sheet with a live "Show 28 camps" button. Closed cards
+now show ages, price and area. Tapping a card opens it; the camp's site has its own button.
+My list compares one question at a time with every saved camp under it, so nothing scrolls
+sideways.
+
+### Finding a camp
+- **Child's age** is a single age. The old "Elementary (5-12)" band matched all 62 camps.
+- **Price** is "Free camps" (10) or "Free or financial aid" (37). The old Free / Low-Cost
+  filter left out every sliding-scale camp.
+- **Search** covers area, address, price and how to get there, and matches whole words, so
+  "art" no longer finds "start". "chinatown" finds 8 camps (was 4), "financial aid" 28
+  (was 1). "kindergarten", "3rd grade" and "age 6" are read as ages. Common Chinese words
+  work: 唐人街, 游泳, 免费, 三年级.
+- **Every camp has a category.** Six had none, including both Wang YMCA listings, so no
+  camp-type button ever showed them. There is a new "Day camp" type with 20 camps. The
+  build now refuses a camp with no category.
+- The three header numbers are buttons.
+
+### In Chinese
+- A 中文 button, matching the Room Parent Toolkit.
+- Camp names stay in English, on the cards and inside sentences.
+- Reworded every short label that mistranslated. The table of them is in `build/README.md`.
+- The search bar and pop-ups sit below Google's translate banner.
+
+### Camp records
+- All 62 descriptions rewritten in plain language: Flesch-Kincaid grade 6.0, down from 9.4.
+  Dates and "registration is open" lines were taken out of them, since those go stale.
+- Last year's facts relabeled as 2026 on Agassiz, BOPN, Camp Harborview, Camp Shriver,
+  French Library, Kwong Kow, New England Base Camp and Tenacity. "BPS 5th Quarter Summer
+  2026" is now "BPS 5th Quarter Summer". Everwood's early-bird price, which ended
+  Sept 30, 2026, no longer shows as the price.
+- Two school-calendar labels reworded ("Last day for 12th graders").
+
+### Smaller
+- The browser's own Print now prints the list on screen. It used to print a blank page.
+- "Is a camp missing?" replaces the 14-field form: name, website, a note. The email it
+  writes no longer says 2026.
+- Link preview picture, description and icons for WhatsApp and iMessage.
+- A footer with a "See a mistake?" link, the SCC site and a print link.
+- Escape closes every pop-up, one at a time.
+- The "New this year" tag is off the cards, at Kristin's request.
+- Cards no longer say "Camp starts June 21. Boston Public Schools end Tuesday, June 22."
+  It was on twelve cards, and families pick their own week. When school ends is said once,
+  in the header, with the full calendar behind the School calendar button. Kristin's call.
+
+### How the page is built
+`build_page.py` now assembles the page from `build/src/` instead of patching last year's
+page. The old build is in `build/retired/`.
+
+### Not checked
+Excel, CSV and calendar downloads inside WhatsApp's own browser on a real phone, and
+screen readers.

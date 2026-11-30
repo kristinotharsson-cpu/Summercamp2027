@@ -24,7 +24,8 @@ PAT = [
 ]
 # proper nouns that keep British spelling
 SKIP = [r'Wheelock Family Theatre', r'Family Theatre Camp', r'Boston Children\'s Theatre',
-        r'Huntington Theatre', r'Theatre Company', r'theatre\.org', r'wheelockfamilytheatre']
+        r'Huntington Theatre', r'Theatre Company', r'theatre\.org', r'wheelockfamilytheatre',
+        r'Theatre Design', r'wheelock-family-theatre']
 
 def scan(path, text):
     for rx, fix in PAT:

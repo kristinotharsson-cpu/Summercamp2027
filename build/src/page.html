@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boston Summer Camps 2027 · JQES</title>
+<meta name="description" content="{{N_CAMPS}} Boston summer camps for JQES families. Filter by your child's age, price, area and week. Checked every week.">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JQES School Community Council">
+<meta property="og:title" content="Boston Summer Camps 2027">
+<meta property="og:description" content="{{N_CAMPS}} summer camps for JQES families. Filter by age, price, area and week.">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta property="og:image" content="{{SITE_URL}}og-summer-camps-2027.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boston Summer Camps 2027, a list for Josiah Quincy Elementary School families">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#B80620">
+<link rel="icon" type="image/png" sizes="32x32" href="{{FAVICON}}">
+<link rel="apple-touch-icon" href="{{SITE_URL}}apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*{{CSS}}*/
+</style>
+</head>
+<body>
+<a class="skip" href="#camps">Skip to the camp list</a>
+
+<header class="site">
+  <div class="topbar">
+    <span class="school"><span class="notranslate" translate="no">Josiah Quincy Elementary School · 昆士小学</span></span>
+    <nav class="lang" aria-label="Language">
+      <a id="lang-en" href="{{SITE_URL}}" hreflang="en" lang="en" class="notranslate" translate="no">EN</a>
+      <a id="lang-zh" href="{{ZH_URL}}" hreflang="zh" lang="zh" class="notranslate" translate="no">中文</a>
+    </nav>
+  </div>
+  <div class="header-main">
+    <div class="brand">
+      <img src="{{LOGO}}" alt="Josiah Quincy Elementary School" width="111" height="90">
+      <div>
+        <h1>Boston Summer <br>Camps <span class="accent">2027</span></h1>
+        <p>A list of summer camps for JQES families. We check every camp's website each week.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <button type="button" class="stat" onclick="statFilter('all')"><span class="n" id="total-stat">0</span><span class="l">summer camps</span></button>
+      <button type="button" class="stat" onclick="statFilter('dated')"><span class="n" id="conf-stat">0</span><span class="l">have dates for 2027</span></button>
+      <button type="button" class="stat" onclick="statFilter('open')"><span class="n" id="reg-stat">0</span><span class="l">registration open</span></button>
+    </div>
+  </div>
+  <div class="header-strip">
+    <div class="header-strip-in">
+      <span id="freshness"></span>
+      <span class="hdr-sep" aria-hidden="true">·</span>
+      <span>Boston Public Schools end <strong>Tuesday, June 22</strong>.</span>
+      <button type="button" class="cal-chip" onclick="openCal()">🏫 School calendar</button>
+    </div>
+  </div>
+</header>
+
+<div class="controls-wrap" id="controls">
+  <div class="controls-inner">
+    <div class="bar">
+      <div class="search-box">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="search" id="search" placeholder="Search camps, activities, areas" aria-label="Search camps, activities and areas" oninput="filter()" autocomplete="off" enterkeyhint="search">
+      </div>
+      <button type="button" class="filters-btn" id="filters-btn" onclick="openFilters()" aria-haspopup="dialog">Filter</button>
+      <button type="button" class="list-btn" id="list-btn" onclick="openList()">☆ My list</button>
+    </div>
+    <div class="filters-panel" id="filters-panel" aria-label="Filter the list">
+      <div class="fp-head">
+        <h2>Filter the list</h2>
+        <button type="button" class="modal-close" onclick="closeFilters()" aria-label="Close">✕</button>
+      </div>
+      <div class="fp-body">
+        <label class="fld"><span class="fld-l">Area</span>
+          <select id="area-f" onchange="filter()"><option value="">Any area</option></select>
+        </label>
+        <label class="fld"><span class="fld-l">Child's age</span>
+          <select id="age-f" onchange="filter()">
+            <option value="">Any age</option>
+            <option value="2">Age 2</option>
+            <option value="3">Age 3</option>
+            <option value="4">Age 4</option>
+            <option value="5">Age 5</option>
+            <option value="6">Age 6</option>
+            <option value="7">Age 7</option>
+            <option value="8">Age 8</option>
+            <option value="9">Age 9</option>
+            <option value="10">Age 10</option>
+            <option value="11">Age 11</option>
+            <option value="12">Age 12</option>
+            <option value="13">Age 13 or older</option>
+          </select>
+        </label>
+        <label class="fld"><span class="fld-l">Price</span>
+          <select id="cost-f" onchange="filter()">
+            <option value="">Any price</option>
+            <option value="free">Free camps</option>
+            <option value="aid">Free or financial aid</option>
+          </select>
+        </label>
+        <label class="fld"><span class="fld-l">Which week</span>
+          <select id="week-f" onchange="filter()">
+            <option value="">Any week</option>
+            <option value="2027-06-14">Week of Jun 14</option>
+            <option value="2027-06-21">Week of Jun 21</option>
+            <option value="2027-06-28">Week of Jun 28</option>
+            <option value="2027-07-05">Week of Jul 5</option>
+            <option value="2027-07-12">Week of Jul 12</option>
+            <option value="2027-07-19">Week of Jul 19</option>
+            <option value="2027-07-26">Week of Jul 26</option>
+            <option value="2027-08-02">Week of Aug 2</option>
+            <option value="2027-08-09">Week of Aug 9</option>
+            <option value="2027-08-16">Week of Aug 16</option>
+            <option value="2027-08-23">Week of Aug 23</option>
+            <option value="2027-08-30">Week of Aug 30</option>
+          </select>
+        </label>
+        <button type="button" class="more-btn" id="more-btn" onclick="toggleMore()" aria-expanded="false" aria-controls="more-row">More filters</button>
+        <div class="more-row" id="more-row">
+          <label class="fld"><span class="fld-l">Registration</span>
+            <select id="reg-f" onchange="filter()">
+              <option value="">Any registration status</option>
+              <option value="open">Registration open now</option>
+              <option value="soon">Registration opens within 30 days</option>
+              <option value="dated">Has a registration date</option>
+              <option value="tbd">Registration date not announced</option>
+            </select>
+          </label>
+          <label class="tgl"><input type="checkbox" id="ext-f" onchange="filter()"> Early drop-off or late pick-up</label>
+          <label class="tgl fav-toggle"><input type="checkbox" id="fav-f" onchange="filter()"> ★ JQES Family Favorites</label>
+          <label class="tgl conf-toggle"><input type="checkbox" id="conf-f" onchange="filter()"> Only camps with dates for 2027</label>
+        </div>
+      </div>
+      <div class="fp-foot">
+        <button type="button" class="btn-cancel" onclick="clearAllFilters()">Clear all</button>
+        <button type="button" class="btn-add" id="fp-show" onclick="closeFilters()">Show camps</button>
+      </div>
+    </div>
+  </div>
+  <div class="pills-row" id="pills" role="group" aria-label="Type of camp">
+    <button type="button" class="pill active" data-cat="all" onclick="setCat('all',this)" aria-pressed="true">All camps</button>
+    <button type="button" class="pill" data-cat="Day Camp" onclick="setCat('Day Camp',this)" aria-pressed="false">☀️ Day camp</button>
+    <button type="button" class="pill" data-cat="Arts & Creative" onclick="setCat('Arts & Creative',this)" aria-pressed="false">🎨 Arts</button>
+    <button type="button" class="pill" data-cat="Sports & Athletics" onclick="setCat('Sports & Athletics',this)" aria-pressed="false">⚽ Sports</button>
+    <button type="button" class="pill" data-cat="Nature & Outdoor" onclick="setCat('Nature & Outdoor',this)" aria-pressed="false">🌿 Nature</button>
+    <button type="button" class="pill" data-cat="Performing Arts" onclick="setCat('Performing Arts',this)" aria-pressed="false">🎭 Performing arts</button>
+    <button type="button" class="pill" data-cat="Dance & Movement" onclick="setCat('Dance & Movement',this)" aria-pressed="false">💃 Dance</button>
+    <button type="button" class="pill" data-cat="STEM" onclick="setCat('STEM',this)" aria-pressed="false">🔬 STEM</button>
+    <button type="button" class="pill" data-cat="Academic" onclick="setCat('Academic',this)" aria-pressed="false">📚 Academic</button>
+    <button type="button" class="pill" data-cat="Cultural & Language" onclick="setCat('Cultural & Language',this)" aria-pressed="false">🌏 Culture &amp; language</button>
+    <button type="button" class="pill" data-cat="Community/Free" onclick="setCat('Community/Free',this)" aria-pressed="false">🤝 Community</button>
+  </div>
+</div>
+
+<main class="grid-wrap" id="camps" tabindex="-1">
+  <div class="results" id="results" aria-live="polite"></div>
+  <div class="tip-bar" id="tip-bar">
+    <span class="tip-ic" aria-hidden="true">☆</span>
+    <span>Tap <strong>☆ Save</strong> on camps you like. Then open <strong>My list</strong> to compare them or text them to a friend.</span>
+    <button type="button" class="tip-x" onclick="dismissTip()">Got it</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <p class="foot-lede"><strong>JQES School Community Council.</strong> Parent volunteers put this list together. Other groups run the camps, so please check dates and prices with the camp before you sign up.</p>
+    <div class="foot-links">
+      <a href="mailto:josiahquincyparentcouncil@gmail.com?subject=Summer%20camp%20list">See a mistake? Email us</a>
+      <button type="button" onclick="openModal()">Is a camp missing? Tell us</button>
+      <button type="button" onclick="printAll()">Print this list</button>
+      <a href="https://sites.google.com/view/jqes-school-community-council" target="_blank" rel="noopener">SCC website</a>
+    </div>
+    <p class="foot-small" id="foot-checked"></p>
+  </div>
+</footer>
+
+<!-- IS A CAMP MISSING? (suggest one) -->
+<div class="modal-overlay" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="sg-title" tabindex="-1" style="max-width:560px">
+    <div class="modal-header">
+      <div>
+        <h2 id="sg-title">Is a camp missing?</h2>
+        <p>Tell us the name. We'll look up the rest and add it to the list.</p>
+      </div>
+      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label for="f-name">Camp name <span class="req">(needed)</span></label>
+        <input type="text" id="f-name" placeholder="Roxbury YMCA Day Camp" autocomplete="off" data-autofocus>
+        <p class="field-err" id="f-name-err" role="alert" hidden>Please type the camp's name.</p>
+      </div>
+      <div class="form-group">
+        <label for="f-url">Camp website <span class="opt">(if you know it)</span></label>
+        <input type="url" id="f-url" placeholder="campname.org" autocomplete="off" inputmode="url">
+      </div>
+      <div class="form-group">
+        <label for="f-note">Anything else? <span class="opt">(optional)</span></label>
+        <textarea id="f-note" placeholder="Why your family likes it, ages, price"></textarea>
+      </div>
+      <p class="sg-to">Your email will go to <strong class="notranslate" translate="no">josiahquincyparentcouncil@gmail.com</strong>.</p>
+      <p class="sg-done" id="sg-done" role="status" hidden></p>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn-cancel" onclick="copySuggestion()">Copy the message</button>
+      <button type="button" class="btn-add" onclick="sendSuggestion()">Send by email</button>
+    </div>
+  </div>
+</div>
+
+<!-- BPS SCHOOL CALENDAR -->
+<div class="modal-overlay" id="cal-modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cal-title" tabindex="-1" style="max-width:720px">
+    <div class="modal-header">
+      <div>
+        <h2 id="cal-title">Boston Public Schools calendar, 2026–27</h2>
+        <p>Days with no school, short days and the last day</p>
+      </div>
+      <button type="button" class="modal-close" onclick="closeCal()" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="cal-lede">
+        The last day of school is <strong>Tuesday, June 22, 2027</strong>. It is a half day.
+        There is no school on <strong>Friday, June 18</strong> for Juneteenth.
+        If school closes for snow days, the last day moves later. With five snow days it would be <strong>Tuesday, June 29</strong>.
+        The first full week of summer starts <strong>Monday, June 28</strong>.
+      </div>
+      <div id="cal-body"></div>
+      <div class="cal-src">
+        From the Boston Public Schools 2026–27 calendar, reviewed March 23, 2026 ·
+        <a href="{{BPS_SOURCE}}" target="_blank" rel="noopener">open the PDF</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TEXT MESSAGE PREVIEW -->
+<div class="modal-overlay" id="msg-modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="msg-title" tabindex="-1" style="max-width:580px">
+    <div class="modal-header">
+      <div>
+        <h2 id="msg-title">Share these camps</h2>
+        <p>Change anything you like, then copy it</p>
+      </div>
+      <button type="button" class="modal-close" onclick="closeMsg()" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <textarea id="msg-text" class="msg-text" spellcheck="true" aria-label="Message"></textarea>
+      <p class="msg-hint">Each camp lists the weeks it runs. <strong>Delete the weeks you do not want</strong>, then copy the message and paste it into a text or email.</p>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn-cancel" onclick="closeMsg()">Close</button>
+      <button type="button" class="btn-add" onclick="copyMsgText()" data-autofocus>📋 Copy message</button>
+    </div>
+  </div>
+</div>
+
+<!-- MY LIST / COMPARE -->
+<div class="modal-overlay" id="list-modal">
+  <div class="modal wide" role="dialog" aria-modal="true" aria-labelledby="list-title" tabindex="-1">
+    <div class="modal-header">
+      <div>
+        <h2 id="list-title">My list</h2>
+        <p id="cmp-count">Nothing saved yet</p>
+      </div>
+      <button type="button" class="modal-close" onclick="closeList()" aria-label="Close">✕</button>
+    </div>
+    <div class="export-row" id="export-row">
+      <button type="button" class="exp-btn exp-text" onclick="openMsg()">💬 Text these camps to someone</button>
+      <div class="exp-more">
+        <span class="exp-more-l">More:</span>
+        <button type="button" class="exp-btn exp-2" onclick="exportXLSX()">Excel planner</button>
+        <button type="button" class="exp-btn exp-2" onclick="exportCSV()">CSV file</button>
+        <button type="button" class="exp-btn exp-2" onclick="icsForSavedList()">Calendar reminders</button>
+        <button type="button" class="exp-btn exp-2" onclick="printList()">Print</button>
+        <button type="button" class="exp-btn exp-clear" onclick="clearList()">Clear list</button>
+      </div>
+    </div>
+    <div id="cmp-body"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/*{{JS}}*/
+</script>
+</body>
+</html>

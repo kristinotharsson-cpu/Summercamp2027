@@ -1,75 +1,55 @@
-# Uploading to jqesscc.netlify.app
+# Publishing the camp page
 
-## Read this first
-Netlify's drag-and-drop deploy **replaces the whole site with whatever you drop**.
-Drop `summercamp2027.html` on its own and the homepage and the 2026 page disappear.
+The page lives at **https://jqessummercamp2027.netlify.app/**
 
-So drop the **folder**, not the file.
+## Publish
+From the project folder:
 
-## What to do
-1. Log in to the Netlify account that owns `jqesscc` (it is not the account logged in
-   on this Mac — that one has 8 other sites and jqesscc is not among them).
-2. Open the site → **Deploys**.
-3. Drag the whole **`deploy-folder`** onto the drop zone.
-4. Check these three afterwards:
-   - https://jqesscc.netlify.app/ (homepage)
-   - https://jqesscc.netlify.app/summercamp2026.html (last year, kept as archive)
-   - https://jqesscc.netlify.app/summercamp2027.html (new)
+    python3 -I build/build_page.py
+    netlify deploy --prod --dir deploy-folder --site 56719471-7cfa-4b45-946b-8ea8ed1278d2
 
-**If the site is connected to GitHub instead**, don't drag anything — the drop zone
-will be disabled. Add `summercamp2027.html` to the repo and push.
+The Monday job (`build/weekly_update.sh`) does the same thing by itself whenever a
+camp record changes.
 
-## What's in deploy-folder
+## Always publish the whole `deploy-folder`
+A Netlify deploy **replaces the site with exactly what it is given**. Anything left
+out disappears. The folder holds:
+
 | File | What it is |
 |---|---|
-| `index.html` | your homepage, as published, **plus one fix** (see below) |
-| `summercamp2026.html` | last summer's page, downloaded from the live site, untouched |
-| `summercamp2027.html` | the new page |
+| `index.html` | the camp list. This is the site's front door |
+| `summercamp2027.html` | the same page, at the address already sent out in emails |
+| `summercamp2026.html` | last summer's page, kept as an archive |
+| `og-summer-camps-2027.jpg` | the picture WhatsApp and iMessage show with the link |
+| `apple-touch-icon.png` | the home-screen icon |
 
-## The homepage fix
-The footer "Email us" link on the live homepage is broken right now. The HTML carries a
-Cloudflare email-obfuscation stub (`/cdn-cgi/l/email-protection#...`) that needs a decoder
-script at `/cdn-cgi/scripts/.../email-decode.min.js`. That path 404s on Netlify, so the
-decoder never runs: the link reads **"[email protected]"** instead of the address, and
-clicking it goes to a 404.
+`build_page.py` rewrites the first two on every build. Do not edit them by hand.
 
-It got baked in when the page was saved from somewhere that sat behind Cloudflare.
+## The front door has to be the camp list
+The SCC Google Site (`sites.google.com/view/jqes-school-community-council`) has a
+**Summer Camps 2027** link in its menu. It points at the bare site address, with no
+page name. So `index.html` must be the camp list.
 
-`index.html` in the folder has the real `mailto:josiahquincyparentcouncil@gmail.com` put
-back, the placeholder text replaced with the address, and the dead decoder script removed.
-Nothing else is changed. The address was already public on the camp page, so this exposes
-nothing new.
+On Nov 29, 2026 the folder was published with the old council home page as
+`index.html`. For about 12 hours the official link opened a page that never
+mentioned camps. After any publish, open the bare address and check that it shows
+camps.
 
-The untouched original is one level up as `index.homepage-before-email-fix.html` — if you
-would rather not touch the homepage at this point, swap it back in before you deploy.
+## Next year
+When the 2028 page gets its own site or file name, that Google Site link has to be
+changed by hand: Google Sites → the menu item → change the URL. Until it is, families
+land on the old page.
 
----
+## What updates by itself
+The page works out its countdowns in the visitor's browser each time it loads:
+"Registration opens Tue, Dec 8, 2026 · in 8 days" counts down, turns orange inside 30
+days, and says "Registration should be open now" once the date passes.
 
-## After you deploy: repoint the Google Site
+What does **not** update by itself is the research: whether a camp has posted its
+dates or opened registration. The Monday job re-checks every camp's website. If the
+oldest check is more than 45 days old, the header shows a yellow warning telling
+families to check with the camp.
 
-The SCC Google Site at `sites.google.com/view/jqes-school-community-council` has a
-**Resources** nav item that currently links to:
-
-    https://jqesscc.netlify.app/summercamp2026.html
-
-Families clicking "Resources" will land on last summer's page until that link is changed to
-`summercamp2027.html`. Edit it in Google Sites → Resources nav item → change the URL.
-
-The same Google Site also links out to `getinvolvedatjqes.netlify.app` and
-`roomparentsjqes.netlify.app`, both of which *are* on the Netlify login on this Mac —
-only `jqesscc` is on a different account.
-
-## Does the countdown keep working after upload?
-
-Yes. "Registration opens Wed, Dec 9, 2026 — in 22 days" is calculated in each visitor's
-browser every time the page loads, from the opening dates stored in the page. Nothing is
-frozen at upload time, so:
-
-- the day count ticks down on its own
-- a camp flips from blue to orange once it is within 30 days
-- once the date passes, the card says "Registration should now be open"
-
-What does *not* update by itself is the underlying research — whether a camp has posted its
-2027 dates, and the camps currently marked "open now". The header shows how long ago the page
-was checked, and after 45 days it turns that line into an amber warning telling families to
-confirm with the camp. Re-run the research (see `build/README.md`) when that appears.
+## Not on this Netlify login
+`jqesscc.netlify.app` (the older council home page and the 2026 camp page) belongs to
+a different Netlify account. `netlify deploy` from this Mac cannot reach it.

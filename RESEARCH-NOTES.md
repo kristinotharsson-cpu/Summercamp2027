@@ -2,7 +2,7 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **62 programs** total — 15 have published 2027 dates, 47 have not yet
+- **62 programs** total — 17 have published 2027 dates, 45 have not yet
 - **10 open for registration now**, 8 with a dated opening
 - **8 marked as JQES Family Favorites**
 
@@ -109,7 +109,7 @@ Every program checked against its own website on **November 17, 2026**.
 ### Everwood Day Camp
 - **Dates:** Session 1: June 21 – July 2, 2027 · Session 2: July 6–16 (closed July 5) · Session 3: July 19–30 · Session 4: Aug 2–13 · Post Week (add-on): Aug 16–20
 - **Hours:** Check website
-- **Cost:** Early Bird 2027 rates through Sept 30, 2026: $1,890 for one 2-week session up to $7,350 for the full summer
+- **Cost:** Check website for current 2027 rates · Early Bird rates ended Sept 30, 2026: $1,890 for one 2-week session up to $7,350 for the full summer
 - **Ages:** 4–15
 - **Registration:** Enrolling now · The Early Bird rate closed September 30, 2026 · $150 per week deposit, balance due April 1, 2027
 - **Location:** 125 Lakeview Street, Sharon, MA 02067 (on Lake Massapoag)
@@ -187,14 +187,32 @@ Every program checked against its own website on **November 17, 2026**.
 - https://www.hillhouseboston.org/Camps/Summer_Kiddie_Kamp.htm
 
 ### Experience Camps (Grief Camp, Maine)
-- **Dates:** Maine (Girls): Aug 23–28, 2027 · Maine (Boys): Aug 23–28, 2027 · Camp Somerset, Smithfield, ME
+- **Dates:** Maine (Girls): Aug 23–28, 2027 · Camp Somerset, Smithfield, ME · Maine (Boys): Aug 23–28, 2027 · Camp Manitou, Oakland, ME
 - **Hours:** Overnight (one week)
 - **Cost:** Free · Application required
 - **Ages:** Entering grades 4–11
 - **Registration:** 2027 applications not yet confirmed — experiencecamps.org
-- **Location:** Camp Somerset, 11 Somerset Lane, Smithfield, ME
+- **Location:** Camp Somerset, 11 Somerset Lane, Smithfield, ME (girls) · Camp Manitou, 47 Camp Manitou Cove, Oakland, ME (boys)
 - **Getting there:** Overnight camp in Maine. Arrival and departure arrangements are shared closer to the session.
 - https://experiencecamps.org/
+
+### Wang YMCA Day Camp
+- **Dates:** Session 1: June 28 – July 2, 2027 · 2: July 5–9 (closed July 5) · 3: July 12–16 · 4: July 19–23 · 5: July 26–30 · 6: Aug 2–6 · 7: Aug 9–13 · 8: Aug 16–20 · 9: Aug 23–27
+- **Hours:** 7:30am – 5:30pm
+- **Cost:** Non-Member $431 · Member $361
+- **Ages:** 5–6
+- **Registration:** General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
+- **Location:** Wang YMCA of Chinatown
+- https://ymcaboston.org/youth-and-family/camps/day-camps/wang-camp-guide/
+
+### YMCA Summer Camps @ Wang YMCA
+- **Dates:** Session 1: June 28 – July 2, 2027 · 2: July 5–9 (closed July 5) · 3: July 12–16 · 4: July 19–23 · 5: July 26–30 · 6: Aug 2–6 · 7: Aug 9–13 · 8: Aug 16–20 · 9: Aug 23–27
+- **Hours:** 7:30am – 5:30pm
+- **Cost:** Cost varies
+- **Ages:** 5–13
+- **Registration:** General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
+- **Location:** Wang YMCA of Chinatown
+- https://ymcaboston.org/youth-and-family/camps/day-camps/wang-camp-guide/
 
 
 ## Still to come — chase list
@@ -214,7 +232,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Boston Explorers | Site says 2027 sessions will be posted soon. | https://www.bostonexplorers.org/camp-and-explorations |
 | Boston Outdoor Preschool Network (BOPN) | Summer 2026 enrollment still open; 2027 dates not posted. | https://www.bopn.org/summer-outdoor-programs |
 | Bowdoin Street Health Center – Healthy Champions & Wellness | No summer schedule posted — call 617-754-0180. | https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center |
-| BPS 5th Quarter Summer 2026 | 2027 program not yet announced. | https://www.bostonpublicschools.org/students-families/family-community-advancement/expanded-learning-opportunities-and-partnerships/5th-quarter-summer |
+| BPS 5th Quarter Summer | 2027 program not yet announced. | https://www.bostonpublicschools.org/students-families/family-community-advancement/expanded-learning-opportunities-and-partnerships/5th-quarter-summer |
 | Camp Hale — overnight in New Hampshire (United South End Settlements) | A separate organization from Hale Education in Westwood, whose day camp is listed above. USES gives these session dates without a year, so they are not confirmed as 2027. | https://www.uses.org/programs/camphale/ |
 | Camp Harborview | 2027 dates not yet listed. | https://campharborview.org/summer-camp/ |
 | Camp Shriver at UMass Boston | 2026 program listed; applications usually due end of March. | https://www.umb.edu/csde/camp-shriver-community/camp-shriver/ |
@@ -232,7 +250,7 @@ Every program checked against its own website on **November 17, 2026**.
 | LINX Summer Camps (Wellesley) | Site says registration is open for 2027, but session dates are not listed yet. | https://linxcamps.com/ |
 | Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://littlepandachildcare.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | Blue Hills camp page has moved; 2027 sessions not yet listed. | https://www.massaudubon.org/programs/blue-hills |
-| MIT All Sports Summer Day Camp | 2026 sessions still listed. | https://www.mitrecsports.com/mit-day-camp22/ |
+| MIT All Sports Summer Day Camp | Site says 2027 registration is coming soon. No date given yet. | https://www.mitrecsports.com/mit-day-camp22/ |
 | New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | Their old scoutspirit.org address no longer resolves. The new site is in maintenance mode as of Nov 28, 2026 — worth trying again, or contacting Pack 617. | https://newenglandbasecamp.org/ |
 | Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
 | Nory | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.nory.co/boston/ |
@@ -244,9 +262,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Steve & Kate's Camp | 2026 season still listed. | https://steveandkatescamp.com/ |
 | Sunset Point Camp (Catholic Charities Boston) | 2026 season still listed. | https://www.ccab.org/family-youth-services-after-school-summer-programs-sunset-point-camp/ |
 | Tenacity – Summer Tennis & Reading Program | Their server refuses automated requests, so the weekly job cannot read it. The link works fine in a browser. | https://tenacity.org/summer-tennis-reading-program-boston/ |
-| Wang YMCA Day Camp | Registration date is posted, but 2027 session dates are not yet listed. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
 | Wheelock Family Theatre Camp | Summer class page has moved and 2027 listings are not up yet. | https://www.wheelockfamilytheatre.org/education/ |
-| YMCA Summer Camps @ Wang YMCA | Registration date is posted, but 2027 session dates are not yet listed. | https://ymcaboston.org/youth-and-family/camps/day-camps/ |
 | You Got It Girl (YGIG) | Sign-up form still shows the 2026 season. Email Sjeter@bostonpublicschools.org for 2027. | https://docs.google.com/forms/d/e/1FAIpQLSfU6ppSiWlQ8qLTtq3Xt2uFI72rQN-wx1YFRvdeUBQPQTQwCg/viewform |
 
 ## Worth a phone call or email

@@ -4,7 +4,7 @@ for families at Josiah Quincy Elementary School in Boston. Work only inside this
 `camps2027.json` holds 62 camps. Each has `status` ("confirmed" once the camp has published
 its summer 2027 dates, otherwise "tbc") and `regStatus` ("open", or "opens" with a `regDate`
 of YYYY-MM-DD, or "tbd"). `summercamp2027.html` is a single self-contained page built from
-that JSON. Families read it; a wrong date in front of them is far worse than a missed update.
+that JSON and the parts in `build/src/` (see `build/README.md`). Never edit the built HTML. Families read it; a wrong date in front of them is far worse than a missed update.
 
 Start by running: python3 -I build/weekly_check.py
 
@@ -70,6 +70,10 @@ When you do update a camp, set the fields consistently:
   - registration: a short human sentence, US spelling, month-day-year order
   - checked: today's date as "Mon D, YYYY"
   - clear `note` if it no longer applies
+  - leave `description` alone unless it is wrong. It is written in plain language for
+    families reading English as a second language, and it holds no dates on purpose:
+    dates live in `dates`, `registration` and `ref2026`
+  - never empty `categories`. The build stops on a camp that has none
 
 Then:
 1. Run `python3 -I build/build_page.py` to rebuild summercamp2027.html.

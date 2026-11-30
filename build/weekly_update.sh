@@ -48,7 +48,11 @@ if [ "$SIGNALS" -gt 0 ]; then
   fi
 fi
 
+# build_page.py already copies the page into deploy-folder twice: as
+# summercamp2027.html and as index.html. Both matter. The SCC Google Site links
+# to the bare site address, so index.html has to be the camp list too.
 cp summercamp2027.html deploy-folder/summercamp2027.html 2>/dev/null
+cp summercamp2027.html deploy-folder/index.html 2>/dev/null
 
 if [ -n "$(git status --porcelain)" ]; then
   git add -A >> "$LOG" 2>&1
@@ -61,14 +65,13 @@ if [ "$HEAD_BEFORE" != "$HEAD_AFTER" ]; then CHANGED=1; else CHANGED=0; fi
 
 PUBLISHED=0
 if [ "$PUBLISH" -eq 1 ] && [ "$CHANGED" -eq 1 ]; then
-  UP=$(mktemp -d)
-  cp summercamp2027.html "$UP/index.html"
-  cp summercamp2027.html "$UP/summercamp2027.html"
-  if "$NETLIFY" deploy --prod --dir "$UP" --site "$SITE" \
+  # Publish the whole deploy-folder, never a hand-picked set of files. A Netlify
+  # deploy replaces the site with exactly what it is given, so anything left out
+  # (last year's page, the link-preview image, the icons) would vanish.
+  if "$NETLIFY" deploy --prod --dir "$DIR/deploy-folder" --site "$SITE" \
        --message "Weekly check $(date '+%b %-d, %Y')" >> "$LOG" 2>&1; then
     PUBLISHED=1
   fi
-  rm -rf "$UP"
 fi
 
 DEAD=$("$PY" -c "import json;print(len(json.load(open('build/weekly-findings.json'))['link_problems']))" 2>/dev/null || echo 0)
