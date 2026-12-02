@@ -2,8 +2,8 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **62 programs** total — 17 have published 2027 dates, 45 have not yet
-- **10 open for registration now**, 8 with a dated opening
+- **64 programs** total — 19 have published 2027 dates, 45 have not yet
+- **12 open for registration now**, 8 with a dated opening
 - **8 marked as JQES Family Favorites**
 
 
@@ -26,7 +26,7 @@ Every program checked against its own website on **November 17, 2026**.
 - **2027-01-23** — YMCA Summer Camps @ Wang YMCA  
   General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
 
-**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Red Sox Summer Camp, Warrior Ice Arena (Boston Bruins Practice Facility), LINX Summer Camps (Wellesley)
+**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Puppet Showplace Theater – Summer Puppet Adventure (Brookline), Red Sox Summer Camp, UNLMTD Soccer Summer Camp (South Boston), Warrior Ice Arena (Boston Bruins Practice Facility), LINX Summer Camps (Wellesley)
 
 
 ## JQES Family Favorites
@@ -116,6 +116,16 @@ Every program checked against its own website on **November 17, 2026**.
 - **Getting there:** Camp buses with pick-up and drop-off across Greater Boston, staffed by trained bus counselors. Seatbelts on every bus, licensed school-year drivers. Optional add-on priced by stop; dropping off at camp yourself is free.
 - https://everwooddaycamp.com/dates-enrollment/
 
+### Puppet Showplace Theater – Summer Puppet Adventure (Brookline)
+- **Dates:** Aug 16–20 · Aug 23–27, 2027 · Sign up for one week or both
+- **Hours:** 9:00am – 3:30pm, Mon–Fri · Aftercare 3:30–5:30pm, Mon–Thu
+- **Cost:** $670/week · Members $620/week · $25 materials fee (required) · Siblings and friends who register together save $30 per child · Aftercare $39 a day · Junior Puppet Counselors $360 (members $310)
+- **Ages:** Entering grades 2–6 · Entering grades 7–9 can apply to be a Junior Puppet Counselor
+- **Registration:** Open now at puppetshowplace.org/kids-vacation-programs · Register by July 1, 2027 · Junior Puppet Counselors apply with a separate form on that page
+- **Location:** Brookline. The exact place has not been announced yet
+- **Contact:** boxoffice@puppetshowplace.org · 617-731-6400
+- https://www.puppetshowplace.org/kids-vacation-programs
+
 ### Red Sox Summer Camp
 - **Dates:** June 21–25, 2027 (Belmont Hill School) · June 28–July 2 (Newton South HS) · July 12–16 (Danehy Park, Cambridge) · July 19–23 (Beverly HS) · July 26–30 (Beverly, venue TBD) · Aug 2–6 (Lexington, venue TBD)
 - **Hours:** 8:45am – 2:45pm, Mon–Fri · Extended care offered
@@ -126,6 +136,17 @@ Every program checked against its own website on **November 17, 2026**.
 - **Getting there:** No camp-run transport. Sessions are spread across six venues, so pick the week nearest you.
 - **Contact:** info@redsoxcamps.com
 - https://www.mlb.com/redsox/fans/baseball-camps
+
+### UNLMTD Soccer Summer Camp (South Boston)
+- **Dates:** Jun 14–18 · Jun 21–25 · Jun 28–Jul 2 · Jul 5–9 · Jul 12–16 · Jul 19–23 · Jul 26–30 · Aug 2–6 · Aug 9–13 · Aug 16–20 · Aug 23–27 · Aug 30–Sep 3, 2027
+- **Hours:** 9:00am – 3:00pm, Mon–Fri
+- **Cost:** $275/week through Dec 31, 2026 (50% off offer) · Early bird and multi-week discounts are applied automatically · Sibling discount by email
+- **Ages:** 4–14 · Boys and girls, all skill levels
+- **Registration:** Open now at unlmtdsoccer.com/en/booking/south-boston/youth-camp · You pick your weeks and can change them later
+- **Location:** 4 Alger St, Boston, MA 02127
+- **Getting there:** A 5-minute walk from Andrew station on the Red Line. Parking and bike parking are available.
+- **Contact:** southboston@unlmtdsoccer.com · 774-404-0425
+- https://unlmtdsoccer.com/en/booking/south-boston/youth-camp
 
 ### Warrior Ice Arena (Boston Bruins Practice Facility)
 - **Dates:** June 21–25 · July 12–16 · July 19–23 · July 26–30 · Aug 2–6 · Aug 9–13 · Aug 16–20 · Aug 23–27, 2027
@@ -220,8 +241,8 @@ Every program checked against its own website on **November 17, 2026**.
 | Program | What their site says now | Link |
 |---|---|---|
 | ACCESS Chinatown – Summer Enrichment Program | Website schedule is several years out of date — email ep@chinatownaccess.org. | https://www.chinatownaccess.org/k-5th-grade-enrichment-programs |
-| Acera – MA School of Science, Creativity & Leadership | 2026 sessions still listed. | https://aceraschool.org/enrichment-overview/summer-programs/ |
-| Agassiz Village (Overnight, Poland ME) | Session dates page is unavailable; 2027 sessions not yet posted. | https://www.agassizvillage.org/ |
+| Acera – MA School of Science, Creativity & Leadership | The camp's site still lists 2026 dates. | https://aceraschool.org/enrichment-overview/summer-programs/ |
+| Agassiz Village (Overnight, Poland ME) | The dates page could not be opened. 2027 dates are not posted yet. | https://www.agassizvillage.org/ |
 | B-SAFE — St. Stephen's Youth Programs | 2026 program still listed; registration usually opens in spring. | https://www.ssypboston.org/bsafe |
 | BCYF Camp Joy | BCYF summer pages not yet updated for 2027. | https://www.boston.gov/departments/boston-centers-youth-and-families/bcyf-camp-joy |
 | BCYF Charlestown All-Star Summer | BCYF summer pages not yet updated for 2027. | https://www.boston.gov/departments/boston-centers-youth-and-families |
@@ -229,27 +250,27 @@ Every program checked against its own website on **November 17, 2026**.
 | Boston Ballet School Summer Camps | The summer camp pages still describe the 2026 season (ages are given as of August 31, 2026). | https://www.bostonballet.org/education-artical/summer-camps/ |
 | Boston Children's Chorus Summer Camp | Summer camp dates are not listed on the site. | https://www.bostonchildrenschorus.org/ |
 | Boston Children's Museum Summer Camp | 2026 camp still listed. | https://summercamp.bostonchildrensmuseum.org/ |
-| Boston Explorers | Site says 2027 sessions will be posted soon. | https://www.bostonexplorers.org/camp-and-explorations |
+| Boston Explorers | The camp's site says 2027 dates will be posted soon. | https://www.bostonexplorers.org/camp-and-explorations |
 | Boston Outdoor Preschool Network (BOPN) | Summer 2026 enrollment still open; 2027 dates not posted. | https://www.bopn.org/summer-outdoor-programs |
 | Bowdoin Street Health Center – Healthy Champions & Wellness | No summer schedule posted — call 617-754-0180. | https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center |
 | BPS 5th Quarter Summer | 2027 program not yet announced. | https://www.bostonpublicschools.org/students-families/family-community-advancement/expanded-learning-opportunities-and-partnerships/5th-quarter-summer |
-| Camp Hale — overnight in New Hampshire (United South End Settlements) | A separate organization from Hale Education in Westwood, whose day camp is listed above. USES gives these session dates without a year, so they are not confirmed as 2027. | https://www.uses.org/programs/camphale/ |
+| Camp Hale — overnight in New Hampshire (United South End Settlements) | A separate organization from Hale Education in Westwood, whose day camp is listed above. USES gives these dates without a year, so they are not confirmed as 2027. | https://www.uses.org/programs/camphale/ |
 | Camp Harborview | 2027 dates not yet listed. | https://campharborview.org/summer-camp/ |
 | Camp Shriver at UMass Boston | 2026 program listed; applications usually due end of March. | https://www.umb.edu/csde/camp-shriver-community/camp-shriver/ |
 | Castle Square – Square Roots Summer Program | No 2027 dates posted. | https://www.cstoboston.org/square-roots |
-| Charles River School Summer Programs (Dover) | Their site blocks automated checking, so the weekly job cannot read it — the 2027 session dates need a person to look. | https://www.charlesriverschool.org/crs-summer/learn-more/session-dates-and-rates/ |
+| Charles River School Summer Programs (Dover) | Their site blocks automated checking, so the weekly check cannot read it. A person needs to look for the 2027 dates. | https://www.charlesriverschool.org/crs-summer/learn-more/session-dates-and-rates/ |
 | CitySprouts Summer Green Team | 2026 program still listed. | https://www.citysprouts.org/summergreenteam |
-| Community Boat Building Summer Program | 2026 sessions still listed. | https://www.communityboatbuilding.org/summer-program |
-| Community Music Center of Boston – SummerARTS & Music | 2026 sessions still listed. | https://cmcb.org/programs/summerarts-music/ |
-| Crossroads – Camp Wing (Overnight, Duxbury MA) | 2026 sessions still listed. | https://www.crossroadsma.org/camp-wing |
+| Community Boat Building Summer Program | The camp's site still lists 2026 dates. | https://www.communityboatbuilding.org/summer-program |
+| Community Music Center of Boston – SummerARTS & Music | The camp's site still lists 2026 dates. | https://cmcb.org/programs/summerarts-music/ |
+| Crossroads – Camp Wing (Overnight, Duxbury MA) | The camp's site still lists 2026 dates. | https://www.crossroadsma.org/camp-wing |
 | East Boston Social Centers – Bright Minds Program | No 2027 dates posted. | https://ebsoc.org/ |
 | French Library Summer in French | Summer in French 2026 still listed. | https://frenchlibrary.org/summer-in-french/ |
 | IDIIL Learning Center | No dates posted — call 617-426-4126. | https://www.idiil.com/ |
 | Ivy Seed | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.ivy-seed.com/summercamps |
 | Kwong Kow Chinese School Summer Program | 2026 program (June 29 – Aug 28) still listed. | https://www.kwongkowschool.org/summer |
-| LINX Summer Camps (Wellesley) | Site says registration is open for 2027, but session dates are not listed yet. | https://linxcamps.com/ |
+| LINX Summer Camps (Wellesley) | The camp's site says registration is open for 2027, but camp dates are not listed yet. | https://linxcamps.com/ |
 | Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://littlepandachildcare.com/ |
-| Mass Audubon Chickadees Nature Camp (Milton) | Blue Hills camp page has moved; 2027 sessions not yet listed. | https://www.massaudubon.org/programs/blue-hills |
+| Mass Audubon Chickadees Nature Camp (Milton) | The Blue Hills camp page has moved. 2027 dates are not listed yet. | https://www.massaudubon.org/programs/blue-hills |
 | MIT All Sports Summer Day Camp | Site says 2027 registration is coming soon. No date given yet. | https://www.mitrecsports.com/mit-day-camp22/ |
 | New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | Their old scoutspirit.org address no longer resolves. The new site is in maintenance mode as of Nov 28, 2026 — worth trying again, or contacting Pack 617. | https://newenglandbasecamp.org/ |
 | Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
@@ -258,7 +279,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Piers Park Sailing Center | 2027 youth program dates not yet listed. | https://piersparksailing.org/ |
 | PKL Boston | 2027 camp dates not yet posted. | https://www.picklebos.com |
 | Red Oak Summer Program | 2026 program still listed. | https://www.bcnc.net/ |
-| Rock Spot Climbing Camp | 2027 sessions are not in the booking calendar yet. | https://climber.hellocapitan.com/rockspot/schedule/events/95/?event_types=2469 |
+| Rock Spot Climbing Camp | 2027 dates are not in the booking calendar yet. | https://climber.hellocapitan.com/rockspot/schedule/events/95/?event_types=2469 |
 | Steve & Kate's Camp | 2026 season still listed. | https://steveandkatescamp.com/ |
 | Sunset Point Camp (Catholic Charities Boston) | 2026 season still listed. | https://www.ccab.org/family-youth-services-after-school-summer-programs-sunset-point-camp/ |
 | Tenacity – Summer Tennis & Reading Program | Their server refuses automated requests, so the weekly job cannot read it. The link works fine in a browser. | https://tenacity.org/summer-tennis-reading-program-boston/ |
@@ -268,7 +289,6 @@ Every program checked against its own website on **November 17, 2026**.
 ## Worth a phone call or email
 
 - **ACCESS Chinatown – Summer Enrichment Program** — Website schedule is several years out of date — email ep@chinatownaccess.org. (https://www.chinatownaccess.org/k-5th-grade-enrichment-programs)
-- **Agassiz Village (Overnight, Poland ME)** — Session dates page is unavailable; 2027 sessions not yet posted. (https://www.agassizvillage.org/)
 - **Boston Children's Chorus Summer Camp** — Summer camp dates are not listed on the site. (https://www.bostonchildrenschorus.org/)
 - **Bowdoin Street Health Center – Healthy Champions & Wellness** — No summer schedule posted — call 617-754-0180. (https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center)
 - **IDIIL Learning Center** — No dates posted — call 617-426-4126. (https://www.idiil.com/)

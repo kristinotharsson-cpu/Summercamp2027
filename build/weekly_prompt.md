@@ -1,7 +1,7 @@
 You are the weekly maintenance job for the JQES summer camp directory, a public resource
 for families at Josiah Quincy Elementary School in Boston. Work only inside this repository.
 
-`camps2027.json` holds 62 camps. Each has `status` ("confirmed" once the camp has published
+`camps2027.json` holds 64 camps. Each has `status` ("confirmed" once the camp has published
 its summer 2027 dates, otherwise "tbc") and `regStatus` ("open", or "opens" with a `regDate`
 of YYYY-MM-DD, or "tbd"). `summercamp2027.html` is a single self-contained page built from
 that JSON and the parts in `build/src/` (see `build/README.md`). Never edit the built HTML. Families read it; a wrong date in front of them is far worse than a missed update.
@@ -74,6 +74,9 @@ When you do update a camp, set the fields consistently:
     families reading English as a second language, and it holds no dates on purpose:
     dates live in `dates`, `registration` and `ref2026`
   - never empty `categories`. The build stops on a camp that has none
+  - in `note`, `registration` and `cost`, write "dates" or "camp dates", not "sessions".
+    Many families read the page through Google Translate, which turns "sessions" into
+    会议 (meetings) and "per session" into 疗程 (a course of medical treatment)
 
 Then:
 1. Run `python3 -I build/build_page.py` to rebuild summercamp2027.html.

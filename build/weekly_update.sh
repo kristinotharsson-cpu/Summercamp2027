@@ -11,6 +11,11 @@
 # sweep and the rebuild still run and the findings are left for a person.
 # To stop it publishing automatically, set PUBLISH=0 below.
 set -u
+# launchd starts this with a bare PATH (/usr/bin:/bin:/usr/sbin:/sbin). The netlify
+# command is a Node script that looks node up on the PATH, so without this line the
+# publish step dies with "env: node: No such file or directory". That is what
+# happened on Nov 30, 2026: the page was rebuilt and pushed but never published.
+export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 PUBLISH=1
 DIR="/Users/cseries/projects/summer-camps-2027"
 LOG="$DIR/build/weekly-run.log"

@@ -229,3 +229,31 @@ page. The old build is in `build/retired/`.
 ### Not checked
 Excel, CSV and calendar downloads inside WhatsApp's own browser on a real phone, and
 screen readers.
+
+## 2026-12-01 — two camps added, and the Monday publish fixed
+
+### Added
+- **UNLMTD Soccer Summer Camp (South Boston)**, 4 Alger St. Their booking page lists
+  "50% OFF Summer Camp 2027 · Dates Jun 14 - Sep 3 · Mon-Fri 9:00AM - 3:00PM · Price
+  Through Dec 31 $275", with twelve weeks from "WEEK 1 Jun 14 - Jun 18" to "WEEK 12
+  Aug 30 - Sep 3". June 14 is a Monday in 2027. Camp information says "Ages: 4 - 14".
+  Registration is open.
+  The page shows "$275" without saying per week; Kristin confirmed it is $275 a week.
+  The price line needs a new look after Dec 31, when the 50% off offer ends.
+  The booking page is a frame from bondsports.co, so the weekly sweep cannot read it.
+- **Puppet Showplace Theater – Summer Puppet Adventure (Brookline)**. Their site lists
+  "Sessions Summer 2027 · Session 1 Aug 16 (Mon) - Aug 20 (Fri) 2027 · Session 2
+  Aug 23 (Mon) - Aug 27 (Fri) 2027 · 9:00 am - 3:30 pm · Aftercare available 3:30 pm -
+  5:30 pm, Monday - Thursday · Registration Deadline: July 1 · $670 Regular / $620
+  Members". Their email gave Session 2 as 2026; that is a typo, since Aug 23 is a Monday
+  in 2027 and the site says 2027. The place is "Brookline, details to be announced", so
+  the card gives no street address or map.
+
+### Fixed
+- **The Monday job could not publish.** On Nov 30 it rebuilt the page with the Wang YMCA
+  2027 dates and pushed to GitHub, then failed with "env: node: No such file or
+  directory", because launchd starts it with a bare PATH and the netlify command needs
+  node. `weekly_update.sh` now sets the PATH. Those Wang YMCA dates went live today.
+- **"Session" in notes and prices.** In the Chinese view it came out as 会议 (meeting) or
+  疗程 (medical treatment). Reworded on 13 camps to "dates" or "week", and the weekly
+  prompt now says to avoid the word.

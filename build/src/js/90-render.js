@@ -7,7 +7,8 @@ const openIds = new Set();      // cards the reader has opened; kept across re-d
    wins over "Camp Wing". */
 const KEEP_ENGLISH = ['United South End Settlements','Spirit of Adventure Council','Boston Chinatown Neighborhood Center',
   'Community Music Center of Boston','Boston Centers for Youth & Families','Buckingham Browne & Nichols',
-  'Wheelock Family Theatre','Theatre Design & Tech','New England Base Camp','Boston Outdoor Preschool Network',
+  'Wheelock Family Theatre','Theatre Design & Tech','Puppet Showplace Theater','Summer Puppet Adventure',
+  'Junior Puppet Counselors','Junior Puppet Counselor','UNLMTD Soccer','UNLMTD','New England Base Camp','Boston Outdoor Preschool Network',
   'Boston Music Project','East Boston Social Centers','Bowdoin Street Health Center','Catholic Charities Boston',
   'American Camp Association','Boston Parents Paper','Golden Mountain Camp Jr','Golden Mountain Camp',
   'Camp Wing Day Camp','Camp Cedar Hill','Camp Harborview','Camp Shriver','Camp Hale','Camp Wing','Camp Joy',
@@ -45,7 +46,7 @@ function rich(s){
   return parts.join('');
 }
 function mapLink(c){
-  if (!c.location || /multiple|several|various|locations/i.test(c.location + ' ' + (c.area || ''))) return '';
+  if (!c.location || /multiple|several|various|locations|announced/i.test(c.location + ' ' + (c.area || ''))) return '';
   const q = /\d/.test(c.location) ? c.location.split(' · ')[0]
           : c.name.replace(/\s*\(.*?\)\s*/g, ' ').trim() + ', ' + c.location.split(' · ')[0];
   return ' <a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q)
