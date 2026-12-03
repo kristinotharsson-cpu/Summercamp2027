@@ -63,6 +63,30 @@ Apply an update to `camps2027.json` ONLY when the page says it plainly. Be stric
   - A year appearing only in a page footer, a copyright line or site navigation is NOT a signal.
 If you are unsure, leave the record alone and note it as needing a human.
 
+Some camps post their dates as a picture, which the sweep cannot read. MIT All Sports
+did in 2026: its page text gave only the registration date while a graphic held the
+weeks and prices. So when a page announces 2027 registration but shows no dates in its
+text, do not conclude there are none. List the camp under "needs a person" and say the
+dates may be in an image.
+
+Some camps keep their dates one click away from the page we link to. Boston Ballet School
+is one: the summer camps page names three programs and gives no dates. The dates are on
+bostonballet.org/education-program/summer-sessions/, /preparatory-workshop/ and
+/foundations-workshop/. The prices are only on the sign-up portal, which answers plain
+requests at app.iclasspro.com/api/open/v1/bostonballetschool/camps?locationId=1&typeId=7
+(locations 1 Boston, 2 Newton, 3 Brookline; the typeId may change next year). Read those
+before saying nothing changed for Boston Ballet. Its card lists three two-week dates on
+purpose; the short classes for young children are described in words, because a long
+date range there would break the week filter and the text-message list.
+
+Offers end. When a card's `cost` gives an offer with an end date and that date has passed,
+take the expired item out and say so in your summary. If that leaves the line with no
+price, start it with "Check website for current 2027 rates". Two cards have one now:
+  - UNLMTD Soccer: "$275/week through Dec 31, 2026 (50% off offer)"
+  - Boston Ballet School: "Foundations Workshop: 5% off with promo code BBSSUMMER27
+    through Feb 28, 2027". It came from the school's email to its families, so do not
+    expect to find it on the website, and do not remove it early for that reason.
+
 When you do update a camp, set the fields consistently:
   - dates + status:"confirmed" when 2027 session dates are published
   - regStatus:"open" when registration is open now
@@ -74,6 +98,7 @@ When you do update a camp, set the fields consistently:
     families reading English as a second language, and it holds no dates on purpose:
     dates live in `dates`, `registration` and `ref2026`
   - never empty `categories`. The build stops on a camp that has none
+  - do not move records around in the file. The build puts the list in order
   - in `note`, `registration` and `cost`, write "dates" or "camp dates", not "sessions".
     Many families read the page through Google Translate, which turns "sessions" into
     会议 (meetings) and "per session" into 疗程 (a course of medical treatment)

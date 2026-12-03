@@ -22,6 +22,11 @@ Two rules the build enforces, because breaking them hides a camp from families:
   `build_page.py`. A camp with none never shows under any camp-type button.
 - **`ageRange` must be two numbers.** The "Child's age" filter reads it.
 
+**The list orders itself.** The build sorts the camps, so the order in the JSON does not
+matter: camps with 2027 dates come first (JQES Family Favorites, then registration open,
+then by the date registration opens), and camps without dates follow, A to Z. A camp
+moves up by itself the week it posts its dates.
+
 Keep `description` free of dates and "registration is open" lines. Those belong in
 `dates` and `registration`, which the weekly job keeps current. A blurb with last
 year's dates in it goes stale and contradicts the card.
@@ -70,6 +75,13 @@ Found the hard way on this page:
 To test new wording, open the live page through the 中文 button and read it. Camp
 names stay in English on purpose (`translate="no"`), and `KEEP_ENGLISH` in
 `src/js/90-render.js` does the same for names inside sentences.
+
+Kept names have their own trap. One at the very end of a sentence, with another starting
+the next sentence, can scramble both in Chinese ("...with the Isabella Stewart Gardner
+Museum. The Foundations Workshop..." came out with the museum in the wrong sentence). Keep
+only camp and program names in English, let other proper names translate, and read any
+sentence that holds two kept names. Leave a promo code as plain text too. Google does not
+translate a code like BBSSUMMER27 anyway, and marking it moved it to the wrong place.
 
 ## Re-checking camp websites
 - `weekly_check.py` sweeps every camp's site and writes `weekly-findings.json`

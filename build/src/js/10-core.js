@@ -51,7 +51,10 @@ function clipFor(s, n){
   s = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
   if (s.length <= n) return s;
   const cut = s.slice(0, n);
-  const stop = Math.max(cut.lastIndexOf(' · '), cut.lastIndexOf(', '), cut.lastIndexOf(' '));
+  // end on a whole item when there is one past the halfway mark, so a list of
+  // weeks never stops on a dangling "· Aug…"
+  const dot = cut.lastIndexOf(' · ');
+  const stop = dot > n * 0.5 ? dot : Math.max(cut.lastIndexOf(', '), cut.lastIndexOf(' '));
   return (stop > n * 0.5 ? cut.slice(0, stop) : cut).replace(/[\s·,(–-]+$/, '') + '…';
 }
 /* the short forms a closed card shows */

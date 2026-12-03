@@ -71,6 +71,27 @@ for c in camps:
             stop(f'"{who}" has the category "{cat}", which the page does not know. '
                  'Use one of: ' + ', '.join(sorted(CATEGORIES)))
 
+# ── list order ────────────────────────────────────────────────────────────
+# The page shows camps in this order, whatever order the JSON is in, so a camp
+# moves up by itself the week it posts its dates:
+#   1. dates posted, JQES Family Favorite            (A to Z)
+#   2. dates posted, registration open               (A to Z)
+#   3. dates posted, registration opens on a date    (soonest first)
+#   4. dates posted, registration date not announced (A to Z)
+#   5. no dates yet: favorites, then registration open, then everyone else (A to Z)
+def list_order(c):
+    name = c['name'].lower()
+    fav, reg = bool(c.get('favorite')), c['regStatus']
+    if c['status'] == 'confirmed':
+        if fav:            return (0, '', name)
+        if reg == 'open':  return (1, '', name)
+        if reg == 'opens': return (2, c['regDate'], name)
+        return (3, '', name)
+    if fav:           return (4, '', name)
+    if reg == 'open': return (5, '', name)
+    return (6, '', name)
+camps.sort(key=list_order)
+
 conf = sum(1 for c in camps if c['status'] == 'confirmed')
 free = sum(1 for c in camps if c.get('free') or 'free' in c['cost'].lower() or 'no cost' in c['cost'].lower())
 ext  = sum(1 for c in camps if c.get('extendedDay') == 'Yes')

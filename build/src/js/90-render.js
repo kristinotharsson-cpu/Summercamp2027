@@ -9,6 +9,7 @@ const KEEP_ENGLISH = ['United South End Settlements','Spirit of Adventure Counci
   'Community Music Center of Boston','Boston Centers for Youth & Families','Buckingham Browne & Nichols',
   'Wheelock Family Theatre','Theatre Design & Tech','Puppet Showplace Theater','Summer Puppet Adventure',
   'Junior Puppet Counselors','Junior Puppet Counselor','UNLMTD Soccer','UNLMTD','New England Base Camp','Boston Outdoor Preschool Network',
+  'Boston Ballet School','Boston Ballet','Preparatory Workshop','Foundations Workshop','Summer Sessions',
   'Boston Music Project','East Boston Social Centers','Bowdoin Street Health Center','Catholic Charities Boston',
   'American Camp Association','Boston Parents Paper','Golden Mountain Camp Jr','Golden Mountain Camp',
   'Camp Wing Day Camp','Camp Cedar Hill','Camp Harborview','Camp Shriver','Camp Hale','Camp Wing','Camp Joy',

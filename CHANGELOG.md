@@ -257,3 +257,63 @@ screen readers.
 - **"Session" in notes and prices.** In the Chinese view it came out as 会议 (meeting) or
   疗程 (medical treatment). Reworded on 13 camps to "dates" or "week", and the weekly
   prompt now says to avoid the word.
+
+## 2026-12-02 — MIT All Sports posts its 2027 dates
+
+- **MIT All Sports Summer Day Camp** is confirmed. Kristin spotted it. The page text says
+  "2027 Summer Camp registration OPENING MONDAY DECEMBER 14TH!" The weeks and prices are in
+  a graphic on the same page, uploaded Nov 20, 2026: "WEEK 1 June 21-25 $567 · WEEK 2
+  June 28 - July 2 $567 · WEEK 3 July 6-9 $454 · WEEK 4 July 12-16 $567 · WEEK 5 July 19-23
+  $567 · WEEK 6 July 26-30 $567 · WEEK 7 Aug 2-6 $567 · NO CAMP ON JULY 5TH OF WEEK 3". A
+  second graphic gives early drop off $147/week, late pick up $226/week and extended day
+  $268/week, less in week 3. June 21 and July 5 are both Mondays in 2027 and Sundays in
+  2026, so these are 2027 weeks. The weekly sweep missed them because it cannot read images;
+  the weekly prompt now warns about that.
+- **The list orders itself now.** The build sorts the camps by the rule the list already
+  followed, so a camp moves up the week it posts dates. MIT All Sports sits with the other
+  dated camps, and so do the two Wang YMCA listings, which Monday's job had confirmed but
+  left at the bottom.
+
+## 2026-12-02 — Boston Ballet School posts its 2027 dates
+
+- **Boston Ballet School Summer Camps** is confirmed, and registration is open. Kristin
+  sent the link. The summer camps page now says "Ages 9 months–9 years" and "Age as of
+  August 31, 2027". The dates are one click in, on the three program pages:
+  - Preparatory Workshop, ages 5–6: "Brookline Studio · Session 1: June 28–July 8 ·
+    Session 2: July 12–22 · Boston and Newton Studios · August 2–12 · Monday–Thursday
+    9 am–3 pm".
+  - Foundations Workshop, ages 7–9: "Brookline and Newton Studios · Full-day program from
+    9am–3pm Monday–Thursday · Program runs August 2–12".
+  - Summer Sessions, ages 9 months–6: "Available in June through August". The sign-up
+    portal lists 45-minute classes on Saturdays June 26–July 17, Tuesdays or Thursdays
+    from June 29 in Boston, and Monday–Thursday August 2–12.
+  Prices are only on the sign-up portal (portal.iclasspro.com/bostonballetschool, type
+  "2027 Summer Non-Residential Program"): every workshop is "Class Price: $1,276.00" and
+  the Saturday classes are "Class Price: $182". The portal shows every class as open, with
+  registration starting Nov 17 or 18, 2026.
+- **The year was checked by weekday.** The portal lists each class day, and they run Monday
+  to Thursday: Aug 2, 2027 is a Monday. A school email to current families the same day
+  gave the Foundations Workshop as "August 3–13". Those are last summer's dates (Aug 3,
+  2026 was a Monday), so the card follows the website and the portal.
+- **Promo code added, at Kristin's request.** The same email says "Register by February 28,
+  2027 with promo code BBSSUMMER27 and save 5% on tuition for our Foundation Workshop", and
+  in the fine print "Offer is not applicable to Summer Dance Program or Junior Summer
+  Intensive. Offer valid through February 28." The card gives it for the Foundations
+  Workshop only, because that is the one the email names. The code is not on the public
+  site. The weekly prompt now tells the Monday job to take out an offer once its end date
+  has passed.
+- **Still left off the card:** the email says current families can register "before the
+  public", but gives no public date, and the public pages already link to the open sign-up
+  page. The card says open. Nobody has tested a new family's sign-up.
+- **The card lists the three two-week dates only.** The short classes are described in
+  words. A range like June 26–July 17 would make the week filter show Boston Ballet for a
+  45-minute Saturday class, and would replace the real dates in the text-message list.
+- **Long date lines end on a whole item now.** A card's date line is cut to fit, and the
+  cut used to land mid-item ("· Aug…", "Session 4:…"). It now ends at the last complete
+  item. This tidied 18 lines across the list.
+- **Translation trap found:** keeping "Isabella Stewart Gardner Museum" in English at the
+  end of one sentence, with another kept name starting the next, scrambled both sentences
+  in the Chinese view. The museum name is translated now. Camp and program names stay in
+  English: Boston Ballet School, Summer Sessions, Preparatory Workshop, Foundations Workshop.
+  The promo code is left as plain text for the same reason: marked to stay in English, it
+  moved to the wrong place and the sentence read as "register by Feb 28 to get financial aid".
