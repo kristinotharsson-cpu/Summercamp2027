@@ -51,7 +51,7 @@ def og():
     dr.text((68, 280), 'Camps ', font=big, fill=WHITE)
     x = 68 + dr.textlength('Camps ', font=big)
     dr.text((x, 280), YEAR, font=big, fill=YELLOW)
-    dr.text((72, 452), 'A camp list for JQES families', font=avenir(40, bold=False), fill=WHITE)
+    dr.text((72, 452), 'A resource for JQES families', font=avenir(40, bold=False), fill=WHITE)
     dr.text((72, 512), 'Filter by age, price, area and week', font=avenir(30, bold=False), fill=(255, 226, 226))
     d = white_dragon(350)
     im.paste(d, (W - d.width - 60, 376), d)

@@ -361,3 +361,17 @@ screen readers.
   for a future date alone, and refused a label that is not its own kind. The run will
   publish once, like a Monday run. `build/README.md` says how to set up another.
 - The new wording was read in the Chinese view on a draft deploy before it was published.
+
+## 2026-12-04 — "A resource for JQES families"
+
+- Kristin, about the WhatsApp graphic for the camp list: "a list of summer camps for jqes
+  families makes it sound like these are just for jqes families. its more of a resource
+  for jqes families." She asked for the site to say it the same way.
+- Changed in four places: the header line under the title (now "A resource for JQES
+  families. We check every camp's website each week."; it shows on computers and tablets,
+  not phones), the page description, the link preview text WhatsApp shows under the link
+  ("A resource for JQES families. 64 summer camps, updated every week."), and the preview
+  image, which said "A camp list for JQES families". Its alt text says "a resource" too.
+- The header line was read in the Chinese view on a draft deploy first:
+  这是为JQES家庭提供的资源。我们每周都会查看每个夏令营的网站。
+- `make_share_images.py` remade the preview image; the icons came out byte-identical.
