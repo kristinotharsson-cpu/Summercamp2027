@@ -304,7 +304,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Steve & Kate's Camp | 2026 season still listed. | https://steveandkatescamp.com/ |
 | Sunset Point Camp (Catholic Charities Boston) | 2026 season still listed. | https://www.ccab.org/family-youth-services-after-school-summer-programs-sunset-point-camp/ |
 | Tenacity – Summer Tennis & Reading Program | Their server refuses automated requests, so the weekly job cannot read it. The link works fine in a browser. | https://tenacity.org/summer-tennis-reading-program-boston/ |
-| Wheelock Family Theatre Camp | Summer class page has moved and 2027 listings are not up yet. | https://www.wheelockfamilytheatre.org/education/ |
+| Wheelock Family Theatre Camp | The camp told a parent by email that it will announce its 2027 schedule on December 14, 2026. It also said there will be several two-week camps for grades 1–3. | https://www.wheelockfamilytheatre.org/education/summerclasses/ |
 | You Got It Girl (YGIG) | Sign-up form still shows the 2026 season. Email Sjeter@bostonpublicschools.org for 2027. | https://docs.google.com/forms/d/e/1FAIpQLSfU6ppSiWlQ8qLTtq3Xt2uFI72rQN-wx1YFRvdeUBQPQTQwCg/viewform |
 
 ## Worth a phone call or email

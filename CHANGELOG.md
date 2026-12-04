@@ -317,3 +317,47 @@ screen readers.
   English: Boston Ballet School, Summer Sessions, Preparatory Workshop, Foundations Workshop.
   The promo code is left as plain text for the same reason: marked to stay in English, it
   moved to the wrong place and the sentence read as "register by Feb 28 to get financial aid".
+
+## 2026-12-04 — Wheelock Family Theatre says when its 2027 schedule comes out
+
+- **Wheelock Family Theatre Camp** is still unconfirmed, and its card now says when to look
+  again. Kristin sent a reply the WFT Education Team emailed to a parent this week: "Our
+  schedule will be announced on December 14th! All pricing remains the same as last year,
+  which is $525/week. We group students by the grade they will be entering in Fall 2027 …
+  We will have multiple 2-week long offerings for grades 1-3." The parent is not named
+  anywhere in this project.
+- **The year comes from the camp's website.** The email gives no year. The Summer Classes
+  page (changed Dec 3, 2026) says: "For more information on Summer 2027 classes, please
+  make sure you are signed up for our emails and/or check back mid-December 2026 for an
+  update!" Dec 14, 2026 is a Monday. The program list
+  (wheelockfamilytheatre.org/education-classes/) has Winter 2027 and Spring 2027 only, so
+  there is nothing to sign up for yet.
+- **What the card says now.** The note gives the Dec 14 date and says it came by email,
+  because the website only says mid-December. The price line says the camp is keeping last
+  summer's prices. The ages line says classes are grouped by the grade a child enters in
+  fall 2027. `status` stays "tbc" and `regStatus` stays "tbd": the camp gave a date for its
+  schedule, not for registration, and no camp dates exist yet. Nothing changes on the
+  closed card except the new tag below; the news is under "More details".
+- **The link goes to the Summer Classes page now** (/education/summerclasses/), where the
+  camp says the update will appear. It was the general education page.
+- **Tuition assistance.** The camp's tuition assistance page says "We encourage families to
+  apply for tuition assistance before registering" and "For Summer Programs, tuition
+  assistance applications open before registration begins". The sign-up line now says to
+  apply first and links to that page.
+- **Fixed: Wheelock was missing from the financial aid filter.** The card said "Tuition
+  assistance available", but the rule that reads a camp's own words (`AID_RX` in
+  `10-core.js`) did not know that phrase. The card had no Financial aid tag, and the "Free
+  or financial aid" filter left it out. It was the only card affected. 28 cards carry the
+  tag now, up from 27.
+- **For the Monday job.** It runs at 7:12am, likely before the camp posts on Dec 14. The
+  weekly prompt now says which two pages to read, and what to do with the note if the date
+  passes with nothing posted.
+- **One extra run is scheduled for that evening.** Kristin asked for it. A new script,
+  `build/run_once.sh`, runs the Monday job once at 7:30pm on Dec 14, 2026, then removes its
+  own launchd job (`com.jqes.summercamp.once-dec14`). If the Mac is asleep it runs on wake,
+  and a second time at 8:00am on Dec 15 covers a Mac that was switched off. It was tested
+  with stand-in jobs before the real one was loaded: it fired at the set minute and cleaned
+  up after itself, removed a schedule whose date was long past without running, left one
+  for a future date alone, and refused a label that is not its own kind. The run will
+  publish once, like a Monday run. `build/README.md` says how to set up another.
+- The new wording was read in the Chinese view on a draft deploy before it was published.

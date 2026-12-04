@@ -38,7 +38,7 @@ function isFree(c){
 /* a camp that says it has a way to lower the price: sliding scale, aid,
    scholarships, vouchers. Read from the camp's own words so it stays right
    as the weekly check edits them. */
-const AID_RX = /sliding|financial (aid|assistance|help|need)|scholarship|campership|voucher|subsid|need[- ]based|waiver|turned away|tiered pricing|sponsorship|public assistance|low-income focus/i;
+const AID_RX = /sliding|financial (aid|assistance|help|need)|tuition assistance|scholarship|campership|voucher|subsid|need[- ]based|waiver|turned away|tiered pricing|sponsorship|public assistance|low-income focus/i;
 function hasAid(c){ return AID_RX.test([c.cost, c.registration, c.description].join(' · ')); }
 
 function ageOK(c, v){

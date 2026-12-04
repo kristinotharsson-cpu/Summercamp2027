@@ -87,6 +87,26 @@ price, start it with "Check website for current 2027 rates". Two cards have one 
     through Feb 28, 2027". It came from the school's email to its families, so do not
     expect to find it on the website, and do not remove it early for that reason.
 
+Wheelock Family Theatre gave a date. In the first week of December 2026 its Education Team
+told a parent by email that the summer 2027 schedule will be announced on December 14,
+2026, and its Summer Classes page says to "check back mid-December 2026". The card's
+`note` repeats that date. This job runs at 7:12am, likely before the camp posts on the
+14th, so from the Dec 14 run on, read wheelockfamilytheatre.org/education/summerclasses/
+and wheelockfamilytheatre.org/education-classes/ with care. The second page lists every
+class with its grades, tuition, dates and hours, and has a Session filter: look for
+"Summer 2027". Kristin asked for one extra run of this job for exactly this, at 7:30pm on
+Dec 14, 2026 (`build/run_once.sh`). If you are that run, Wheelock is the reason you exist:
+read both pages before anything else, and say in your final message what you found there.
+  - When the summer 2027 classes are listed, fill in `dates` (real camp weeks only), set
+    `status`, `regStatus` and `registration`, and replace the note. Once the posted tuition
+    is on the card, take "The camp says prices for 2027 stay the same as last summer" out
+    of `cost`.
+  - If the Dec 21 run still finds no summer 2027 classes, the note has gone stale. Change
+    it to: "The camp said it would announce its 2027 schedule on December 14, 2026. It was
+    not on the website when we checked." List the camp under "needs a person".
+  - Keep the words "Tuition assistance" in its `cost` line. The Financial aid tag and the
+    "Free or financial aid" filter read them.
+
 When you do update a camp, set the fields consistently:
   - dates + status:"confirmed" when 2027 session dates are published
   - regStatus:"open" when registration is open now

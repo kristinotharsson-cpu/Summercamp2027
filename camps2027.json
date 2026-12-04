@@ -1957,15 +1957,15 @@
  },
  {
   "name": "Wheelock Family Theatre Camp",
-  "cost": "$525/week · $1,050/2 weeks · $1,575/3 weeks · Beforecare $10/day or $50/wk · Aftercare $15/day or $75/wk · Tuition assistance available",
-  "ages": "Pre-K – 12th grade",
+  "cost": "$525/week · $1,050/2 weeks · $1,575/3 weeks · The camp says prices for 2027 stay the same as last summer · Beforecare $10/day or $50/wk · Aftercare $15/day or $75/wk · Tuition assistance available",
+  "ages": "Pre-K – 12th grade · Classes are grouped by the grade your child enters in fall 2027",
   "ageRange": [
    4,
    17
   ],
   "description": "Theater classes and camps at Boston University's Fenway Campus, 200 The Riverway. Young children can take circus arts, improv and story drama. Older students can join full musical productions, acting intensives, and Theatre Design & Tech for teens. Recent shows include Honk! Jr. (grades 4–8), Madagascar Jr. (grades 4–8), A Year with Frog and Toad KIDS (grades 1–3), Lion King KIDS and All Shook Up (high school). Beforecare starts at 8am and aftercare runs until 5pm.",
   "dates": "2027 dates not yet posted",
-  "registration": "Not yet open for 2027 — 2027 classes are not listed yet · wheelockfamilytheatre.org/education",
+  "registration": "Not open yet for 2027 · The camp's website does not list summer 2027 classes yet · Need tuition assistance? Apply for it before you sign up: wheelockfamilytheatre.org/tuition-assistance",
   "hours": "9:00am – 3:30pm (teen intensives 10:30am – 5:00pm) · Beforecare from 8am · Aftercare until 5pm",
   "extendedDay": "Yes",
   "categories": [
@@ -1973,11 +1973,11 @@
    "Arts & Creative"
   ],
   "free": false,
-  "url": "https://www.wheelockfamilytheatre.org/education/",
+  "url": "https://www.wheelockfamilytheatre.org/education/summerclasses/",
   "status": "tbc",
   "ref2026": "June 22 – August 14, 2026 · Weekly, 2-week, and 3-week programs available",
-  "note": "Summer class page has moved and 2027 listings are not up yet.",
-  "checked": "Nov 30, 2026",
+  "note": "The camp told a parent by email that it will announce its 2027 schedule on December 14, 2026. It also said there will be several two-week camps for grades 1–3.",
+  "checked": "Dec 4, 2026",
   "id": "wheelock-family-theatre-camp",
   "regStatus": "tbd",
   "regDate": null,
