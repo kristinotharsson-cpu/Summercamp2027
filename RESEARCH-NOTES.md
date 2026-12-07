@@ -2,8 +2,8 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **64 programs** total — 21 have published 2027 dates, 43 have not yet
-- **13 open for registration now**, 9 with a dated opening
+- **66 programs** total — 22 have published 2027 dates, 44 have not yet
+- **14 open for registration now**, 9 with a dated opening
 - **8 marked as JQES Family Favorites**
 
 
@@ -28,7 +28,7 @@ Every program checked against its own website on **November 17, 2026**.
 - **2027-01-23** — YMCA Summer Camps @ Wang YMCA  
   General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
 
-**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Puppet Showplace Theater – Summer Puppet Adventure (Brookline), Red Sox Summer Camp, UNLMTD Soccer Summer Camp (South Boston), Warrior Ice Arena (Boston Bruins Practice Facility), Boston Ballet School Summer Camps, LINX Summer Camps (Wellesley)
+**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Puppet Showplace Theater – Summer Puppet Adventure (Brookline), Red Sox Summer Camp, UNLMTD Soccer Summer Camp (South Boston), Warrior Ice Arena (Boston Bruins Practice Facility), Boston Ballet School Summer Camps, LINX Summer Camps (Wellesley), Boylston Chess Foundation Summer Clinics
 
 
 ## JQES Family Favorites
@@ -258,6 +258,17 @@ Every program checked against its own website on **November 17, 2026**.
 - **Location:** Wang YMCA of Chinatown
 - https://ymcaboston.org/youth-and-family/camps/day-camps/wang-camp-guide/
 
+### Boylston Chess Foundation Summer Clinics
+- **Dates:** Jul 12–16 · Aug 9–13, 2027 · Each one runs Mon–Fri
+- **Hours:** 9:00am – 4:00pm, Mon–Fri · Half day 9:00am–12:30pm or 12:30–4:00pm · Lunch 12–1pm (bring a lunch)
+- **Cost:** $625/week full day · $350/week half day · $125 for one day
+- **Ages:** 7 to high school
+- **Registration:** Open now · Each week has its own sign-up form on the camp website · Questions: registration@boylstonchess.org
+- **Location:** 35 Kingston St, Unit 1, Boston (Downtown Crossing)
+- **Getting there:** No camp transport. Downtown Crossing station (Orange and Red Lines) is about a 4-minute walk. If the metal gate is locked, ring the doorbell marked #1.
+- **Contact:** info@boylstonchess.org
+- https://boylstonchess.org/clinics
+
 
 ## Still to come — chase list
 
@@ -284,12 +295,12 @@ Every program checked against its own website on **November 17, 2026**.
 | CitySprouts Summer Green Team | 2026 program still listed. | https://www.citysprouts.org/summergreenteam |
 | Community Boat Building Summer Program | The camp's site still lists 2026 dates. | https://www.communityboatbuilding.org/summer-program |
 | Community Music Center of Boston – SummerARTS & Music | The camp's site still lists 2026 dates. | https://cmcb.org/programs/summerarts-music/ |
-| Crossroads – Camp Wing (Overnight, Duxbury MA) | The camp's site still lists 2026 dates. | https://www.crossroadsma.org/camp-wing |
+| Crossroads – Camp Wing (Overnight, Duxbury MA) | The camp's site says registration for summer 2027 will open in the new year. It still shows the 2026 camp dates. | https://www.crossroadsma.org/camp-wing |
 | East Boston Social Centers – Bright Minds Program | No 2027 dates posted. | https://ebsoc.org/ |
 | French Library Summer in French | Summer in French 2026 still listed. | https://frenchlibrary.org/summer-in-french/ |
 | IDIIL Learning Center | No dates posted — call 617-426-4126. | https://www.idiil.com/ |
 | Ivy Seed | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.ivy-seed.com/summercamps |
-| Kwong Kow Chinese School Summer Program | 2026 program (June 29 – Aug 28) still listed. | https://www.kwongkowschool.org/summer |
+| Kwong Kow Chinese School Summer Program | The school's site says its 2027 summer program is coming soon. | https://www.kwongkowschool.org/summer |
 | LINX Summer Camps (Wellesley) | The camp's site says registration is open for 2027, but camp dates are not listed yet. | https://linxcamps.com/ |
 | Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://littlepandachildcare.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | The Blue Hills camp page has moved. 2027 dates are not listed yet. | https://www.massaudubon.org/programs/blue-hills |
@@ -297,6 +308,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
 | Nory | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.nory.co/boston/ |
 | PBHA / Chinatown Adventure | 2026 program still listed. | https://pbha.org/sup |
+| Pedalheads Bike Camp |  | https://pedalheads.com/en/massachusetts |
 | Piers Park Sailing Center | 2027 youth program dates not yet listed. | https://piersparksailing.org/ |
 | PKL Boston | 2027 camp dates not yet posted. | https://www.picklebos.com |
 | Red Oak Summer Program | 2026 program still listed. | https://www.bcnc.net/ |

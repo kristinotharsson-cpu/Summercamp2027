@@ -79,6 +79,15 @@ before saying nothing changed for Boston Ballet. Its card lists three two-week d
 purpose; the short classes for young children are described in words, because a long
 date range there would break the week filter and the text-message list.
 
+Pedalheads Bike Camp is another. The page we link to (pedalheads.com/en/massachusetts)
+never carries dates. They are on pedalheads.com/en/registration-dates, in the
+Massachusetts block ("Summer registration · Opens: … · Camps run …"), and that page shows
+no year in its text: the year is only in the page's data, as ISO dates like 2026-06-22.
+In 2026 Massachusetts registration opened March 10 and camps ran June 22 to August 28.
+When those ISO dates turn to 2027, update the card's dates and registration. The program
+finder (pedalheads.com/en/camp, region Massachusetts) lists the towns and, once posted,
+each location's weeks and prices.
+
 Offers end. When a card's `cost` gives an offer with an end date and that date has passed,
 take the expired item out and say so in your summary. If that leaves the line with no
 price, start it with "Check website for current 2027 rates". Two cards have one now:

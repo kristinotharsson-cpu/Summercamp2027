@@ -205,7 +205,6 @@ function renderResults(q){
        + esc(x.label) + '<span class="x" aria-hidden="true">✕</span></button>';
   });
   if (f.length > 1) h += '<button type="button" class="clear-all" onclick="clearAllFilters()">Clear all</button>';
-  h += '<button type="button" class="suggest-link" onclick="openModal()">Is a camp missing? Tell us</button>';
   if (q && q.age != null)
     h += '<span class="week-note">Showing camps that take a child who is ' + (q.age >= 13 ? '13 or older' : q.age) + '.</span>';
   if (val('week-f'))

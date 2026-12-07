@@ -116,7 +116,6 @@ select.on{border-color:var(--orange-btn);background-color:#FFF4EC;}
 .chip-x:hover{background:#FFE4D1;}
 .chip-x .x{font-size:0.8rem;opacity:0.85;}
 .clear-all{background:none;border:none;color:var(--blue-btn);font-size:0.9rem;font-weight:800;text-decoration:underline;padding:6px 4px;min-height:34px;}
-.suggest-link{margin-left:auto;background:none;border:none;color:var(--blue-btn);font-size:0.9rem;font-weight:800;text-decoration:underline;padding:6px 0;min-height:34px;white-space:nowrap;}
 .week-note{flex-basis:100%;font-size:0.88rem;color:var(--muted);}
 .tip-bar{display:none;align-items:center;gap:12px;background:#FFF8EC;border:1.5px solid #F0C27A;border-left:5px solid var(--orange);border-radius:10px;padding:11px 14px;margin-bottom:18px;font-size:0.92rem;line-height:1.45;color:#6B3A00;}
 .tip-bar.show{display:flex;}
@@ -334,7 +333,6 @@ table.cmp tbody th{background:#FAFAFA;font-size:0.75rem;text-transform:uppercase
 
   .grid-wrap{padding-top:12px;padding-bottom:40px;}
   .results{font-size:0.92rem;margin-bottom:10px;}
-  .suggest-link{display:none;}
   .tip-bar{flex-wrap:wrap;padding:10px 12px;margin-bottom:14px;}
   .tip-ic{display:none;}
   .tip-bar > span{flex:1 1 200px;}

@@ -375,3 +375,97 @@ screen readers.
 - The header line was read in the Chinese view on a draft deploy first:
   这是为JQES家庭提供的资源。我们每周都会查看每个夏令营的网站。
 - `make_share_images.py` remade the preview image; the icons came out byte-identical.
+
+## 2026-12-04 — Pedalheads added; the add-a-camp button moves to the top
+
+- **Pedalheads Bike Camp** is on the list, at Kristin's request. It is unconfirmed: its
+  program finder (pedalheads.com/en/camp) shows no upcoming Massachusetts programs, and its
+  registration dates page still holds 2026 ("Summer registration · Opens: Mar 10 ·
+  Programs Bike · Camps run Jun 22 to Aug 28"; the page data dates them 2026-03-10,
+  2026-06-22 and 2026-08-28, a Tuesday, a Monday and a Friday). The finder lists six
+  Massachusetts towns: Belmont, Cambridge, Lexington, Medford, Newton and Wellesley. Its
+  bike levels say "age 4 or older by the end of the calendar year" for levels 1–3 and
+  "turning 6 by the end of the calendar year" for 4–6, and the site says bike camps are
+  for kids 2–12, so the card says 4–12. No prices are posted for 2027, so the card says to
+  check the site. Phone: 1-888-886-6464.
+- **"Is a camp missing?" is at the top now**, as a button beside School calendar in the
+  red band under the header. Before, phones only had it at the very bottom of the page,
+  below every camp; computers also had a link next to "Showing 64 of 64", which is gone.
+  The footer link stays. In the Chinese view it reads 是否有营地缺失？.
+- **Translation trap, again:** "2027 sites not posted yet" came out as 2027 个营地 (2,027
+  camps). It now says "The 2027 locations are not posted yet". "The length of the day"
+  came out as riding time; the price line now says "full day or part of the day".
+
+## 2026-12-04 — Boylston Chess Foundation summer clinics added
+
+- **Boylston Chess Foundation Summer Clinics** is on the list, confirmed, with registration
+  open. Kristin sent the link (boylstonchess.org/clinics). The page says "July Scholastic
+  Summer Clinic: July 12 - July 16, 9:00am - 4:00pm" and "August Scholastic Summer Clinic:
+  August 9 - August 13", and each event page gives the year: "Monday, July 12, 2027" and
+  "Monday, August 9, 2027". Both weeks run Monday to Friday. Prices: "Full Day: $625 per
+  week · Half Day: $350 per week · Single Day: $125". Ages: "students from age 7 up to high
+  school". Each week's "Register Online Now" form is live. It is at 35 Kingston St, Unit 1,
+  near Downtown Crossing, so it sits under Chinatown & Downtown.
+- **Translation trap:** an English-kept name inside a sentence broke the Chinese twice.
+  "...run by the Boylston Chess Foundation. Beginners..." merged the two sentences, and
+  "Downtown Crossing" kept in English cut its sentence in half however it was placed. The
+  description now says "run by a chess club that started in 1919" (the club's own header
+  says 1919), and the station name is left to translate (市中心十字路口站).
+
+## 2026-12-07 — Weekly check
+
+Swept 66 camps: 1 dead link, 4 unreadable, 1 confirmed camp with new dates on its page,
+13 with a signal. The BPS calendar is unchanged. No camp gained 2027 dates or a
+registration date this week.
+
+### Changed (notes only; no dates)
+- **Kwong Kow Chinese School**: the summer page no longer shows the 2026 program. It now
+  says only "Summer Program 2027 Coming Soon!". The note said the 2026 program was still
+  listed; it now says the 2027 program is coming soon.
+- **Crossroads – Camp Wing**: the page says "Registration for Summer 2027 will open in the
+  New Year! More information will become available soon!" It gives no date, so
+  registration stays unknown. The note now says this, and that the page still shows
+  "Summer 2026 Dates".
+
+### Dead link: needs a person
+- **Community Music Center of Boston – SummerARTS & Music**: cmcb.org/programs/summerarts-music/
+  returns 404. The site's own menu still links to that address, and its page list and
+  program list have no other summer page. The link is left as it is. Someone should ask
+  CMCB (registration@cmcb.org, 617-482-7494 ext 54) where the summer program page is now.
+
+### Checked, nothing changed
+- **Experience Camps**: the new dates on the page ("Georgia | August 1-6, 2027",
+  "Texas | August 9-14, 2027", California, Maryland, Pennsylvania, Colorado, Michigan,
+  Connecticut) are other states. "Maine (Boys) | August 23-28, 2027" and "Maine (Girls) |
+  August 23-28, 2027" match the card.
+- **Boston Ballet School**: the program pages and the sign-up portal (all three studios)
+  show the same dates and prices as the card: Preparatory Workshop "Session 1: June
+  28–July 8", "Session 2: July 12–22", "August 2–12"; Foundations Workshop "Program runs
+  August 2–12"; "Class Price: $1,276.00" for every workshop and "$182" for the Saturday
+  classes.
+- **Pedalheads**: the registration dates page still holds 2026 (Massachusetts "Opens:
+  Mar 10 … Camps run Jun 22 to Aug 28", with page data dated 2026-03-10 and 2026-06-22).
+- **Wheelock Family Theatre**: the Summer Classes page still says "check back
+  mid-December 2026", and the classes list has no Summer 2027 entry. Expected; the camp
+  said December 14.
+- **Offers**: UNLMTD Soccer's ends Dec 31, 2026 and Boston Ballet's ends Feb 28, 2027.
+  Both are still current.
+
+### Promising, but too unclear to act on
+- **Acera**: "June 22 – July 17 … July 27 – August 21" has no year. June 22 is a Monday
+  in 2026 and a Tuesday in 2027, so these are the 2026 dates.
+- **Community Boat Building**: shows the 2026 camp weeks ("Session #1 (July 6-10)", a
+  Monday to Friday in 2026) and "Registration will open on Sunday 2/1/2025", an old date.
+- **Boston Explorers**: "Our 2027 sessions will be posted soon."
+- **LINX**: "Registration is open for 2027!" (already on the card). No camp dates yet.
+- **Northeastern Math Masters**: "Math Masters will be coming soon in 2027."
+- **Boston Children's Chorus, Piers Park**: 2027 appears only in "2026-2027 Season",
+  "MLK 2027 Promo Video" and an adult "Kayak Pass … for the 2027 season".
+- **Rock Spot**: the booking calendar runs through 2027, but shows "No events available".
+- **Boston Children's Museum, Steve & Kate's**: "Registration closed for summer 2026" and
+  a generic "Register now". No 2027 signal.
+
+### Could not be read this week (links left as they are)
+BPS 5th Quarter Summer (403), Charles River School (403), New England Base Camp (503),
+Tenacity (no reply). Charles River, New England Base Camp and Tenacity were also
+unreadable on Nov 30.
