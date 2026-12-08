@@ -19,6 +19,9 @@ at 10am" once the time has passed) · `note` (why it is flagged) · `ref2026` (l
 summer's dates, shown on cards without 2027 dates) · `checked` · `location` · `area` ·
 `categories` · `ageRange` [youngest, oldest] · `id` (used by saved lists, so never change it)
 
+Careful with `cost`: if it contains "free" or "no cost" anywhere, the camp counts as free
+and shows under the Free filter. Write a free add-on as "$0".
+
 Two rules the build enforces, because breaking them hides a camp from families:
 - **Every camp needs at least one category**, from the list at the top of
   `build_page.py`. A camp with none never shows under any camp-type button.

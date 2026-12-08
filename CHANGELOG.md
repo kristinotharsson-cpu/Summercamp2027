@@ -624,3 +624,84 @@ Day Camp at Base Camp -Week of 8/9 -Week of 8/16 -Bus to/from JQES to camp in Mi
 - Chinese: "care" came out as 护理 (nursing care), and "early drop-off" and "late pick-up"
   came out as dropping off a rental car and picking someone up at the airport. "Before camp"
   and "after camp" read as 营前 and 营后.
+
+## 2026-12-08 — The Robo Hub Summer Camp added
+
+- **The Robo Hub Summer Camp** (86A Sherman St, Cambridge) is on the list, at Kristin's
+  request. Its page, therobohub.com/summer-camp-2027/, says "Summer Camp 2027 Registration
+  Now Open" and lists 29 one-week programs, all in Cambridge: a Pre-K camp for ages 3–5,
+  then programs by the grade a child starts in September (1st; 2nd–3rd; 4th–6th; 4th–8th;
+  8th–12th). The weeks run Jun 14–17 to Aug 30–Sep 3, 2027. Jun 14–17 and Jul 6–9 are four
+  days; in 2027 Juneteenth is observed Friday, June 18, and July 4 on Monday, July 5. Every
+  grade group from Pre-K to 8th–12th has a program every week.
+- Full weeks cost $849–$1,259 (most programs for younger children are $895) and four-day
+  weeks $679–$1,007. From the sign-up page for one program (Video Game Designers, Gr. 2–3,
+  Jul 19–23): "9:00 am - 4:00 pm", lunch and snack "$100 / week", extended day "4:00 -
+  5:30 PM" at "$55 / day", early drop-off "starting at 8:30 AM" at "$0 / day". The 10%
+  deposit is not refundable; the rest is refundable before May 1, 2027; registration
+  closes the Thursday before each program.
+- Chinese: "Extended day, 4–5:30pm" came out as 4:30 to 5:30, and "early drop-off" as an
+  airport or rental-car drop-off. The card says "Before camp, from 8:30am" and "After camp,
+  4:00–5:30pm", and the hours line says children "can arrive at 8:30am at no extra cost".
+- The before-camp time is in the hours line only. In the price line, written "free", it made
+  the page count the camp as free (any "free" in `cost` does; `build/README.md` now says
+  so). Written "$0", Google merged it with the next item into "before camp, 8:30am to
+  5:30pm: free". "Every grade group has a program every week" came out as a different
+  program every week, and some programs repeat; it now says "Every grade group can come
+  any week of the summer". The price line, description and sign-up line were checked as
+  blocks on the Chinese page.
+- `build/weekly_prompt.md` says where each detail lives on its pages.
+
+## 2026-12-08 — Community Boating Junior Program added
+
+- **Community Boating Junior Program** (21 David G Mugar Way, on the Charles River) is on
+  the list, at Kristin's request. Its junior welcome page says: "2027 Registration: Opens
+  December 1st, 2026 at 12:00 pm EST", "Any child aged 10 – 17 who can swim 50 yards",
+  "Generous sliding-scale from $1 – $550; all classes included in membership (monthly
+  payment plans available prior to May 1)", "June 14 – August 20, 2027", "8:30AM – 3:00PM",
+  and "2027 Class Enrollment: Opens December 7th, 2026". June 14, 2027 is a Monday and
+  August 20, 2027 a Friday. The FAQ adds that children must "turn 10 before August 31", that
+  there is no busing or parking, and that it is a four-minute walk from Charles/MGH on the
+  Red Line. The classes page gives the beginner class as two weeks of mornings or
+  afternoons, or one week of full days, and says CBI does not provide lunch.
+- Categories: Sports, Nature and Community. The sliding scale puts it under "Free or
+  financial aid".
+- Not used: the FAQ's "Closed weekends and July 4th". July 4, 2027 is a Sunday, and the
+  page does not say whether it closes Monday, July 5.
+- Chinese: "all classes" came out as 所有舱位 (cabin classes, as on a plane), and "Junior
+  Membership" as a beginner's membership. The card says "all lessons" and "a summer
+  membership for your child". "(two lengths of a pool)" came out as two round trips, so the
+  ages line now says "swim 50 yards without stopping", as the FAQ does. "No bus" came out
+  as no public bus; it now says "no camp bus". "Sliding scale" stays in the price line: it
+  is what puts the card under "Free or financial aid", and it reads as 阶梯式收费标准.
+  Every field was checked as a block on the Chinese page.
+
+## 2026-12-08 — Courageous Sailing added, with its 2027 dates
+
+- **Courageous Sailing Summer Youth Program** (Pier 4, Charlestown Navy Yard, and the
+  Jamaica Pond Boathouse) is on the list, at Kristin's request. Its sign-up page has a "2027
+  Youth Program Courses and Dates" table: Step 1 (Sailing 101) in Charlestown Aug 2–6,
+  Aug 9–13 and Aug 17–20; Steps 2–5 Jul 6–23 and Jul 27 – Aug 13; Jamaica Pond JP1, JP2 and
+  JP3 Jul 6–16, Jul 19–30 and Aug 2–13; "no program" on July 5, July 26 and August 16. All
+  three are Mondays in 2027 (Sundays in 2026), and every start and end date falls on a
+  weekday in 2027, so the table is this coming summer's.
+- Registration: "2027 Summer Youth Program lottery registration is open February 1st -
+  15th", confirmation letters March 1; returning students, then their siblings, then new
+  students. The card's sign-up date is Feb 1, 2027.
+- Fees are the 2026 table, labeled as 2026 on the card. Scholarships and "no child will be
+  turned away for financial reasons" put it under "Free or financial aid".
+- Left off: Swim Sail Science, which is only for students at ten partner schools (JQES is
+  not one; the description says so), and the Instructor-in-Training job program (ages 15+).
+  Step 2 is "not available to the general public", so the dates line groups Steps 2–5 as
+  for sailors who have taken classes there before or have experience.
+- Not used: the swim distance (the sign-up page says 75 yards, the FAQ 25 yards), the FAQ's
+  2026 lottery dates and income limits, and the course pages, which still show 2025 dates.
+- Chinese: "returning students" came out as 回国 (back from abroad), "Steps 2–5" as walking
+  steps, "no program" as no TV show, "extended day … stay until 5pm" as staying overnight,
+  and "half-price scholarships for household incomes below $160,000" as a garble. The card
+  says "past students", "levels 2 to 5", "no classes", "before and after camp" and
+  "Families earning less than $160,000 a year can get a half-price scholarship".
+  "…and JQES is not one of them" came out as "JQES does not include this item"; it now says
+  "JQES is not a partner school". "Families get an email on March 1" read as only lottery
+  winners hearing back; it now says every family gets an email saying if their child has
+  a spot. The whole card was checked on the Chinese page.

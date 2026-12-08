@@ -2,8 +2,8 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **66 programs** total — 22 have published 2027 dates, 44 have not yet
-- **14 open for registration now**, 10 with a dated opening
+- **69 programs** total — 25 have published 2027 dates, 44 have not yet
+- **16 open for registration now**, 11 with a dated opening
 - **6 marked as JQES Family Favorites**
 
 
@@ -29,8 +29,10 @@ Every program checked against its own website on **November 17, 2026**.
   General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
 - **2027-01-23** — YMCA Summer Camps @ Wang YMCA  
   General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
+- **2027-02-01** — Courageous Sailing Summer Youth Program (Charlestown and Jamaica Pond)  
+  By lottery · Enter between February 1 and February 15, 2027 on the camp's website · On March 1, 2027, every family gets an email that says if their child has a spot · Past students are placed first, then their brothers and sisters, then new students · The scholarship form is part of the lottery form
 
-**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Puppet Showplace Theater – Summer Puppet Adventure (Brookline), Red Sox Summer Camp, UNLMTD Soccer Summer Camp (South Boston), Warrior Ice Arena (Boston Bruins Practice Facility), Boston Ballet School Summer Camps, LINX Summer Camps (Wellesley), Boylston Chess Foundation Summer Clinics
+**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Puppet Showplace Theater – Summer Puppet Adventure (Brookline), Red Sox Summer Camp, UNLMTD Soccer Summer Camp (South Boston), Warrior Ice Arena (Boston Bruins Practice Facility), Boston Ballet School Summer Camps, LINX Summer Camps (Wellesley), Boylston Chess Foundation Summer Clinics, The Robo Hub Summer Camp, Community Boating Junior Program
 
 
 ## JQES Family Favorites
@@ -273,6 +275,43 @@ Both summer camps run for two weeks, Mon–Thu, 9am–3pm
 - **Getting there:** No camp transport. Downtown Crossing station (Orange and Red Lines) is about a 4-minute walk. If the metal gate is locked, ring the doorbell marked #1.
 - **Contact:** info@boylstonchess.org
 - https://boylstonchess.org/clinics
+
+### The Robo Hub Summer Camp
+- **Dates:** Jun 14–17 · Jun 21–25 · Jun 28–Jul 2 · Jul 6–9 · Jul 12–16 · Jul 19–23 · Jul 26–30 · Aug 2–6 · Aug 9–13 · Aug 16–20 · Aug 23–27 · Aug 30–Sep 3, 2027
+- **Hours:** 9am–4pm · Children can arrive at 8:30am at no extra cost · After-camp time until 5:30pm costs extra
+- **Cost:** $849–$1,259/week, depending on the program · Most programs for younger children are $895/week · The weeks of June 14 and July 6 are four days and cost less: $679–$1,007 · Lunch and snack: $100/week · After camp, 4:00–5:30pm: $55/day
+- **Ages:** 3–17 · Pre-K camp for ages 3–5 · Other programs go by the grade your child starts in September, grades 1–12
+- **Registration:** Open now · Sign up on the camp's website by the Thursday before each week starts · The deposit is 10% of the price and is not refundable · Cancel before May 1, 2027 to get the rest back
+- **Location:** 86A Sherman St, Cambridge, MA 02140
+- **Contact:** 617-395-3151 · info@therobohub.com
+- https://therobohub.com/summer-camp-2027/
+
+### Community Boating Junior Program
+- **Dates:** Weekdays, Jun 14 – Aug 20, 2027
+- **Hours:** 8:30am–3pm on weekdays · Classes meet in the morning, the afternoon or for the full day · On full days, bring a lunch
+- **Cost:** $1–$550 for the whole summer, on a sliding scale · The price depends on your household income · It covers the membership, all lessons and use of the boats · Monthly payment plans are available before May 1, 2027
+- **Ages:** 10–17 · Must turn 10 before August 31, 2027 · Must be able to swim 50 yards without stopping
+- **Registration:** Open now · First buy a summer membership for your child, then sign up for lessons · Memberships can't be refunded or given to someone else
+- **Location:** 21 David G Mugar Way, Boston, MA 02114 (on the Charles River)
+- **Getting there:** The program has no camp bus and no parking · A 4-minute walk from the Charles/MGH stop on the Red Line, over the footbridge · A 15-minute walk from the Arlington or Science Park stops on the Green Line
+- **Contact:** 617-523-1038
+- https://www.community-boating.org/junior/welcome/
+
+### Courageous Sailing Summer Youth Program (Charlestown and Jamaica Pond)
+- **Dates:** Charlestown: Jul 6 – Aug 20 · Jamaica Pond: Jul 6 – Aug 13, 2027
+
+Beginner class (Sailing 101), ages 8 and up: Aug 2–6, Aug 9–13 or Aug 17–20 in Charlestown (one week) · Jul 6–16, Jul 19–30 or Aug 2–13 at Jamaica Pond (two weeks)
+
+Jamaica Pond, next levels (JP2 and JP3): Jul 6–16, Jul 19–30 or Aug 2–13
+
+Charlestown, levels 2 to 5, for sailors who have taken classes here before or have experience: Jul 6–23 or Jul 27 – Aug 13 (three weeks)
+- **Hours:** 8:45am–3:15pm in Charlestown · Before and after camp, from 8am and until 5pm, costs extra · No classes on Mondays July 5, July 26 and August 16 · Bring a bag lunch
+- **Cost:** 2027 fees not posted yet · In 2026: the beginner class in Charlestown was $575 for 4 days or $650 for 5 days · Jamaica Pond classes were $1,250 for two weeks · Levels 2 to 5 were $1,925 for three weeks · Before and after camp: $50/week · Full scholarships ($0) for families on government assistance or with low income · Families earning less than $160,000 a year can get a half-price scholarship · No child is turned away because of cost
+- **Ages:** 8 and up · The beginner class is for children who are 8 by the first day · Higher levels start at ages 9, 11, 12 and 13 · Every sailor must show proof that they can swim and tread water for 90 seconds
+- **Registration:** By lottery · Enter between February 1 and February 15, 2027 on the camp's website · On March 1, 2027, every family gets an email that says if their child has a spot · Past students are placed first, then their brothers and sisters, then new students · The scholarship form is part of the lottery form
+- **Location:** Pier 4, Charlestown Navy Yard, Charlestown, MA 02129 · Jamaica Pond Boathouse, 507 Jamaica Way, Jamaica Plain, MA 02130
+- **Contact:** ypfrontdesk@courageoussailing.org · 617-237-0709
+- https://courageoussailing.org/signup/
 
 
 ## Still to come — chase list

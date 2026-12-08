@@ -92,6 +92,26 @@ When those ISO dates turn to 2027, update the card's dates and registration. The
 finder (pedalheads.com/en/camp, region Massachusetts) lists the towns and, once posted,
 each location's weeks and prices.
 
+The Robo Hub Summer Camp (Cambridge) lists every program on therobohub.com/summer-camp-2027/:
+each program's name, grade group, weeks and price are in the page's own text. Hours, lunch,
+early drop-off and after-camp prices are only on each program's sign-up page
+(app.therobohub.com/class/…), which needs a browser to read. As of Dec 8, 2026 all 29
+programs were in Cambridge, though the page's filter also lists Lexington and Brookline. If
+programs appear at those sites, list them under "needs a person": the card says Cambridge.
+
+Community Boating Junior Program: the 2027 facts are in a block on
+community-boating.org/junior/welcome/ ("2027 Registration", "Eligibility", "All-Inclusive
+Cost", "Dates", "Hours", "2027 Class Enrollment"). The FAQ (/junior/faq/) repeats the dates
+and hours and says who is eligible. Class lengths are on /junior/classes/.
+
+Courageous Sailing: the 2027 course table ("2027 Youth Program Courses and Dates") and the
+lottery dates are on courageoussailing.org/signup/. The fee table there is still headed
+"2026 Youth Program Fees"; when a 2027 table appears, replace the card's 2026 prices. The
+course pages under /product/ still show 2025 dates, and the Youth FAQ still says the lottery
+is "February 1 – 15, 2026": do not use either for dates. Two swim rules disagree (the sign-up
+page says 75 yards, the FAQ says 25 yards), so the card gives no distance.
+
+
 Offers end. When a card's `cost` gives an offer with an end date and that date has passed,
 take the expired item out and say so in your summary. If that leaves the line with no
 price, start it with "Check website for current 2027 rates". Two cards have one now:
