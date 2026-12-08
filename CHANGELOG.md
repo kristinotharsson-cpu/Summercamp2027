@@ -469,3 +469,158 @@ registration date this week.
 BPS 5th Quarter Summer (403), Charles River School (403), New England Base Camp (503),
 Tenacity (no reply). Charles River, New England Base Camp and Tenacity were also
 unreadable on Nov 30.
+
+## 2026-12-07 — Wheelock Family Theatre gives its registration date
+
+Wheelock sent its families a "Summer Classes!" email on Dec 7, 2026. Its website does not
+show these dates yet, so the email is the source.
+
+### Changed
+- **Wheelock Family Theatre Camp**: registration now shows as opening **Wed, Jan 20, 2027
+  at noon** (`regStatus` "opens", `regDate` 2027-01-20), so the card gets a countdown and a
+  calendar reminder, and the camp now appears under "has a sign-up date". The email: "Summer
+  2027 class registration will officially open on Wednesday, January 20, 2027", and "before
+  summer class registration opens on January 20th at 12 pm noon, ET".
+- The tuition assistance line now gives the **priority deadline, Mon, Jan 4, 2027**. The
+  email: "applications submitted on or before this date will receive priority
+  consideration", and the goal is to tell those families before registration opens.
+- The note now says the camp will post a **tentative** class calendar on Mon, Dec 14, 2026,
+  with show titles and dates, and that registration does not open that day. Dates and
+  `status` are unchanged (no dates yet; still "tbc").
+- All three weekdays checked against 2027: Dec 14, 2026 is a Monday, Jan 4, 2027 a Monday,
+  Jan 20, 2027 a Wednesday.
+- `build/weekly_prompt.md`: the Wheelock paragraph now holds all three dates, says to keep
+  Dec 14's dates marked "Tentative" and the camp "tbc" until Jan 20, and says to change the
+  tuition sentence after the Jan 4 deadline passes.
+
+### Chinese
+Two first drafts broke in Google Translate. "Families who apply by then" became 届时申请
+("apply at that time"); it now says "on or before January 4" (在 1 月 4 日或之前). "The
+camp will post" became 该训练营 (a training camp); it now says "The summer camp will post"
+(夏令营).
+- The status line on every card said "The camp has posted its 2027 dates." or "The camp
+  has not posted 2027 dates yet." In Chinese "The camp" came out as 该训练营, a training
+  camp, on all 66 cards. Both now start "The summer camp" (夏令营). Added both to the
+  table in `build/README.md`.
+
+## 2026-12-07 — Hale Day Camp is no longer a Family Favorite
+
+- **Hale Day Camp (Westwood)**: Kristin asked to take it off the JQES Family Favorites.
+  `favorite` is now false, and its `favoriteNote` is gone with it. That note said Hale's
+  buses don't stop in Chinatown or downtown and asked families to email the parent council
+  if they wanted a school pickup (it needed 10 JQES kids). The card's own "Getting there"
+  line still lists every Hale bus stop. Seven favorites remain.
+
+## 2026-12-07 — Kwong Kow Chinese School is a Family Favorite
+
+- **Kwong Kow Chinese School Summer Program**: Kristin asked to add it to the JQES Family
+  Favorites. `favorite` is now true, with no favorite note. Eight favorites now.
+
+## 2026-12-07 — Boston Ballet School is no longer a Family Favorite
+
+- **Boston Ballet School Summer Camps**: Kristin asked to take it off the JQES Family
+  Favorites. `favorite` is now false. It had no favorite note. Seven favorites now.
+
+## 2026-12-07 — Boston Ballet: where and when each camp is; Minni Beacon Hill off Favorites
+
+- **Boston Ballet School Summer Camps**: Kristin asked for the card to say where and when
+  each camp is. The sign-up portal lists every class by studio, and all of it matched the
+  card, so this is layout, not new facts. `dates` now has one line per program:
+  - Jun 28–Jul 8 and Jul 12–22 in Brookline · Aug 2–12 in Boston, Brookline or Newton
+    (the summary the closed card shows)
+  - Ages 5–6, Preparatory Workshop: Jun 28–Jul 8 or Jul 12–22 in Brookline, or Aug 2–12
+    in Boston or Newton
+  - Ages 7–9, Foundations Workshop: Aug 2–12 in Brookline or Newton
+  - Both summer camps run for two weeks, Mon–Thu, 9am–3pm ("Each workshop" came out as
+    研讨会, a seminar, in Chinese)
+- The Summer Sessions now say where and when, in the description: four Saturdays, June 26
+  to July 17, in Boston or Brookline (portal: "Saturday, June 26-July 17", 45 minutes, by
+  age). Ages 3 and 4 can also take four Tuesdays (June 29 to July 20) or four Thursdays
+  (July 1 to July 22) in Boston, 4:15 to 5pm, or Monday to Thursday afternoons, August 2 to
+  August 12, in Boston (3:15 to 4pm) or Newton (3:30 to 4:15pm). Every weekday checked
+  against 2027. They stay out of `dates` so the week filter only shows the workshops.
+- The lines are separated by a blank line, so on a phone each camp reads as its own block.
+- `clipFor` (the short form on a closed card and in the print view) now turns a line break
+  into " · ", so a field written one line per program does not run together there. The
+  card details and the compare view already showed line breaks as new lines. Only Boston
+  Ballet's `dates` and one `ref2026` use line breaks.
+- **Minni Summer Program – Beacon Hill**: Kristin asked to take it off the JQES Family
+  Favorites. `favorite` is now false. It had no favorite note. Minni × Urbanity Dance –
+  South End is still a favorite. Six favorites now.
+
+## 2026-12-07 — Cub Scout Day Camp: Pack 617's 2027 weeks
+
+Kristin sent a photo of a Pack 617 slide, "Summer Is Coming!": "All Cubs (K-8 welcome):
+Day Camp at Base Camp -Week of 8/9 -Week of 8/16 -Bus to/from JQES to camp in Milton", and
+"Current AOLs: Overnight Camp at Wanocksett 7/4 week with Troop 617".
+
+### Changed
+- **New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus)**: `dates` is now
+  "Week of Aug 9 and week of Aug 16, 2027". The slide gives no year. Aug 9 and Aug 16 are
+  Mondays in 2027 and Sundays in 2026 (last summer's camp ran Aug 10–14 and 17–21), and the
+  slide is about the coming summer, so the dates are 2027. The camp's own website,
+  newenglandbasecamp.org, was still in maintenance mode on Dec 7, 2026, so `status` stays
+  "tbc": the closed card reads "Not confirmed for 2027: Week of Aug 9 and week of Aug 16,
+  2027", and the week filter leaves the camp out until it is confirmed. The note says the
+  weeks came from Pack 617.
+- The description now says Pack 617 plans to run the bus from JQES to Milton again in 2027,
+  for both weeks. Last summer's bus times are marked as 2026, in the description and in
+  `hours`.
+- Added: fifth graders in their last year of Cub Scouts (Arrow of Light) can go to
+  overnight camp at Camp Wanocksett with the older Scouts of Troop 617 the week of July 4.
+- Left as it was: the ages. The slide says "K-8 welcome"; the card says Cub Scouts K–5th
+  grade. That needs Pack 617 to say what it means before the card changes.
+- Left off: the slide's "NEEDED: Summer Camp Roster Manager" is a pack volunteer job.
+- **Chinese.** Tested in the translated page itself. A kept English name only holds when it
+  opens a sentence ("In 2027, Pack 617 plans…" is fine); in the middle or at the end it
+  comes loose and lands in the next sentence. The card already had several of those, from
+  before tonight: "Contact Victoria Chan at Pack 617" ran the name into the pack, "…run by
+  the Spirit of Adventure Council" and "register with New England Base Camp, and fill out
+  Pack 617's separate bus sign-up form" were scrambled, and "council" came out as 市政厅
+  (city hall). Those sentences now say "the local Scout council", "the camp", "the pack"
+  and "the Scout council"; the camp's and the pack's names are still in the card's title
+  and contact line. "Troop 617" is left to translate: inside the sentence it comes out as
+  617 童子军团, a Scout troop.
+- Google translates the description as one block, so a sentence that reads right alone can
+  change next to another. "In 2027, Pack 617 plans to run a school bus…" followed by "In
+  2026 the bus left…" came out as "plans to run the bus again in 2026". Last summer's bus
+  times now start "Last summer", and the whole paragraph was checked as one block.
+- `build/weekly_prompt.md` says to confirm the weeks against the camp's site when it is back.
+
+## 2026-12-08 — MFA: "Registration opens today at 10am"
+
+- On the day a camp's registration opens, its card now says so in words: "Registration
+  opens today", plus the time when the camp gives one. Before, the card showed the full
+  date with a small "today" tag. Once the time has passed it says "Registration opened
+  today at 10am" in green. This runs on each reader's own clock, so the card changes on
+  its own; the next day it says "Registration should be open now", as before.
+- New optional field `regTime` ("10am", "9:30am", "noon"). Set for the MFA (10am, from the
+  catalogue on Nov 28), BB&N (noon, opens tomorrow) and Wheelock (noon, Jan 20). Left off
+  Girl Scouts and Hill House, whose times are for one group only. The build stops if a
+  `regTime` is written any other way.
+- The "Remind me that day" calendar buttons no longer show on the day itself.
+- The MFA's kids page still lists Summer 2027 as "On sale December 8"; its checked date is
+  now Dec 8, 2026. The catalogue page refused automated reading, so the price and weeks
+  were not rechecked.
+- Chinese: the line reads 注册将于今天上午10点开始 (registration starts today at 10am); "opened
+  today at 10am" comes out the same way.
+
+## 2026-12-08 — Everwood Day Camp: its 2027 prices
+
+- The card said "Check website for current 2027 rates" and gave only the Early Bird prices,
+  which ended Sept 30, 2026. Everwood's Dates & Enrollment page (updated November 2026)
+  now lists "2027 Pricing": "1 Session (2 Weeks) $1995 … 2 Sessions (4 Weeks) $3945 …
+  3 Sessions (6 Weeks) $5710 … 4 Sessions (8 weeks) $7120 … Full Summer (9 weeks) $7640",
+  with daily swim lessons included. The card now gives those five prices, so the closed card
+  shows "$1,995 for one 2-week session" where it said "Ask the camp".
+- The same page lists extended day: "AM Care: 7:15am-8:45am $105/Week", "PM Care:
+  4:00pm-6:00pm $135/Week", "BOTH AM AND PM: $215/Week", and "Daily rates are not
+  available." These are on the card as before camp / after camp, and `extendedDay` is now
+  "Yes", so Everwood shows under the early drop-off or late pick-up filter.
+- The Early Bird line is gone from the registration line. The deposit ($150 per week) and
+  the April 1, 2027 balance date are unchanged.
+- Not added: bus prices (the page shows them only as a picture), the Post Week price (not
+  listed apart from the 9-week total), and the discounts page, which is still headed 2026.
+- Chinese: "care" came out as 护理 (nursing care), and "early drop-off" and "late pick-up"
+  came out as dropping off a rental car and picking someone up at the airport. "Before camp"
+  and "after camp" read as 营前 and 营后.

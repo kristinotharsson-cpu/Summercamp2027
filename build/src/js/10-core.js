@@ -48,7 +48,8 @@ function ageOK(c, v){
 }
 
 function clipFor(s, n){
-  s = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+  // a line break inside a field (one line per program) reads as a list item here
+  s = String(s == null ? '' : s).replace(/\s*\n\s*/g, ' · ').replace(/\s+/g, ' ').trim();
   if (s.length <= n) return s;
   const cut = s.slice(0, n);
   // end on a whole item when there is one past the halfway mark, so a list of
@@ -96,12 +97,26 @@ function fmtReg(iso){
   return new Date(iso + 'T00:00:00')
     .toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric', year:'numeric'});
 }
+// regTime (optional) is the opening time on regDate, as the camp gives it: "10am", "noon", "9:30am"
+function regHour(t){
+  if (!t) return null;
+  if (/^noon$/i.test(t.trim())) return 12;
+  const m = /^(\d{1,2})(?::(\d{2}))?\s*(am|pm)$/i.exec(t.trim());
+  return m ? (+m[1] % 12) + (/pm/i.test(m[3]) ? 12 : 0) + (m[2] ? +m[2] / 60 : 0) : null;
+}
 function regInfo(c){
   if (c.regStatus === 'open') return {cls:'reg-open', text:'Registration is open now', cd:''};
   if (c.regStatus === 'opens' && c.regDate){
     const n = daysUntil(c.regDate);
     if (n < 0)  return {cls:'reg-open',  text:'Registration should be open now', cd:''};
-    const cd = n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days';
+    if (n === 0){
+      // on the day itself, say "today" in words; once the opening time has passed, say so
+      const h = regHour(c.regTime), now = new Date();
+      if (h != null && now.getHours() + now.getMinutes() / 60 >= h)
+        return {cls:'reg-open', text:'Registration opened today at ' + c.regTime, cd:''};
+      return {cls:'reg-soon', text:'Registration opens today' + (c.regTime ? ' at ' + c.regTime : ''), cd:''};
+    }
+    const cd = n === 1 ? 'tomorrow' : 'in ' + n + ' days';
     return {cls: n <= 30 ? 'reg-soon' : 'reg-dated', text:'Registration opens ' + fmtReg(c.regDate), cd:cd};
   }
   return {cls:'reg-tbd', text:'Registration date not announced yet', cd:''};

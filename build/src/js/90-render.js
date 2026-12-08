@@ -81,15 +81,15 @@ function cardHTML(c){
       + (c.ref2026 && !/^check website/i.test(c.ref2026) && generic ? '<span class="last">Last summer: ' + esc(clipFor(c.ref2026, 90)) + '</span>' : '')
       + '</div>';
 
-  const remind = (c.regStatus === 'opens' && c.regDate && daysUntil(c.regDate) >= 0)
+  const remind = (c.regStatus === 'opens' && c.regDate && daysUntil(c.regDate) > 0)  // no reminder on the day itself
     ? '<div class="remind-row"><span class="remind-l">Remind me that day:</span>'
       + '<button type="button" class="remind-btn" onclick="addToGoogleCal(event,\'' + c.id + '\')">Google Calendar</button>'
       + '<button type="button" class="remind-btn ics" onclick="downloadIcs(event,\'' + c.id + '\')">Apple or Outlook calendar</button></div>'
     : '';
 
   const checked = confirmed
-    ? '<div class="checked-line"><strong>The camp has posted its 2027 dates.</strong>We checked its website on ' + esc(c.checked) + '.</div>'
-    : '<div class="checked-line tbc"><strong>The camp has not posted 2027 dates yet.</strong>'
+    ? '<div class="checked-line"><strong>The summer camp has posted its 2027 dates.</strong>We checked its website on ' + esc(c.checked) + '.</div>'
+    : '<div class="checked-line tbc"><strong>The summer camp has not posted its 2027 dates yet.</strong>'
       + (c.note ? rich(c.note) + ' ' : '') + 'We checked its website on ' + esc(c.checked) + '.</div>';
 
   const mi = (label, html, full) => html ? '<div class="mi' + (full ? ' full' : '') + '"><span class="ml">' + label + '</span><span class="mv">' + html + '</span></div>' : '';

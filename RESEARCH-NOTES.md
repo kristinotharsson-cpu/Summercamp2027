@@ -3,8 +3,8 @@
 Every program checked against its own website on **November 17, 2026**.
 
 - **66 programs** total — 22 have published 2027 dates, 44 have not yet
-- **14 open for registration now**, 9 with a dated opening
-- **8 marked as JQES Family Favorites**
+- **14 open for registration now**, 10 with a dated opening
+- **6 marked as JQES Family Favorites**
 
 
 ## Registration diary
@@ -23,6 +23,8 @@ Every program checked against its own website on **November 17, 2026**.
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
 - **2027-01-19** — Hill House Kiddie Kamp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
+- **2027-01-20** — Wheelock Family Theatre Camp  
+  Opens Wed, Jan 20, 2027 at noon · Need tuition assistance? Apply by Mon, Jan 4, 2027. Families who apply on or before January 4 get priority, and the camp plans to give them an answer before registration opens: wheelockfamilytheatre.org/tuition-assistance
 - **2027-01-23** — Wang YMCA Day Camp  
   General camp registration opens Sat, January 23, 2027, the same day as the Y’s Day Camp Open House (10am–12pm)
 - **2027-01-23** — YMCA Summer Camps @ Wang YMCA  
@@ -34,14 +36,11 @@ Every program checked against its own website on **November 17, 2026**.
 ## JQES Family Favorites
 
 - **BMP Summer Strings (Boston Music Project)** — 2027 dates published
-- **Hale Day Camp (Westwood)** — 2027 dates published
-  - Hale's free buses don't stop in Chinatown or downtown. The closest stops are Dorchester, Roslindale, West Roxbury and Jamaica Plain. We need at least 10 JQES kids to get a bus to pick up at school — email josiahquincyparentcouncil@gmail.com to let us know you're interested.
-- **Minni Summer Program – Beacon Hill** — 2027 dates published
 - **Minni × Urbanity Dance – South End** — 2027 dates published
 - **Nike Tennis Camp at MIT** — 2027 dates published
 - **Urbanity Dance Summer Programs (South End)** — 2027 dates published
-- **Boston Ballet School Summer Camps** — 2027 dates published
 - **New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus)** — dates not yet posted
+- **Kwong Kow Chinese School Summer Program** — dates not yet posted
 
 
 ## Published their 2027 dates
@@ -111,9 +110,9 @@ Every program checked against its own website on **November 17, 2026**.
 ### Everwood Day Camp
 - **Dates:** Session 1: June 21 – July 2, 2027 · Session 2: July 6–16 (closed July 5) · Session 3: July 19–30 · Session 4: Aug 2–13 · Post Week (add-on): Aug 16–20
 - **Hours:** Check website
-- **Cost:** Check website for current 2027 rates · Early Bird rates ended Sept 30, 2026: $1,890 for one 2-week session up to $7,350 for the full summer
+- **Cost:** $1,995 for one 2-week session · $3,945 for 4 weeks · $5,710 for 6 weeks · $7,120 for 8 weeks · $7,640 for the full 9-week summer · Daily swim lessons are included · Before camp, 7:15–8:45am: $105/week · After camp, 4–6pm: $135/week · Before and after camp: $215/week · Time before and after camp is paid by the week
 - **Ages:** 4–15
-- **Registration:** Enrolling now · The Early Bird rate closed September 30, 2026 · $150 per week deposit, balance due April 1, 2027
+- **Registration:** Enrolling now · $150 per week deposit, balance due April 1, 2027
 - **Location:** 125 Lakeview Street, Sharon, MA 02067 (on Lake Massapoag)
 - **Getting there:** Camp buses with pick-up and drop-off across Greater Boston, staffed by trained bus counselors. Seatbelts on every bus, licensed school-year drivers. Optional add-on priced by stop; dropping off at camp yourself is free.
 - https://everwooddaycamp.com/dates-enrollment/
@@ -220,7 +219,13 @@ Every program checked against its own website on **November 17, 2026**.
 - https://experiencecamps.org/
 
 ### Boston Ballet School Summer Camps
-- **Dates:** Jun 28–Jul 8 · Jul 12–22 · Aug 2–12, 2027 · Each one runs for two weeks, Mon–Thu · Ages 5–6, Preparatory Workshop: Jun 28–Jul 8 or Jul 12–22 in Brookline, Aug 2–12 in Boston or Newton · Ages 7–9, Foundations Workshop: Aug 2–12 in Brookline or Newton · Ages 9 months–6, Summer Sessions: 45-minute classes between late June and mid-August
+- **Dates:** Jun 28–Jul 8 and Jul 12–22 in Brookline · Aug 2–12 in Boston, Brookline or Newton
+
+Ages 5–6, Preparatory Workshop: Jun 28–Jul 8 or Jul 12–22 in Brookline, or Aug 2–12 in Boston or Newton
+
+Ages 7–9, Foundations Workshop: Aug 2–12 in Brookline or Newton
+
+Both summer camps run for two weeks, Mon–Thu, 9am–3pm
 - **Hours:** 9:00am – 3:00pm, Mon–Thu (no Fridays) for ages 5–9 · Summer Sessions classes are 45 minutes
 - **Cost:** $1,276 for two weeks (ages 5–9) · Ages 9 months–6 (Summer Sessions): $182 for 4 Saturday classes · Foundations Workshop: 5% off with promo code BBSSUMMER27 through Feb 28, 2027 · Financial aid available
 - **Ages:** 9 months–9 years (age as of August 31, 2027)
@@ -304,7 +309,7 @@ Every program checked against its own website on **November 17, 2026**.
 | LINX Summer Camps (Wellesley) | The camp's site says registration is open for 2027, but camp dates are not listed yet. | https://linxcamps.com/ |
 | Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://littlepandachildcare.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | The Blue Hills camp page has moved. 2027 dates are not listed yet. | https://www.massaudubon.org/programs/blue-hills |
-| New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | Their old scoutspirit.org address no longer resolves. The new site is in maintenance mode as of Nov 28, 2026 — worth trying again, or contacting Pack 617. | https://newenglandbasecamp.org/ |
+| New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | The Cub Scout pack shared these weeks for 2027. The summer camp's own website was down for maintenance on Dec 7, 2026, and has not posted these dates yet. | https://newenglandbasecamp.org/ |
 | Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
 | Nory | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.nory.co/boston/ |
 | PBHA / Chinatown Adventure | 2026 program still listed. | https://pbha.org/sup |
@@ -316,7 +321,7 @@ Every program checked against its own website on **November 17, 2026**.
 | Steve & Kate's Camp | 2026 season still listed. | https://steveandkatescamp.com/ |
 | Sunset Point Camp (Catholic Charities Boston) | 2026 season still listed. | https://www.ccab.org/family-youth-services-after-school-summer-programs-sunset-point-camp/ |
 | Tenacity – Summer Tennis & Reading Program | Their server refuses automated requests, so the weekly job cannot read it. The link works fine in a browser. | https://tenacity.org/summer-tennis-reading-program-boston/ |
-| Wheelock Family Theatre Camp | The camp told a parent by email that it will announce its 2027 schedule on December 14, 2026. It also said there will be several two-week camps for grades 1–3. | https://www.wheelockfamilytheatre.org/education/summerclasses/ |
+| Wheelock Family Theatre Camp | The summer camp will post a tentative calendar of its 2027 classes on Mon, Dec 14, 2026, with show titles and dates. Registration does not open that day. The camp also told a parent there will be several two-week camps for grades 1–3. | https://www.wheelockfamilytheatre.org/education/summerclasses/ |
 | You Got It Girl (YGIG) | Sign-up form still shows the 2026 season. Email Sjeter@bostonpublicschools.org for 2027. | https://docs.google.com/forms/d/e/1FAIpQLSfU6ppSiWlQ8qLTtq3Xt2uFI72rQN-wx1YFRvdeUBQPQTQwCg/viewform |
 
 ## Worth a phone call or email

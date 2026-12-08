@@ -75,9 +75,13 @@ bostonballet.org/education-program/summer-sessions/, /preparatory-workshop/ and
 /foundations-workshop/. The prices are only on the sign-up portal, which answers plain
 requests at app.iclasspro.com/api/open/v1/bostonballetschool/camps?locationId=1&typeId=7
 (locations 1 Boston, 2 Newton, 3 Brookline; the typeId may change next year). Read those
-before saying nothing changed for Boston Ballet. Its card lists three two-week dates on
-purpose; the short classes for young children are described in words, because a long
-date range there would break the week filter and the text-message list.
+before saying nothing changed for Boston Ballet. Its `dates` holds only the two-week
+workshops, one line per program with its studio (Kristin asked on Dec 7, 2026 for each
+camp to say where and when): a summary line first, which is what the closed card shows,
+then a line for each workshop, with a blank line between them. Keep that layout and the
+line breaks. The Summer Sessions
+(short classes for young children) have their days, dates and studios in `description`
+instead, because any date in `dates` feeds the week filter and the text-message list.
 
 Pedalheads Bike Camp is another. The page we link to (pedalheads.com/en/massachusetts)
 never carries dates. They are on pedalheads.com/en/registration-dates, in the
@@ -96,30 +100,63 @@ price, start it with "Check website for current 2027 rates". Two cards have one 
     through Feb 28, 2027". It came from the school's email to its families, so do not
     expect to find it on the website, and do not remove it early for that reason.
 
-Wheelock Family Theatre gave a date. In the first week of December 2026 its Education Team
-told a parent by email that the summer 2027 schedule will be announced on December 14,
-2026, and its Summer Classes page says to "check back mid-December 2026". The card's
-`note` repeats that date. This job runs at 7:12am, likely before the camp posts on the
-14th, so from the Dec 14 run on, read wheelockfamilytheatre.org/education/summerclasses/
-and wheelockfamilytheatre.org/education-classes/ with care. The second page lists every
-class with its grades, tuition, dates and hours, and has a Session filter: look for
-"Summer 2027". Kristin asked for one extra run of this job for exactly this, at 7:30pm on
-Dec 14, 2026 (`build/run_once.sh`). If you are that run, Wheelock is the reason you exist:
-read both pages before anything else, and say in your final message what you found there.
-  - When the summer 2027 classes are listed, fill in `dates` (real camp weeks only), set
-    `status`, `regStatus` and `registration`, and replace the note. Once the posted tuition
-    is on the card, take "The camp says prices for 2027 stay the same as last summer" out
-    of `cost`.
-  - If the Dec 21 run still finds no summer 2027 classes, the note has gone stale. Change
-    it to: "The camp said it would announce its 2027 schedule on December 14, 2026. It was
-    not on the website when we checked." List the camp under "needs a person".
+Wheelock Family Theatre sent its families a "Summer Classes!" email on Dec 7, 2026 with three
+dates. The website did not show them yet, so they came from that email; do not undo them
+because the site is quiet.
+  - Mon, Dec 14, 2026: a TENTATIVE summer 2027 class calendar, with show titles and
+    tentative class dates. Registration does not open that day, and the class descriptions
+    come later.
+  - Mon, Jan 4, 2027: priority deadline for tuition assistance. Families who apply on or
+    before it get priority and should hear back before registration opens. Later
+    applications may still be accepted.
+  - Wed, Jan 20, 2027 at 12pm (noon) ET: registration opens. The classes will be listed at
+    wheelockfamilytheatre.org/education-classes/ (it has a Session filter: look for
+    "Summer 2027").
+The card already has `regStatus` "opens" and `regDate` 2027-01-20 from that email. This job
+runs at 7:12am, likely before the camp posts on the 14th, so from the Dec 14 run on, read
+wheelockfamilytheatre.org/education/summerclasses/ and wheelockfamilytheatre.org/education-classes/
+with care, and look for a link to the calendar on both. Kristin asked for one extra run of
+this job for exactly this, at 7:30pm on Dec 14, 2026 (`build/run_once.sh`). If you are that
+run, Wheelock is the reason you exist: read both pages before anything else, and say in your
+final message what you found there.
+  - When the tentative calendar is out, put its weeks in `dates` starting with
+    "Tentative: ", keep `status` "tbc" (the camp itself calls the dates tentative), and
+    change the note to say the dates are tentative until registration opens on
+    January 20, 2027. Leave the "two-week camps for grades 1–3" sentence in unless the
+    calendar shows otherwise.
+  - When the classes are listed with tuition (Jan 20, 2027), fill in the real `dates`, set
+    `status` "confirmed" and, once sign-up is live, `regStatus` "open", and replace the
+    note. Once the posted tuition is on the card, take "The camp says prices for 2027 stay
+    the same as last summer" out of `cost`.
+  - If the Dec 21 run still finds no calendar, the note has gone stale. Change its first
+    sentence to: "The summer camp said it would post a tentative calendar of its 2027
+    classes on December 14, 2026. It was not on the website when we checked." List the
+    camp under "needs a person".
+  - From the Jan 11, 2027 run on, the Jan 4 priority deadline has passed. Change the
+    tuition sentences in `registration` to: "Need tuition assistance? The priority
+    deadline was January 4, 2027. The camp may still accept applications:
+    wheelockfamilytheatre.org/tuition-assistance"
   - Keep the words "Tuition assistance" in its `cost` line. The Financial aid tag and the
     "Free or financial aid" filter read them.
+
+New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus): on Dec 7, 2026 Kristin sent
+a photo of a Pack 617 slide ("Summer Is Coming!") giving the day camp as "Week of 8/9" and
+"Week of 8/16", with a bus from JQES to the camp in Milton. The slide has no year; Aug 9 and
+Aug 16 are Mondays in 2027 (Sundays in 2026, when the camp ran Aug 10–14 and 17–21), so the
+card says "Week of Aug 9 and week of Aug 16, 2027" and stays `status` "tbc" until the camp
+itself posts dates. newenglandbasecamp.org was in maintenance mode on Nov 28 and Dec 7,
+2026. When it shows 2027 Cub Scout Day Camp dates, check they are those two weeks, write
+them as Mon–Fri ranges, set "confirmed", and replace the note. If they differ, list the camp
+under "needs a person": the pack's bus plan may need to change.
 
 When you do update a camp, set the fields consistently:
   - dates + status:"confirmed" when 2027 session dates are published
   - regStatus:"open" when registration is open now
   - regStatus:"opens" plus regDate:"YYYY-MM-DD" when a future opening date is given
+  - regTime ("10am", "9:30am", "noon") only when the camp gives the time that registration
+    opens on regDate for everyone; leave it out when the time is for one group only
+  - when regDate has passed and the camp's page shows registration open, set regStatus
+    "open" and drop regDate and regTime
   - registration: a short human sentence, US spelling, month-day-year order
   - checked: today's date as "Mon D, YYYY"
   - clear `note` if it no longer applies

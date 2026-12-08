@@ -63,6 +63,8 @@ for c in camps:
         stop(f'"{who}" has regStatus "{c["regStatus"]}"; use open, opens or tbd')
     if c['regStatus'] == 'opens' and not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(c.get('regDate') or '')):
         stop(f'"{who}" has regStatus opens but no regDate (YYYY-MM-DD)')
+    if c.get('regTime') and not re.fullmatch(r'(?i)noon|\d{1,2}(:\d{2})?(am|pm)', str(c['regTime'])):
+        stop(f'"{who}" has regTime "{c["regTime"]}"; write it like 10am, 9:30am or noon')
     if not c['categories']:
         stop(f'"{who}" has no category, so no camp-type button would ever show it. '
              'Add one of: ' + ', '.join(sorted(CATEGORIES)))

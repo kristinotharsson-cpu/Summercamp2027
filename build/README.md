@@ -13,7 +13,9 @@ build overwrites it.
 
 Fields on a camp:
 `status` confirmed|tbc · `dates` · `regStatus` open|opens|tbd · `regDate` (YYYY-MM-DD,
-needed when regStatus is opens) · `note` (why it is flagged) · `ref2026` (last
+needed when regStatus is opens) · `regTime` (optional: the opening time on regDate,
+like 10am or noon; on that day the card says "opens today at 10am", then "opened today
+at 10am" once the time has passed) · `note` (why it is flagged) · `ref2026` (last
 summer's dates, shown on cards without 2027 dates) · `checked` · `location` · `area` ·
 `categories` · `ageRange` [youngest, oldest] · `id` (used by saved lists, so never change it)
 
@@ -71,6 +73,8 @@ Found the hard way on this page:
 | First session starts | 第一学期 (first semester) | "Camp starts" |
 | 4 camps saved | 4个营地获救 (4 camps rescued) | "4 camps on your list" |
 | Send these camps | 把这些营地送走 (send them away) | "Share these camps" |
+| The camp has posted… / The camp will… | 该训练营 (a training camp) | "The summer camp has posted…" |
+| Families who apply by then | 届时申请 (apply at that time) | "on or before January 4" |
 
 To test new wording, open the live page through the 中文 button and read it. Camp
 names stay in English on purpose (`translate="no"`), and `KEEP_ENGLISH` in
