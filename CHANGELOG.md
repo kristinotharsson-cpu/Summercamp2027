@@ -705,3 +705,143 @@ Day Camp at Base Camp -Week of 8/9 -Week of 8/16 -Bus to/from JQES to camp in Mi
   "JQES is not a partner school". "Families get an email on March 1" read as only lottery
   winners hearing back; it now says every family gets an email saying if their child has
   a spot. The whole card was checked on the Chinese page.
+
+## 2026-12-10 — Group planning sheet
+
+A "📋 Group planning sheet" button now sits in the header strip, next to School calendar.
+It opens Google's "make a copy" page for a view-only template in Kristin's Google Drive
+(JQES Summer Camp Planning Sheet 2027), so each group gets its own copy. The template is
+the Dec 9 planning-party sheet made generic: a Start here tab that explains it, Our summer
+(one row per child, a camp dropdown for each week, and a "(tentative)" choice that turns the
+box yellow), Who goes where (fills itself), and Camps (all 69 camps on this list as of
+Dec 10, 2026, with only area, ages, hours and website, since dates and prices would go stale
+in people's copies). It's built by `planning_sheet.py --generic` in the camp-planning-party folder
+on her Desktop.
+
+Google Translate rewrites links to stay inside the translation, and Google's sign-in page
+breaks there, so in the Chinese view a click handler (`PLAN_SHEET` in 10-core.js,
+99-init.js) opens the real docs.google.com address, the same way the EN switch leaves.
+The button reads 小组计划表 in Chinese.
+
+## 2026-12-10 — Boston String Academy
+
+Added Boston String Academy Summer Camp at Kristin's request (70 camps now). It's a strings
+camp for ages 4–18 at 33 Harrison Ave in Chinatown, run by a nonprofit music school. The
+2027 weeks aren't posted, so the card is tbc and shows the 2026 details: two weeks, Aug 17–28,
+9am–3pm, $300 for one week or $550 for both, plus a $50 registration fee. The link is the
+academy's Join Us page, which the academy asked her to share and which holds its sign-up
+forms. Its 2026 sign-up was a Google Form titled for 2026, and a Forms link would also need
+the Chinese-view click handler. In the Chinese check, "BSA Music Center" came out as
+"Boston College Music Center" and "middle and high school students" as "primary and
+secondary students", so the address drops the center's name and the ages line says
+"grades 6–12". The group planning sheet template got the camp too, in its A to Z place.
+
+## 2026-12-10 — Little Panda: its 2027 summer camp
+
+Kristin sent the camp's 2027 page (littlepandachildcare.com/enrollment_summercamp.shtml),
+which is now the card's link. It says "June 28 to August 27, 2027 (9 weeks, Monday to
+Friday; closed Monday, July 5)". June 28 and July 5, 2027 are Mondays and August 27, 2027
+is a Friday, so the card lists the nine weeks (Jul 6–9 is four days). The card is now
+confirmed, with registration open through the camp's interest form, which the page says
+doesn't hold a spot.
+
+- **Name:** the page calls it "2027 Little Panda Summer Camp", so the card now says Little
+  Panda Summer Camp (it was Little Panda Mandarin Immersion Camp). The id is unchanged, so
+  saved favorites still work.
+- **Ages and hours changed from 2026:** ages 4–7 (was 4–8), 8am–5pm (was 8:30am–5:30pm).
+- **Price:** $650/week if you sign up and pay the deposit by March 31, 2027, with no
+  registration fee; $680/week from April 1, 2027, plus a $100 registration fee; $200 off for
+  all nine weeks; a $300/week deposit that isn't refunded.
+- **Where:** 322 Tremont Street, Boston, MA 02116, on the Chinatown and South End border,
+  so it moves from "Location not listed" to Chinatown & Downtown. Contact 617-304-3201.
+- **What they do:** the old description (martial arts, two four-week sessions) was from
+  2026. The new one uses the 2027 activities list.
+
+Chinese check: "It doesn't hold a spot" came out as "it has no place", and "No camp on
+Monday, July 5" as "no camping". Both are reworded.
+
+## 2026-12-14 — Weekly check (7:12am run)
+
+Swept 70 camps: 1 dead link, 4 unreadable, 2 confirmed camps with dates on their page that
+we don't store, 14 with a signal. The BPS calendar is unchanged. One camp gained its 2027
+dates, and three registration lines were brought up to date.
+
+### Changed
+- **Boston Outdoor Preschool Network (BOPN)**: now confirmed. The page says "Summer 2027
+  schedules are live! Dates and details for Summer 2027 by location" and lists "Week 1:
+  June 28 - July 2 Week 2: July 6 - July 9* … Week 9: August 23 - August 27" at all three
+  locations, plus "Week 10: August 30 - September 3" at Arnold Arboretum only. June 28,
+  2027 is a Monday. Price is "$400/week" with the short week "prorated to $320" (the card
+  said $420 from 2026). Ages are "2.9 through 7 years". The 2027 page lists only Arnold
+  Arboretum, Pine Banks Park and Milton Eustis Estate, so Forbes House is out of the
+  description, ages and price, and the note says it isn't on the 2027 page. The page gives
+  no sign-up date ("Inquire NOW!"), so registration stays unknown.
+- **MFA Summer Art Camp**: registration is open. The page says "Summer 2027 On sale now".
+  The Dec 8 date and time are gone.
+- **Summer at BB&N**: registration is open. The dates page says "December 9th :
+  Registration opens at noon", and the How to Register page says "Select the Registration
+  Button to Register at any time after Opening Day!" The card now says it opened Dec 9.
+- **MIT All Sports Summer Day Camp**: the page now gives the time: "2027 Summer Camp
+  registration OPENING MONDAY DECEMBER 14TH at 8:00 am!" The card says 8am. It stays
+  "opens" today. Next week's run should set it to open.
+
+### Dead link: needs a person (second week)
+- **Community Music Center of Boston – SummerARTS & Music**: cmcb.org/programs/summerarts-music/
+  still returns 404. The home page menu still links to it, and a search of the site's pages
+  finds no other summer program page. The link is left as it is. Someone should ask CMCB
+  (registration@cmcb.org, 617-482-7494 ext 54).
+
+### Checked, nothing changed
+- **Wheelock Family Theatre**: at 7:13am there was no calendar yet. The Summer Classes
+  page now lists the same three dates as the camp's email: "December 14, 2026 – Summer
+  2027 class schedule sneak peek", "January 4, 2027 – Priority Deadline for tuition
+  assistance applications", "January 20, 2027 – Summer 2027 class registration opens at
+  12pm noon ET". The classes list's Session filter has only Winter 2027 and Spring 2027.
+  Neither page links to a calendar. The 7:30pm run will look again.
+- **Experience Camps**: the dates we don't store ("Aug 1–6", "Aug 9–14" and others) are the
+  camp's other states. Maine still matches the card.
+- **Courageous Sailing**: the one date we don't store, "Swim Sail Science … July 6 -
+  August 6", is for students at ten named partner schools only, and JQES isn't one of them.
+  The fee table is still "2026 Youth Program Fees".
+- **Boston Ballet School**: the program pages and the sign-up portal (all three studios)
+  match the card: Preparatory Workshop Jun 28–Jul 8 and Jul 12–22 (Brookline) and Aug 2–12
+  (Boston, Newton); Foundations Workshop Aug 2–12 (Brookline, Newton); "Class Price:
+  $1,276.00"; Saturday classes $182. The portal also shows "Class Price: $361.00" for the
+  Newton ages 3–4 class "Monday-Thursday, August 2-12, 3:30-4:15 pm". The Boston class
+  gives no price, so the card's price line was left as it is.
+- **Pedalheads**: the registration dates page still holds 2026 data (Massachusetts
+  "Opens: Mar 10 … Camps run Jun 22 to Aug 28", ISO dates in 2026).
+- **The Robo Hub**: Lexington and Brookline appear only in the page's filter.
+- **Community Boating, Little Panda**: unchanged.
+- **Offers**: UNLMTD Soccer's ends Dec 31, 2026, Little Panda's Mar 31, 2027 and Boston
+  Ballet's Feb 28, 2027. All are still current.
+
+### Promising, but too unclear to act on
+- **Acera**: new dates this week, "Sessions: June 28 – July 23 … August 2 – August 27 …
+  $1,000/4-week session", with no year. They fit 2027 (June 28, 2027 is a Monday), but they
+  sit under the teen counselor-in-training (CIT) program. The page gives no dates for the
+  children's weekly camps, and no year anywhere. Left as tbc. A person could ask Acera
+  (enrichment@aceraschool.org) if the children's 2027 weeks are posted.
+- **Boston Explorers**: "Our 2027 sessions will be posted soon."
+- **Crossroads – Camp Wing**: "Registration for Summer 2027 will open in the New Year!"
+  No date.
+- **Kwong Kow**: "Summer Program 2027 Coming Soon!"
+- **Northeastern Math Masters**: "Math Masters will be coming soon in 2027."
+- **LINX**: "Registration is open for 2027!" (already on the card). No camp dates yet.
+- **Boston Children's Chorus, Piers Park**: 2027 appears only in "2026-2027 Season", "MLK
+  2027 Promo Video" and adult sailing and kayak passes "for the 2027 season".
+- **Community Boat Building**: still the 2026 weeks and "Registration will open on Sunday
+  2/1/2025".
+- **Rock Spot, Boston Children's Museum, Steve & Kate's**: no 2027 signal ("Registration
+  closed for summer 2026", a generic "Register now").
+
+### Data note for a person
+- **Summer at BB&N**: the camp's dates page gives week 8 as "08/08/27 08/13/27", and the
+  card copies it ("Aug 8"). August 8, 2027 is a Sunday, so it is probably August 9–13.
+  The card was not changed. Someone could check with the camp.
+
+### Could not be read this week (links left as they are)
+BPS 5th Quarter Summer (403), Charles River School (403), New England Base Camp (503),
+Tenacity (no reply). Charles River School's card says registration opens tomorrow,
+Dec 15, and nobody could confirm that this week. New England Base Camp is still in
+maintenance, so the Cub Scout weeks can't be checked yet.

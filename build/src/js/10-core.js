@@ -8,6 +8,8 @@ const BPS = /*{{BPS}}*/{};
 const SITE_URL   = '/*{{SITE_URL}}*/';
 const SITE_SHORT = SITE_URL.replace(/^https?:\/\//, '').replace(/\/$/, '');
 const SCC_EMAIL  = 'josiahquincyparentcouncil@gmail.com';
+// the group planning sheet: Google's "make a copy" link to a view-only template in Kristin's Drive
+const PLAN_SHEET = 'https://docs.google.com/spreadsheets/d/1hDglVS_6FQG6r5PFoOvqQ4OW5cXvcC_9NxMDdMN_fLU/copy';
 
 /* `color` is dark enough to read as text on white; `bar` is the brighter brand
    shade for the strip across the top of a card. The words carry the meaning,

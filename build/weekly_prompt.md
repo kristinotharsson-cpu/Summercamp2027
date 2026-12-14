@@ -111,11 +111,18 @@ course pages under /product/ still show 2025 dates, and the Youth FAQ still says
 is "February 1 – 15, 2026": do not use either for dates. Two swim rules disagree (the sign-up
 page says 75 yards, the FAQ says 25 yards), so the card gives no distance.
 
+Little Panda Summer Camp: the 2027 dates, hours, ages and prices are on
+littlepandachildcare.com/enrollment_summercamp.shtml. The home page has none of them. Use
+the bare host: www.littlepandachildcare.com has a certificate for a different name.
+
 
 Offers end. When a card's `cost` gives an offer with an end date and that date has passed,
 take the expired item out and say so in your summary. If that leaves the line with no
-price, start it with "Check website for current 2027 rates". Two cards have one now:
+price, start it with "Check website for current 2027 rates". Three cards have one now:
   - UNLMTD Soccer: "$275/week through Dec 31, 2026 (50% off offer)"
+  - Little Panda Summer Camp: the $650/week early-bird price ends March 31, 2027. After
+    that, take out the $650 item in `cost` and the last item in `registration`, so the
+    $680 price leads.
   - Boston Ballet School: "Foundations Workshop: 5% off with promo code BBSSUMMER27
     through Feb 28, 2027". It came from the school's email to its families, so do not
     expect to find it on the website, and do not remove it early for that reason.

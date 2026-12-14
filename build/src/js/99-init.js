@@ -56,6 +56,13 @@
     };
     measure(); setInterval(measure, 1200);
   }
+  /* The planning sheet link would also open inside the translator, where Google's
+     sign-in page breaks and nobody can make a copy. Open the real address. */
+  document.getElementById('plan-sheet').addEventListener('click', e => {
+    if (!onProxy) return;
+    e.preventDefault();
+    window.open(PLAN_SHEET, '_blank', 'noopener');
+  });
   // and 中文, already on, would be sent to a translation of the translation
   document.getElementById('lang-zh').addEventListener('click', e => { if (onProxy) e.preventDefault(); });
 

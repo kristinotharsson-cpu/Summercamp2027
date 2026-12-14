@@ -2,19 +2,15 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **69 programs** total — 25 have published 2027 dates, 44 have not yet
-- **16 open for registration now**, 11 with a dated opening
+- **70 programs** total — 27 have published 2027 dates, 43 have not yet
+- **19 open for registration now**, 9 with a dated opening
 - **6 marked as JQES Family Favorites**
 
 
 ## Registration diary
 
-- **2026-12-08** — MFA Summer Studio Art Classes  
-  Tickets on sale Tue, Dec 8, 2026 at 10am · Registration for each class closes at 12pm the Friday before it starts · MFA members get a discount
-- **2026-12-09** — Summer at BB&N (Buckingham Browne & Nichols)  
-  Opens Wed, Dec 9, 2026 at noon
 - **2026-12-14** — MIT All Sports Summer Day Camp  
-  Registration for summer 2027 opens Mon, Dec 14, 2026 · mitrecsports.com/mit-day-camp22
+  Registration for summer 2027 opens Mon, Dec 14, 2026 at 8am · mitrecsports.com/mit-day-camp22
 - **2026-12-15** — Charles River School Summer Programs (Dover)  
   Registration for Summer 2027 opens Tue, Dec 15, 2026
 - **2027-01-11** — Girl Scouts Day Camp – Camp Cedar Hill (Waltham)  
@@ -32,7 +28,7 @@ Every program checked against its own website on **November 17, 2026**.
 - **2027-02-01** — Courageous Sailing Summer Youth Program (Charlestown and Jamaica Pond)  
   By lottery · Enter between February 1 and February 15, 2027 on the camp's website · On March 1, 2027, every family gets an email that says if their child has a spot · Past students are placed first, then their brothers and sisters, then new students · The scholarship form is part of the lottery form
 
-**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Puppet Showplace Theater – Summer Puppet Adventure (Brookline), Red Sox Summer Camp, UNLMTD Soccer Summer Camp (South Boston), Warrior Ice Arena (Boston Bruins Practice Facility), Boston Ballet School Summer Camps, LINX Summer Camps (Wellesley), Boylston Chess Foundation Summer Clinics, The Robo Hub Summer Camp, Community Boating Junior Program
+**Open right now:** BMP Summer Strings (Boston Music Project), Hale Day Camp (Westwood), Minni Summer Program – Beacon Hill, Minni × Urbanity Dance – South End, Nike Tennis Camp at MIT, Urbanity Dance Summer Programs (South End), Everwood Day Camp, Puppet Showplace Theater – Summer Puppet Adventure (Brookline), Red Sox Summer Camp, UNLMTD Soccer Summer Camp (South Boston), Warrior Ice Arena (Boston Bruins Practice Facility), MFA Summer Studio Art Classes, Summer at BB&N (Buckingham Browne & Nichols), Boston Ballet School Summer Camps, LINX Summer Camps (Wellesley), Little Panda Summer Camp, Boylston Chess Foundation Summer Clinics, The Robo Hub Summer Camp, Community Boating Junior Program
 
 
 ## JQES Family Favorites
@@ -167,7 +163,7 @@ Every program checked against its own website on **November 17, 2026**.
 - **Hours:** Full day 9:00am - 4:00pm
 - **Cost:** $653/week
 - **Ages:** 6-11 · Each week runs in four age groups: 6-7, 7-8, 8-10 and 9-11
-- **Registration:** Tickets on sale Tue, Dec 8, 2026 at 10am · Registration for each class closes at 12pm the Friday before it starts · MFA members get a discount
+- **Registration:** On sale now · Registration for each class closes at 12pm the Friday before it starts · MFA members get a discount
 - **Location:** 465 Huntington Ave, Boston
 - https://www.mfa.org/programs/studio-art-classes/kids
 
@@ -176,7 +172,7 @@ Every program checked against its own website on **November 17, 2026**.
 - **Hours:** 8:15am – 3:30pm · Early morning from 7:15am · Extended day to 5:30pm
 - **Cost:** Classic Camps: $750–$850/week · Specialty & Sports Camps: $900–$950/week · Week 2 (July 4 week) discounted · Early morning 7:15am $40/day · Extended day to 5:30pm $70/day · Bus $70–$100/week · Lunch included · Financial aid available
 - **Ages:** PreK through Grade 10 (varies by program)
-- **Registration:** Opens Wed, Dec 9, 2026 at noon
+- **Registration:** Open now (opened Dec 9, 2026) · First come, first served · Sign up at bbnssummer.campbrainregistration.com
 - **Location:** 80 Gerry's Landing Road, Cambridge, MA 02138
 - **Getting there:** Two bus routes run every camp week on BB&N's own buses with their own drivers. First pick-up around 8:00am, all campers on campus by 8:30am; buses leave at about 3:15pm with the last drop-off by 4:00pm.
 - https://bbnsummer.com/
@@ -237,12 +233,32 @@ Both summer camps run for two weeks, Mon–Thu, 9am–3pm
 - **Contact:** school@bostonballet.org · 617-456-6333
 - https://www.bostonballet.org/education-artical/summer-camps/
 
+### Boston Outdoor Preschool Network (BOPN)
+- **Dates:** Jun 28–Jul 2 · Jul 6–9 (no camp Mon, Jul 5) · Jul 12–16 · Jul 19–23 · Jul 26–30 · Aug 2–6 · Aug 9–13 · Aug 16–20 · Aug 23–27 · Aug 30–Sep 3 (Arnold Arboretum only), 2027
+- **Hours:** 9:00am – 12:00pm (half day)
+- **Cost:** $400/week (half day) · $320 for the 4-day week of July 6
+- **Ages:** 2 years 9 months to 7 years
+- **Registration:** The page does not say yet when sign-up opens · Ask admissions@bopn.org · bopn.org/summer-outdoor-programs
+- **Location:** Roslindale
+- **Contact:** admissions@bopn.org · (774) 500-4008
+- https://www.bopn.org/summer-outdoor-programs
+
+### Little Panda Summer Camp
+- **Dates:** Jun 28–Jul 2 · Jul 6–9 · Jul 12–16 · Jul 19–23 · Jul 26–30 · Aug 2–6 · Aug 9–13 · Aug 16–20 · Aug 23–27, 2027
+- **Hours:** 8am–5pm · Closed for the holiday on Monday, July 5
+- **Cost:** $650/week, the early-bird price, if you sign up and pay the deposit by March 31, 2027 · $680/week from April 1, 2027, plus a $100 sign-up fee · Sign up for all 9 weeks and save $200 · A $300 deposit for each week is due when you sign up, and it isn't refunded
+- **Ages:** 4–7
+- **Registration:** Fill out the interest form on the summer camp's website. Sending the form doesn't save your child a place. Staff will contact you to finish signing up · To get the $650 price, sign up and pay the deposit by March 31, 2027
+- **Location:** 322 Tremont Street, Boston, MA 02116
+- **Contact:** 617-304-3201 · masspike@littlepandachildcare.com
+- https://littlepandachildcare.com/enrollment_summercamp.shtml
+
 ### MIT All Sports Summer Day Camp
 - **Dates:** Jun 21–25 · Jun 28–Jul 2 · Jul 6–9 (no camp Jul 5) · Jul 12–16 · Jul 19–23 · Jul 26–30 · Aug 2–6, 2027
 - **Hours:** 9:00am – 4:00pm, Mon–Fri · Early drop-off from 8:00am · Late pick-up until 5:30pm
 - **Cost:** $567/week ($454 for the 4-day week of July 6) · Early drop-off $147/week · Late pick-up $226/week · Early drop-off and late pick-up together $268/week · Each costs less in the 4-day week
 - **Ages:** 6–13
-- **Registration:** Registration for summer 2027 opens Mon, Dec 14, 2026 · mitrecsports.com/mit-day-camp22
+- **Registration:** Registration for summer 2027 opens Mon, Dec 14, 2026 at 8am · mitrecsports.com/mit-day-camp22
 - **Location:** 120 Vassar St, Cambridge
 - **Contact:** daycamp@mit.edu · 617-258-7528
 - https://www.mitrecsports.com/mit-day-camp22/
@@ -328,7 +344,7 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | Boston Children's Chorus Summer Camp | Summer camp dates are not listed on the site. | https://www.bostonchildrenschorus.org/ |
 | Boston Children's Museum Summer Camp | 2026 camp still listed. | https://summercamp.bostonchildrensmuseum.org/ |
 | Boston Explorers | The camp's site says 2027 dates will be posted soon. | https://www.bostonexplorers.org/camp-and-explorations |
-| Boston Outdoor Preschool Network (BOPN) | Summer 2026 enrollment still open; 2027 dates not posted. | https://www.bopn.org/summer-outdoor-programs |
+| Boston String Academy Summer Camp | The academy's site still shows the 2026 summer camp. In 2025 it ran in July, so the 2027 weeks may move. | https://bostonstringacademy.org/join-us/ |
 | Bowdoin Street Health Center – Healthy Champions & Wellness | No summer schedule posted — call 617-754-0180. | https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center |
 | BPS 5th Quarter Summer | 2027 program not yet announced. | https://www.bostonpublicschools.org/students-families/family-community-advancement/expanded-learning-opportunities-and-partnerships/5th-quarter-summer |
 | Camp Hale — overnight in New Hampshire (United South End Settlements) | A separate organization from Hale Education in Westwood, whose day camp is listed above. USES gives these dates without a year, so they are not confirmed as 2027. | https://www.uses.org/programs/camphale/ |
@@ -346,7 +362,6 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | Ivy Seed | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.ivy-seed.com/summercamps |
 | Kwong Kow Chinese School Summer Program | The school's site says its 2027 summer program is coming soon. | https://www.kwongkowschool.org/summer |
 | LINX Summer Camps (Wellesley) | The camp's site says registration is open for 2027, but camp dates are not listed yet. | https://linxcamps.com/ |
-| Little Panda Mandarin Immersion Camp | No 2027 dates posted. | https://littlepandachildcare.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | The Blue Hills camp page has moved. 2027 dates are not listed yet. | https://www.massaudubon.org/programs/blue-hills |
 | New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | The Cub Scout pack shared these weeks for 2027. The summer camp's own website was down for maintenance on Dec 7, 2026, and has not posted these dates yet. | https://newenglandbasecamp.org/ |
 | Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
@@ -402,7 +417,7 @@ Most came straight from an address on the camp's own site or in the brief. These
 | BCYF Leahy-Holloran @ Perry School | Dorchester & South Boston | Leahy-Holloran is in Dorchester |
 | Tenacity | Several locations | runs at sites across the city |
 
-Still without a neighborhood: Acera – MA School of Science, Creativity & Leadership, Boston Children's Chorus Summer Camp, Boston Explorers, Camp Harborview, CitySprouts Summer Green Team, Community Music Center of Boston – SummerARTS & Music, Little Panda Mandarin Immersion Camp, You Got It Girl (YGIG).
+Still without a neighborhood: Acera – MA School of Science, Creativity & Leadership, Boston Children's Chorus Summer Camp, Boston Explorers, Camp Harborview, CitySprouts Summer Green Team, Community Music Center of Boston – SummerARTS & Music, You Got It Girl (YGIG).
 
 
 **Corrected:** Minni x Urbanity had been given Nory's address (60 Commonwealth Ave) by mistake; it now just says South End. Tenacity, B-SAFE and BCYF Camp Joy were showing 2026 registration dates as though they were upcoming, and now read as last year's dates.
