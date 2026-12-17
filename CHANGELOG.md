@@ -845,3 +845,12 @@ BPS 5th Quarter Summer (403), Charles River School (403), New England Base Camp 
 Tenacity (no reply). Charles River School's card says registration opens tomorrow,
 Dec 15, and nobody could confirm that this week. New England Base Camp is still in
 maintenance, so the Cub Scout weeks can't be checked yet.
+
+## Dec 17, 2026 — weekly check
+
+The website sweep could not run: the sandbox proxy refused every camp site and the BPS calendar (HTTP 403 / 000). Nothing was verified on the web this week, so no website-based changes were made. The BPS calendar check also failed.
+
+Changed (from an email, not a website):
+- Boston String Academy Summer Camp: 2027 prices, ages, hours and scholarship deadline from the camp's email to the JQES School Community Council (Andrew Gretzinger, Operations Manager): "$600 for two weeks, $350 for one week, $56 registration fee, non refundable"; "Priority scholarship deadline by April 1"; "Registration: Coming soon in the next few days"; "Ages 4-18. No experience necessary"; "Camp Hours 9:00am - 3:00pm. Monday-Friday at 33 Harrison Ave". The email gave no camp dates, so `status` stays tbc and `regStatus` stays tbd. Bass: the camp only has faculty for violin, viola and cello and will say if advanced bass students can join.
+
+Too ambiguous / not checked: all other camps (sites unreachable).

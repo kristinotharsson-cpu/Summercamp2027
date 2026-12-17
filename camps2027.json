@@ -2224,15 +2224,15 @@
  },
  {
   "name": "Boston String Academy Summer Camp",
-  "cost": "$300 for one week · $550 for both weeks · $50 registration fee, not refundable · Limited financial aid for families who need it · These were the 2026 prices",
-  "ages": "4–18 · Students in grades 6–12 take part in a mentoring program",
+  "cost": "$350 for one week · $600 for two weeks · $56 registration fee, not refundable · Scholarships and financial aid may be limited, so apply by the April 1, 2027 priority deadline",
+  "ages": "4–18 · No experience needed · Instruments provided for beginners · Students in grades 6–12 take part in a mentoring program",
   "ageRange": [
    4,
    18
   ],
   "description": "A summer strings camp in Chinatown, run by a nonprofit music school that has taught children in the neighborhood since 2011. Students play violin, viola or cello. Each day has small-group lessons, one-on-one lessons, string orchestra and chamber music. There are also trips to the park, art projects and play time. Families can sign up for one week or two. The summer camp ends with a concert for family and friends.",
   "dates": "2027 dates not yet posted",
-  "registration": "Not yet open for 2027 · In 2026 families signed up with a form on the academy's Join Us page · Questions: info@bostonstringacademy.org",
+  "registration": "Not yet open for 2027. The camp says registration will open soon and it will tell the school when it is live · Priority deadline for scholarships: April 1, 2027. Students are accepted as space is available · Questions: info@bostonstringacademy.org",
   "hours": "9:00am – 3:00pm, Mon–Fri",
   "extendedDay": "—",
   "categories": [
@@ -2243,8 +2243,8 @@
   "url": "https://bostonstringacademy.org/join-us/",
   "status": "tbc",
   "ref2026": "Week 1: Aug 17–21, 2026 · Week 2: Aug 24–28, 2026",
-  "note": "The academy's site still shows the 2026 summer camp. In 2025 it ran in July, so the 2027 weeks may move.",
-  "checked": "Dec 14, 2026",
+  "note": "The camp told the JQES School Community Council in December 2026 that its 2027 camp is for ages 4–18, with no experience needed and instruments provided for beginners. It has not posted 2027 camp dates yet. In 2025 it ran in July, so the 2027 weeks may move. Only violin, viola and cello are taught now; the camp may let advanced bass students join the orchestra.",
+  "checked": "Dec 17, 2026",
   "id": "boston-string-academy-summer-camp",
   "regStatus": "tbd",
   "regDate": null,
