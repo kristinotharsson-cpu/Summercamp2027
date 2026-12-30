@@ -74,7 +74,6 @@ INFERRED = [
  ("Community Boat Building", "Dorchester & South Boston", "21 Liberty Drive, Seaport"),
  ("Wang YMCA Day Camp / YMCA Summer Camps", "Chinatown & Downtown", "the Wang Y is the Chinatown branch"),
  ("Piers Park Sailing Center", "Charlestown & East Boston", "Piers Park is in East Boston"),
- ("Northeastern — Math Masters", "Fenway & Longwood", "Northeastern campus"),
  ("BCYF Leahy-Holloran @ Perry School", "Dorchester & South Boston", "Leahy-Holloran is in Dorchester"),
  ("Tenacity", "Several locations", "runs at sites across the city"),
 ]

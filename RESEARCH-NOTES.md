@@ -2,7 +2,7 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **70 programs** total — 28 have published 2027 dates, 42 have not yet
+- **69 programs** total — 28 have published 2027 dates, 41 have not yet
 - **19 open for registration now**, 12 with a dated opening
 - **6 marked as JQES Family Favorites**
 
@@ -380,7 +380,6 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | LINX Summer Camps (Wellesley) | The camp's site says registration is open for 2027, but camp dates are not listed yet. | https://linxcamps.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | The Blue Hills camp page has moved. 2027 dates are not listed yet. | https://www.massaudubon.org/programs/blue-hills |
 | New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | The Cub Scout pack shared these weeks for 2027. The summer camp's own website was down for maintenance on Dec 7, 2026, and has not posted these dates yet. | https://newenglandbasecamp.org/ |
-| Northeastern University – Math Masters | The program's site says Math Masters is not being offered for summer 2027, and to check back next year about summer 2028. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
 | Nory | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.nory.co/boston/ |
 | PBHA / Chinatown Adventure | 2026 program still listed. | https://pbha.org/sup |
 | Pedalheads Bike Camp |  | https://pedalheads.com/en/massachusetts |
@@ -429,7 +428,6 @@ Most came straight from an address on the camp's own site or in the brief. These
 | Community Boat Building | Dorchester & South Boston | 21 Liberty Drive, Seaport |
 | Wang YMCA Day Camp / YMCA Summer Camps | Chinatown & Downtown | the Wang Y is the Chinatown branch |
 | Piers Park Sailing Center | Charlestown & East Boston | Piers Park is in East Boston |
-| Northeastern — Math Masters | Fenway & Longwood | Northeastern campus |
 | BCYF Leahy-Holloran @ Perry School | Dorchester & South Boston | Leahy-Holloran is in Dorchester |
 | Tenacity | Several locations | runs at sites across the city |
 

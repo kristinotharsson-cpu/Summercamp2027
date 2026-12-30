@@ -893,3 +893,6 @@ Dead link:
 - Community Music Center of Boston – SummerARTS & Music: cmcb.org/programs/summerarts-music/ returns 404, and the center's own menu still points to it. No replacement page found, so the url is unchanged. Needs a person.
 
 Could not be read (links left as they are): New England Base Camp (503), BPS 5th Quarter (403), Charles River School (403), Tenacity (no reply).
+
+### Dec 30, 2026 — Math Masters removed
+- Northeastern University – Math Masters taken off the page at Kristin's request. Its site says: "The Math Masters program is not being offered for Summer 2027. Please check back next year for more information about Summer 2028 offerings." The page now lists 69 camps. The record is in git history (and in `build/retired/live-summercamp2026.html`) if it returns for 2028.

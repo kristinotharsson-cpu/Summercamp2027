@@ -1608,37 +1608,6 @@
   "area": "Cambridge & Somerville"
  },
  {
-  "name": "Northeastern University – Math Masters",
-  "cost": "$2,300",
-  "ages": "Entering 2nd–6th grade",
-  "ageRange": [
-   7,
-   12
-  ],
-  "description": "Small-group math lessons based on research, with daily enrichment activities. Teachers test what each child knows and track progress along the way. Choose a morning or afternoon session. Parents get a detailed progress report.",
-  "dates": "Not offered in summer 2027",
-  "registration": "No registration for 2027. The program is not running this summer",
-  "hours": "9:00am–12:30pm (AM) or 1:00–4:30pm (PM)",
-  "extendedDay": "—",
-  "categories": [
-   "Academic"
-  ],
-  "free": false,
-  "url": "https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/",
-  "status": "tbc",
-  "ref2026": "July 6–9 · July 13–16 · July 20–23 · July 27–30 (Mon–Thu)",
-  "note": "The program's site says Math Masters is not being offered for summer 2027, and to check back next year about summer 2028.",
-  "checked": "Dec 30, 2026",
-  "id": "northeastern-university-math-masters",
-  "regStatus": "tbd",
-  "regDate": null,
-  "transport": null,
-  "favorite": false,
-  "favoriteNote": null,
-  "location": null,
-  "area": "Fenway & Longwood"
- },
- {
   "name": "Nory",
   "cost": "$945/week · Extended morning $20 · Afternoon $30 per day",
   "ages": "3–12",
