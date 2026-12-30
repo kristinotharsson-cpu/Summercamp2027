@@ -854,3 +854,11 @@ Changed (from an email, not a website):
 - Boston String Academy Summer Camp: 2027 prices, ages, hours and scholarship deadline from the camp's email to the JQES School Community Council (Andrew Gretzinger, Operations Manager): "$600 for two weeks, $350 for one week, $56 registration fee, non refundable"; "Priority scholarship deadline by April 1"; "Registration: Coming soon in the next few days"; "Ages 4-18. No experience necessary"; "Camp Hours 9:00am - 3:00pm. Monday-Friday at 33 Harrison Ave". The email gave no camp dates, so `status` stays tbc and `regStatus` stays tbd. Bass: the camp only has faculty for violin, viola and cello and will say if advanced bass students can join.
 
 Too ambiguous / not checked: all other camps (sites unreachable).
+
+## Dec 30, 2026 — weekly check
+
+The website sweep could not run: the sandbox proxy refused every camp site and the BPS calendar (HTTP 403 / 000). All 70 pages came back unreadable, so nothing was verified on the web this week. No camps were changed, and `camps2027.json` and `summercamp2027.html` were not touched. The BPS calendar check also failed.
+
+Checked by hand: no offer has expired yet. UNLMTD Soccer's "through Dec 31, 2026" offer ends tomorrow, so remove it in the next run (Jan 6, 2027) if the sweep works then.
+
+Too ambiguous / not checked: every camp (sites unreachable). Wheelock Family Theatre's tentative calendar and Charles River School's registration status could not be checked.
