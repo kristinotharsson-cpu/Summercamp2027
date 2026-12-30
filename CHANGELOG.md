@@ -896,3 +896,6 @@ Could not be read (links left as they are): New England Base Camp (503), BPS 5th
 
 ### Dec 30, 2026 — Math Masters removed
 - Northeastern University – Math Masters taken off the page at Kristin's request. Its site says: "The Math Masters program is not being offered for Summer 2027. Please check back next year for more information about Summer 2028 offerings." The page now lists 69 camps. The record is in git history (and in `build/retired/live-summercamp2026.html`) if it returns for 2028.
+
+### Dec 30, 2026 — Boston String Academy dates (from an email, not a website)
+- Boston String Academy Summer Camp: `status` confirmed, `dates` "Week 1: Aug 16–20 · Week 2: Aug 23–27, 2027". Source: email from Andrew Gretzinger (Operations Manager) to Kristin, Dec 17, 2026: "See below for the confirmed dates for the BSA 2027 Summer Camp: Dates: August 16-27 (Monday- Friday)". Aug 16, 2027 is a Monday and Aug 27 a Friday. The email gives one two-week span; the split into two weeks follows the camp's "$350 for one week" price. The website (bostonstringacademy.org/join-us/) shows no 2027 camp dates or camp registration yet, so `regStatus` stays tbd.

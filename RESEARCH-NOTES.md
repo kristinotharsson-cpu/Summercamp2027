@@ -2,7 +2,7 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **69 programs** total — 28 have published 2027 dates, 41 have not yet
+- **69 programs** total — 29 have published 2027 dates, 40 have not yet
 - **19 open for registration now**, 12 with a dated opening
 - **6 marked as JQES Family Favorites**
 
@@ -346,6 +346,16 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 - **Contact:** ypfrontdesk@courageoussailing.org · 617-237-0709
 - https://courageoussailing.org/signup/
 
+### Boston String Academy Summer Camp
+- **Dates:** Week 1: Aug 16–20 · Week 2: Aug 23–27, 2027
+- **Hours:** 9:00am – 3:00pm, Mon–Fri
+- **Cost:** $350 for one week · $600 for two weeks · $56 registration fee, not refundable · Scholarships and financial aid may be limited, so apply by the April 1, 2027 priority deadline
+- **Ages:** 4–18 · No experience needed · Instruments provided for beginners · Students in grades 6–12 take part in a mentoring program
+- **Registration:** Not yet open for 2027. The camp says registration will open soon and it will tell the school when it is live · Priority deadline for scholarships: April 1, 2027. Students are accepted as space is available · Questions: info@bostonstringacademy.org
+- **Location:** 33 Harrison Ave, 4th Floor, Boston, MA 02111
+- **Contact:** info@bostonstringacademy.org · 617-780-6728
+- https://bostonstringacademy.org/join-us/
+
 
 ## Still to come — chase list
 
@@ -361,7 +371,6 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | Boston Children's Chorus Summer Camp | Summer camp dates are not listed on the site. | https://www.bostonchildrenschorus.org/ |
 | Boston Children's Museum Summer Camp | The 2027 camp dates are not posted yet. | https://summercamp.bostonchildrensmuseum.org/ |
 | Boston Explorers | The camp's site says 2027 dates will be posted soon. | https://www.bostonexplorers.org/camp-and-explorations |
-| Boston String Academy Summer Camp | The camp told the JQES School Community Council in December 2026 that its 2027 camp is for ages 4–18, with no experience needed and instruments provided for beginners. It has not posted 2027 camp dates yet. In 2025 it ran in July, so the 2027 weeks may move. Only violin, viola and cello are taught now; the camp may let advanced bass students join the orchestra. | https://bostonstringacademy.org/join-us/ |
 | Bowdoin Street Health Center – Healthy Champions & Wellness | No summer schedule posted — call 617-754-0180. | https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center |
 | BPS 5th Quarter Summer | 2027 program not yet announced. | https://www.bostonpublicschools.org/students-families/family-community-advancement/expanded-learning-opportunities-and-partnerships/5th-quarter-summer |
 | Camp Harborview | 2027 dates not yet listed. | https://campharborview.org/summer-camp/ |
