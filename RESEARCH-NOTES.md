@@ -3,7 +3,7 @@
 Every program checked against its own website on **November 17, 2026**.
 
 - **70 programs** total — 27 have published 2027 dates, 43 have not yet
-- **19 open for registration now**, 9 with a dated opening
+- **19 open for registration now**, 10 with a dated opening
 - **6 marked as JQES Family Favorites**
 
 
@@ -15,6 +15,8 @@ Every program checked against its own website on **November 17, 2026**.
   Registration for Summer 2027 opens Tue, Dec 15, 2026
 - **2027-01-11** — Girl Scouts Day Camp – Camp Cedar Hill (Waltham)  
   Returning campers and active Girl Scouts of Eastern Massachusetts members open Mon, Jan 11, 2027 at 12pm · Date for everyone else not yet announced
+- **2027-01-11** — Kwong Kow Chinese School Summer Program  
+  Registration for summer 2027 opens January 11, 2027 · Register at kwongkowschool.org/summer or call 617-426-6716
 - **2027-01-19** — Hill House Day Camp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
 - **2027-01-19** — Hill House Kiddie Kamp  
@@ -360,7 +362,7 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | French Library Summer in French | Summer in French 2026 still listed. | https://frenchlibrary.org/summer-in-french/ |
 | IDIIL Learning Center | No dates posted — call 617-426-4126. | https://www.idiil.com/ |
 | Ivy Seed | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.ivy-seed.com/summercamps |
-| Kwong Kow Chinese School Summer Program | The school's site says its 2027 summer program is coming soon. | https://www.kwongkowschool.org/summer |
+| Kwong Kow Chinese School Summer Program | The school told us by email that registration opens January 11, 2027. Its 2027 camp dates are not posted yet. | https://www.kwongkowschool.org/summer |
 | LINX Summer Camps (Wellesley) | The camp's site says registration is open for 2027, but camp dates are not listed yet. | https://linxcamps.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | The Blue Hills camp page has moved. 2027 dates are not listed yet. | https://www.massaudubon.org/programs/blue-hills |
 | New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | The Cub Scout pack shared these weeks for 2027. The summer camp's own website was down for maintenance on Dec 7, 2026, and has not posted these dates yet. | https://newenglandbasecamp.org/ |

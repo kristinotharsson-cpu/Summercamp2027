@@ -862,3 +862,6 @@ The website sweep could not run: the sandbox proxy refused every camp site and t
 Checked by hand: no offer has expired yet. UNLMTD Soccer's "through Dec 31, 2026" offer ends tomorrow, so remove it in the next run (Jan 6, 2027) if the sweep works then.
 
 Too ambiguous / not checked: every camp (sites unreachable). Wheelock Family Theatre's tentative calendar and Charles River School's registration status could not be checked.
+
+### Dec 30, 2026 — addition (from an email, not a website)
+- Kwong Kow Chinese School Summer Program (KKCS): `regStatus` "opens", `regDate` 2027-01-11. Source: email from Boming Zhou to Kristin, Dec 22, 2026: "KKCS plans to open registration for our summer program on January 11th, 2027". The website could not be reached this week, so the date is not backed by the site. `status` stays tbc because the email gives no camp dates. Needs a person: confirm the date on kwongkowschool.org/summer or by phone (617-426-6716), and check for 2027 camp dates and the early bird deadline.
