@@ -865,3 +865,31 @@ Too ambiguous / not checked: every camp (sites unreachable). Wheelock Family The
 
 ### Dec 30, 2026 — addition (from an email, not a website)
 - Kwong Kow Chinese School Summer Program (KKCS): `regStatus` "opens", `regDate` 2027-01-11. Source: email from Boming Zhou to Kristin, Dec 22, 2026: "KKCS plans to open registration for our summer program on January 11th, 2027". The website could not be reached this week, so the date is not backed by the site. `status` stays tbc because the email gives no camp dates. Needs a person: confirm the date on kwongkowschool.org/summer or by phone (617-426-6716), and check for 2027 camp dates and the early bird deadline.
+
+### Dec 30, 2026 — second run, after the network was opened
+
+The sweep ran properly this time: 65 of 70 pages read, 16 with possible 2027 signals, 2 confirmed camps flagged as changed, 1 dead link. The BPS calendar check passed.
+
+Changed:
+- Camp Hale (United South End Settlements): `status` confirmed, new `dates` and `cost`. The page has a tab titled "2027 Dates" with a table: "All Gender Camp June 28 – July 9 · Boys Camp July 14 – July 30 · Girls Camp August 4 – August 20". Sliding scale table: "2-Week Session Rate $199.00 $449.00 $899.00 $1,599.00 $2,999.00 · All Gender Session Rate $199.82 $449.00 $899.39 $1,399.00 $2,240.00". Family Camp is no longer listed.
+- Boston Children's Museum Summer Camp: `regStatus` opens, `regDate` 2027-01-20. "Registration opens January 20, 2027 Early Registration available for camp alumni families and Boston Children's Museum members will open January 19". No camp dates yet.
+- French Library Summer in French: `regStatus` opens, `regDate` 2027-01-09. "Summer in French 2027 For Kids & Teens Begins on June 21 ... Enrollment for Summer in French opens on January 9th, 2027!" Only a start date is given, so `status` stays tbc and the start date is in the note.
+- Wheelock Family Theatre Camp: tentative weeks added to `dates` ("Tentative: ..."), `status` stays tbc, note replaced. Source: the image "Wheelock Family Theatre Summer 2027 Schedule" on the summer classes page (wp-content/uploads/2026/12/summer-2027-program-planning-for-marketing-2-2.pdf.jpeg), which heads eight weeks "June 28 - July 2, 2027" through "August 16 - 20, 2027". The page text still lists "December 14, 2026 – Summer 2027 class schedule sneak peek" and "January 20, 2027 – Summer 2027 class registration opens at 12pm noon ET".
+- Northeastern University – Math Masters: not running. "The Math Masters program is not being offered for Summer 2027. Please check back next year for more information about Summer 2028 offerings." `dates`, `registration` and `note` now say so. The card is still on the page.
+- Girl Scouts Day Camp (Camp Cedar Hill): `registration` wording only. "Girl Scout summer camp registration opens at noon on January 11, 2027 for Girl Scouts with a membership as of December 31, 2026."
+- Kwong Kow Chinese School: note only. The site says "Summer Program 2027 Coming Soon!" and gives no registration date, so January 11, 2027 still rests on the school's email.
+
+Looked promising, left alone:
+- Acera: "Sessions: June 28 – July 23 | Monday – Friday ... August 2 – August 27" with no year. The weekdays fit 2027, but these are the teen Counselor-in-Training dates, not the camp weeks.
+- LINX: "Registration is open for 2027!" (already stored as open); no dates in the page text.
+- Boston Explorers: "Our 2027 sessions will be posted soon."
+- Crossroads Camp Wing: "Registration for Summer 2027 will open in the New Year!" No date.
+- Community Boat Building: still 2026 ("Register (Opens 2/1/2026)").
+- Boston Children's Chorus, Piers Park Sailing, PKL Boston, Rock Spot, Steve & Kate's: "2027" appears only in menus, season names, adult passes or an empty booking calendar.
+- Experience Camps and Courageous Sailing (flagged as changed): the Maine dates are the same; the Courageous date not stored is Swim Sail Science, which is limited to named schools that do not include JQES. Courageous fees are still headed 2026.
+- Pedalheads: the registration-dates page still carries 2026 ISO dates.
+
+Dead link:
+- Community Music Center of Boston – SummerARTS & Music: cmcb.org/programs/summerarts-music/ returns 404, and the center's own menu still points to it. No replacement page found, so the url is unchanged. Needs a person.
+
+Could not be read (links left as they are): New England Base Camp (503), BPS 5th Quarter (403), Charles River School (403), Tenacity (no reply).
