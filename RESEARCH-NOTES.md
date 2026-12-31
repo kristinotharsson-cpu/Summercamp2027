@@ -2,7 +2,7 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **69 programs** total — 29 have published 2027 dates, 40 have not yet
+- **70 programs** total — 29 have published 2027 dates, 41 have not yet
 - **19 open for registration now**, 12 with a dated opening
 - **6 marked as JQES Family Favorites**
 
@@ -372,6 +372,7 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | Boston Children's Museum Summer Camp | The 2027 camp dates are not posted yet. | https://summercamp.bostonchildrensmuseum.org/ |
 | Boston Explorers | The camp's site says 2027 dates will be posted soon. | https://www.bostonexplorers.org/camp-and-explorations |
 | Bowdoin Street Health Center – Healthy Champions & Wellness | No summer schedule posted — call 617-754-0180. | https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center |
+| Boys & Girls Clubs of Boston – Edgerley Family South Boston Club Summer Camp | This information comes from the club's email to its families about summer 2026. The club has not announced its 2027 summer camp yet. | https://www.bgcb.org/find-your-club/edgerley-family-south-boston-club/ |
 | BPS 5th Quarter Summer | 2027 program not yet announced. | https://www.bostonpublicschools.org/students-families/family-community-advancement/expanded-learning-opportunities-and-partnerships/5th-quarter-summer |
 | Camp Harborview | 2027 dates not yet listed. | https://campharborview.org/summer-camp/ |
 | Camp Shriver at UMass Boston | 2026 program listed; applications usually due end of March. | https://www.umb.edu/csde/camp-shriver-community/camp-shriver/ |

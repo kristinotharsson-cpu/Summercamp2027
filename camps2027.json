@@ -2224,5 +2224,39 @@
   "location": "33 Harrison Ave, 4th Floor, Boston, MA 02111",
   "area": "Chinatown & Downtown",
   "contact": "info@bostonstringacademy.org · 617-780-6728"
+ },
+ {
+  "name": "Boys & Girls Clubs of Boston – Edgerley Family South Boston Club Summer Camp",
+  "cost": "2027 price not posted yet · In 2026: $100/week, and families had to sign up for at least 3 weeks in a row · Sibling discount · Scholarships based on income",
+  "ages": "6–12 · A 6-year-old must be starting 1st grade in the fall",
+  "ageRange": [
+   6,
+   12
+  ],
+  "description": "A low-cost summer day camp at the Edgerley Family South Boston Club, which is part of Boys & Girls Clubs of Boston. It is for children ages 6 to 12. Club members sign up first, and families who are not members can sign up later. Families sign up online, on the club's MyClubHub parent portal. The club asks for immunization records and a recent physical exam. The club has said it would share news about a program for teens ages 13 and up.",
+  "dates": "2027 dates not yet posted",
+  "registration": "Not yet announced for 2027 · In 2026, registration opened March 2 for club members who had come at least 20 times that school year, and April 1 for families who were not members · Call the club at 617-268-4301",
+  "hours": "In 2026: 8:30am – 3:30pm · No extended hours",
+  "extendedDay": "No",
+  "categories": [
+   "Day Camp",
+   "Community/Free"
+  ],
+  "free": false,
+  "contact": "617-268-4301",
+  "url": "https://www.bgcb.org/find-your-club/edgerley-family-south-boston-club/",
+  "status": "tbc",
+  "ref2026": "July 6 – August 21, 2026 · 7 weeks",
+  "note": "This information comes from the club's email to its families about summer 2026. The club has not announced its 2027 summer camp yet.",
+  "checked": "Dec 31, 2026",
+  "id": "bgcb-edgerley-family-south-boston-club-summer-camp",
+  "regStatus": "tbd",
+  "regDate": null,
+  "transport": null,
+  "favorite": false,
+  "favoriteNote": null,
+  "isNew": true,
+  "location": "230 West Sixth St, South Boston, MA 02127",
+  "area": "Dorchester & South Boston"
  }
 ]
