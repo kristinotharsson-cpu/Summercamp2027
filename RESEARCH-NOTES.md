@@ -2,8 +2,8 @@
 
 Every program checked against its own website on **November 17, 2026**.
 
-- **70 programs** total — 27 have published 2027 dates, 43 have not yet
-- **19 open for registration now**, 9 with a dated opening
+- **70 programs** total — 29 have published 2027 dates, 41 have not yet
+- **19 open for registration now**, 12 with a dated opening
 - **6 marked as JQES Family Favorites**
 
 
@@ -13,12 +13,18 @@ Every program checked against its own website on **November 17, 2026**.
   Registration for summer 2027 opens Mon, Dec 14, 2026 at 8am · mitrecsports.com/mit-day-camp22
 - **2026-12-15** — Charles River School Summer Programs (Dover)  
   Registration for Summer 2027 opens Tue, Dec 15, 2026
+- **2027-01-09** — French Library Summer in French  
+  Enrollment opens Sat, Jan 9, 2027 · frenchlibrary.org/summer-in-french · 617-912-0400
 - **2027-01-11** — Girl Scouts Day Camp – Camp Cedar Hill (Waltham)  
-  Returning campers and active Girl Scouts of Eastern Massachusetts members open Mon, Jan 11, 2027 at 12pm · Date for everyone else not yet announced
+  Opens Mon, Jan 11, 2027 at noon for Girl Scouts who have a Girl Scouts of Eastern Massachusetts membership as of December 31, 2026 · Date for everyone else not yet announced
+- **2027-01-11** — Kwong Kow Chinese School Summer Program  
+  Registration for summer 2027 opens January 11, 2027 · Register at kwongkowschool.org/summer or call 617-426-6716
 - **2027-01-19** — Hill House Day Camp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
 - **2027-01-19** — Hill House Kiddie Kamp  
   Returning families Tue, Jan 19, 2027 at 10am · New families Thu, Jan 21, 2027 at 10am
+- **2027-01-20** — Boston Children's Museum Summer Camp  
+  Opens Wed, Jan 20, 2027 · Camp alumni families and Boston Children's Museum members can sign up early, from Tue, Jan 19, 2027 · exploreitbcm.campmanagement.com
 - **2027-01-20** — Wheelock Family Theatre Camp  
   Opens Wed, Jan 20, 2027 at noon · Need tuition assistance? Apply by Mon, Jan 4, 2027. Families who apply on or before January 4 get priority, and the camp plans to give them an answer before registration opens: wheelockfamilytheatre.org/tuition-assistance
 - **2027-01-23** — Wang YMCA Day Camp  
@@ -182,7 +188,7 @@ Every program checked against its own website on **November 17, 2026**.
 - **Hours:** 9:00am – 4:00pm · Extended care 7:30–9am ($10/day) and 4–6pm ($15/day)
 - **Cost:** $560–$620/week depending on grade & session · Extended care: 7:30–9am $10/day · 4–6pm $15/day · Financial aid available
 - **Ages:** Entering grades K-10 for day camp · Leadership programs entering grades 7-11
-- **Registration:** Returning campers and active Girl Scouts of Eastern Massachusetts members open Mon, Jan 11, 2027 at 12pm · Date for everyone else not yet announced
+- **Registration:** Opens Mon, Jan 11, 2027 at noon for Girl Scouts who have a Girl Scouts of Eastern Massachusetts membership as of December 31, 2026 · Date for everyone else not yet announced
 - **Location:** 241 Forest St, Waltham
 - https://www.gsema.org/en/activities-and-camp/summer-camp/day.html
 
@@ -242,6 +248,17 @@ Both summer camps run for two weeks, Mon–Thu, 9am–3pm
 - **Location:** Roslindale
 - **Contact:** admissions@bopn.org · (774) 500-4008
 - https://www.bopn.org/summer-outdoor-programs
+
+### Camp Hale — overnight in New Hampshire (United South End Settlements)
+- **Dates:** All Gender Camp: Jun 28 – Jul 9 · Boys Camp: Jul 14 – Jul 30 · Girls Camp: Aug 4 – Aug 20, 2027
+- **Hours:** Overnight (sleepaway) · 2-week sessions, plus a 7-day all-gender session and a 4-day Family Camp
+- **Cost:** Sliding scale by income · 2-week rate: $199–$2,999 · All Gender Camp rate: $199.82–$2,240 · Sponsorships available · Payment plans available
+- **Ages:** 5–18+ (campers 5–15 · LIT program age 15 · CIT ages 16–17)
+- **Registration:** Register at camphale.campmanagement.com · Their site lists a Meet the Staff Day on June 14 at USES, 48 Rutland St, with no year given
+- **Location:** Sleepaway camp on Squam Lake, Sandwich, NH · Boston office and Meet the Staff Day at USES, 48 Rutland St, Boston, MA 02118
+- **Getting there:** USES runs pick-up and drop-off in Boston so families don't have to drive to New Hampshire.
+- **Contact:** Richard Webb · rwebb@uses.org
+- https://www.uses.org/programs/camphale/
 
 ### Little Panda Summer Camp
 - **Dates:** Jun 28–Jul 2 · Jul 6–9 · Jul 12–16 · Jul 19–23 · Jul 26–30 · Aug 2–6 · Aug 9–13 · Aug 16–20 · Aug 23–27, 2027
@@ -329,6 +346,16 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 - **Contact:** ypfrontdesk@courageoussailing.org · 617-237-0709
 - https://courageoussailing.org/signup/
 
+### Boston String Academy Summer Camp
+- **Dates:** Week 1: Aug 16–20 · Week 2: Aug 23–27, 2027
+- **Hours:** 9:00am – 3:00pm, Mon–Fri
+- **Cost:** $350 for one week · $600 for two weeks · $56 registration fee, not refundable · Scholarships and financial aid may be limited, so apply by the April 1, 2027 priority deadline
+- **Ages:** 4–18 · No experience needed · Instruments provided for beginners · Students in grades 6–12 take part in a mentoring program
+- **Registration:** Not yet open for 2027. The camp says registration will open soon and it will tell the school when it is live · Priority deadline for scholarships: April 1, 2027. Students are accepted as space is available · Questions: info@bostonstringacademy.org
+- **Location:** 33 Harrison Ave, 4th Floor, Boston, MA 02111
+- **Contact:** info@bostonstringacademy.org · 617-780-6728
+- https://bostonstringacademy.org/join-us/
+
 
 ## Still to come — chase list
 
@@ -342,12 +369,11 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | BCYF Charlestown All-Star Summer | BCYF summer pages not yet updated for 2027. | https://www.boston.gov/departments/boston-centers-youth-and-families |
 | BCYF Leahy-Holloran Summer Fun @ The Perry School | BCYF summer pages not yet updated for 2027. | https://www.boston.gov/departments/boston-centers-youth-and-families |
 | Boston Children's Chorus Summer Camp | Summer camp dates are not listed on the site. | https://www.bostonchildrenschorus.org/ |
-| Boston Children's Museum Summer Camp | 2026 camp still listed. | https://summercamp.bostonchildrensmuseum.org/ |
+| Boston Children's Museum Summer Camp | The 2027 camp dates are not posted yet. | https://summercamp.bostonchildrensmuseum.org/ |
 | Boston Explorers | The camp's site says 2027 dates will be posted soon. | https://www.bostonexplorers.org/camp-and-explorations |
-| Boston String Academy Summer Camp | The academy's site still shows the 2026 summer camp. In 2025 it ran in July, so the 2027 weeks may move. | https://bostonstringacademy.org/join-us/ |
 | Bowdoin Street Health Center – Healthy Champions & Wellness | No summer schedule posted — call 617-754-0180. | https://www.bidmc.org/locations/bowdoin-street-health-center/bowdoin-wellness-center |
+| Boys & Girls Clubs of Boston – Edgerley Family South Boston Club Summer Camp | This information comes from the club's email to its families about summer 2026. The club has not announced its 2027 summer camp yet. | https://www.bgcb.org/find-your-club/edgerley-family-south-boston-club/ |
 | BPS 5th Quarter Summer | 2027 program not yet announced. | https://www.bostonpublicschools.org/students-families/family-community-advancement/expanded-learning-opportunities-and-partnerships/5th-quarter-summer |
-| Camp Hale — overnight in New Hampshire (United South End Settlements) | A separate organization from Hale Education in Westwood, whose day camp is listed above. USES gives these dates without a year, so they are not confirmed as 2027. | https://www.uses.org/programs/camphale/ |
 | Camp Harborview | 2027 dates not yet listed. | https://campharborview.org/summer-camp/ |
 | Camp Shriver at UMass Boston | 2026 program listed; applications usually due end of March. | https://www.umb.edu/csde/camp-shriver-community/camp-shriver/ |
 | Castle Square – Square Roots Summer Program | No 2027 dates posted. | https://www.cstoboston.org/square-roots |
@@ -357,14 +383,13 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | Community Music Center of Boston – SummerARTS & Music | The camp's site still lists 2026 dates. | https://cmcb.org/programs/summerarts-music/ |
 | Crossroads – Camp Wing (Overnight, Duxbury MA) | The camp's site says registration for summer 2027 will open in the new year. It still shows the 2026 camp dates. | https://www.crossroadsma.org/camp-wing |
 | East Boston Social Centers – Bright Minds Program | No 2027 dates posted. | https://ebsoc.org/ |
-| French Library Summer in French | Summer in French 2026 still listed. | https://frenchlibrary.org/summer-in-french/ |
+| French Library Summer in French | The camp's site says Summer in French 2027 begins on June 21. The week-by-week dates are not posted yet. | https://frenchlibrary.org/summer-in-french/ |
 | IDIIL Learning Center | No dates posted — call 617-426-4126. | https://www.idiil.com/ |
 | Ivy Seed | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.ivy-seed.com/summercamps |
-| Kwong Kow Chinese School Summer Program | The school's site says its 2027 summer program is coming soon. | https://www.kwongkowschool.org/summer |
+| Kwong Kow Chinese School Summer Program | The school told us by email that registration opens January 11, 2027. Its site says the 2027 summer program is coming soon, and the camp dates are not posted yet. | https://www.kwongkowschool.org/summer |
 | LINX Summer Camps (Wellesley) | The camp's site says registration is open for 2027, but camp dates are not listed yet. | https://linxcamps.com/ |
 | Mass Audubon Chickadees Nature Camp (Milton) | The Blue Hills camp page has moved. 2027 dates are not listed yet. | https://www.massaudubon.org/programs/blue-hills |
 | New England Base Camp – Cub Scout Day Camp (JQES Pack 617 Bus) | The Cub Scout pack shared these weeks for 2027. The summer camp's own website was down for maintenance on Dec 7, 2026, and has not posted these dates yet. | https://newenglandbasecamp.org/ |
-| Northeastern University – Math Masters | Site says Math Masters is coming soon in 2027. | https://bouve.northeastern.edu/clinics/speech-language-and-hearing-center/math-masters-summer-program/ |
 | Nory | 2027 dates not yet posted. SCC emailed them on Nov 17, 2026. | https://www.nory.co/boston/ |
 | PBHA / Chinatown Adventure | 2026 program still listed. | https://pbha.org/sup |
 | Pedalheads Bike Camp |  | https://pedalheads.com/en/massachusetts |
@@ -375,7 +400,7 @@ Charlestown, levels 2 to 5, for sailors who have taken classes here before or ha
 | Steve & Kate's Camp | 2026 season still listed. | https://steveandkatescamp.com/ |
 | Sunset Point Camp (Catholic Charities Boston) | 2026 season still listed. | https://www.ccab.org/family-youth-services-after-school-summer-programs-sunset-point-camp/ |
 | Tenacity – Summer Tennis & Reading Program | Their server refuses automated requests, so the weekly job cannot read it. The link works fine in a browser. | https://tenacity.org/summer-tennis-reading-program-boston/ |
-| Wheelock Family Theatre Camp | The summer camp will post a tentative calendar of its 2027 classes on Mon, Dec 14, 2026, with show titles and dates. Registration does not open that day. The camp also told a parent there will be several two-week camps for grades 1–3. | https://www.wheelockfamilytheatre.org/education/summerclasses/ |
+| Wheelock Family Theatre Camp | These dates are tentative until registration opens on January 20, 2027. The summer camp's calendar on its website shows the classes for each week, by grade. Some classes last two or three weeks. The camp also told a parent there will be several two-week camps for grades 1–3. | https://www.wheelockfamilytheatre.org/education/summerclasses/ |
 | You Got It Girl (YGIG) | Sign-up form still shows the 2026 season. Email Sjeter@bostonpublicschools.org for 2027. | https://docs.google.com/forms/d/e/1FAIpQLSfU6ppSiWlQ8qLTtq3Xt2uFI72rQN-wx1YFRvdeUBQPQTQwCg/viewform |
 
 ## Worth a phone call or email
@@ -413,7 +438,6 @@ Most came straight from an address on the camp's own site or in the brief. These
 | Community Boat Building | Dorchester & South Boston | 21 Liberty Drive, Seaport |
 | Wang YMCA Day Camp / YMCA Summer Camps | Chinatown & Downtown | the Wang Y is the Chinatown branch |
 | Piers Park Sailing Center | Charlestown & East Boston | Piers Park is in East Boston |
-| Northeastern — Math Masters | Fenway & Longwood | Northeastern campus |
 | BCYF Leahy-Holloran @ Perry School | Dorchester & South Boston | Leahy-Holloran is in Dorchester |
 | Tenacity | Several locations | runs at sites across the city |
 
